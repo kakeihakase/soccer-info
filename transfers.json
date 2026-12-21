@@ -1,188 +1,197 @@
 {
-    "confirmed": [
-        {
-            "date": "2026-12-20",
-            "from": "\u30d1\u30eb\u30e1\u30a4\u30e9\u30b9\uff08\u30af\u30eb\u30bc\u30a4\u30ed\u3078\u671f\u9650\u4ed8\u304d\u79fb\u7c4d\u4e2d\uff09",
-            "player": "\u30d6\u30eb\u30fc\u30ce\u30fb\u30ed\u30c9\u30ea\u30b2\u30b9",
-            "position": "FW",
-            "source": "\u30b0\u30ec\u30df\u30aa\u516c\u5f0f\u767a\u8868\uff082026\u5e7412\u670820\u65e5\uff09",
-            "terms": "\u5b8c\u5168\u79fb\u7c4d\u30022029\u5e74\u672b\u307e\u3067\u306e3\u5e74\u5951\u7d04\u3002\u30b0\u30ec\u30df\u30aa\u306e2027\u30b7\u30fc\u30ba\u30f3\u6700\u521d\u306e\u88dc\u5f37",
-            "to": "\u30b0\u30ec\u30df\u30aa"
-        },
-        {
-            "date": "2026-12-20",
-            "from": "\u30b3\u30ea\u30f3\u30c1\u30e3\u30f3\u30b9",
-            "player": "\u30e6\u30fc\u30ea\u30fb\u30a2\u30eb\u30d9\u30eb\u30c8",
-            "position": "FW",
-            "source": "\u30b3\u30ea\u30f3\u30c1\u30e3\u30f3\u30b9\u516c\u5f0f\u767a\u8868\uff082026\u5e7412\u670820\u65e5\uff09",
-            "terms": "\u9000\u56e3\u6c7a\u5b9a\u3002\u5951\u7d04\u30922027\u5e741\u67084\u65e5\u307e\u3067\u306b\u77ed\u7e2e\u3059\u308b\u5408\u610f\u3067\u3001\u671f\u9650\u307e\u3067\u306b\u79fb\u7c4d\u304c\u6c7a\u307e\u308c\u3070\u30b3\u30ea\u30f3\u30c1\u30e3\u30f3\u30b9\u304c\u79fb\u7c4d\u91d1\u306e50%\u3092\u53d7\u3051\u53d6\u308a\u3001\u6c7a\u307e\u3089\u306a\u3051\u308c\u3070\u30d5\u30ea\u30fc\u3067\u9000\u56e3",
-            "to": "\u672a\u5b9a"
-        },
-        {
-            "date": "2026-12-20",
-            "from": "\u30b0\u30ec\u30df\u30aa",
-            "player": "\u30af\u30ea\u30b9\u30c6\u30a3\u30a2\u30f3\u30fb\u30d1\u30dc\u30f3",
-            "position": "FW",
-            "source": "\u30bf\u30b8\u30a7\u30ec\u30b9\u516c\u5f0f\u767a\u8868\uff0fOl\u00e9\u30fbTyC Sports\uff082026\u5e7412\u670820\u65e5\uff09",
-            "terms": "2029\u5e7412\u6708\u307e\u3067\u306e3\u5e74\u5951\u7d04\u3002\u30b0\u30ec\u30df\u30aa\u3068\u306e\u5951\u7d04\u6e80\u4e86\u306b\u4f34\u3046\u30d5\u30ea\u30fc\u79fb\u7c4d\u3067\u3001\u80b2\u6210\u30af\u30e9\u30d6\u307812\u5e74\u534a\u3076\u308a\u306e\u5fa9\u5e30",
-            "to": "\u30bf\u30b8\u30a7\u30ec\u30b9\u30fb\u30c7\u30fb\u30b3\u30eb\u30c9\u30d0"
-        },
-        {
-            "date": "2026-12-19",
-            "from": "\u30ed\u30b5\u30f3\u30bc\u30eb\u30b9\u30fb\u30ae\u30e3\u30e9\u30af\u30b7\u30fc",
-            "player": "\u5409\u7530\u9ebb\u4e5f",
-            "position": "DF",
-            "source": "V\u30fb\u30d5\u30a1\u30fc\u30ec\u30f3\u9577\u5d0e\uff0fJ\u30ea\u30fc\u30b0\u516c\u5f0f\u767a\u8868\uff082026\u5e7412\u670819\u65e5\uff09",
-            "terms": "\u5b8c\u5168\u79fb\u7c4d\u3002\u80cc\u756a\u53f73\u3001J\u30ea\u30fc\u30b0\u3078\u306e\u9078\u624b\u767b\u9332\u306f2027\u5e742\u67081\u65e5\u4ee5\u964d\u3002\u7d0418\u5e74\u3076\u308a\u306eJ\u30ea\u30fc\u30b0\u5fa9\u5e30",
-            "to": "V\u30fb\u30d5\u30a1\u30fc\u30ec\u30f3\u9577\u5d0e"
-        },
-        {
-            "date": "2026-12-19",
-            "from": "\u30a4\u30f3\u30c6\u30eb\uff08\u30a8\u30b9\u30c8\u30a5\u30c7\u30a3\u30a2\u30f3\u30c6\u30b9\u3078\u671f\u9650\u4ed8\u304d\u79fb\u7c4d\u4e2d\uff09",
-            "player": "\u30c8\u30de\u30b9\u30fb\u30d1\u30e9\u30b7\u30aa\u30b9",
-            "position": "DF",
-            "source": "\u30a8\u30b9\u30c8\u30a5\u30c7\u30a3\u30a2\u30f3\u30c6\u30b9\u516c\u5f0f\u767a\u8868\uff0fOl\u00e9\u30fbTyC Sports\uff082026\u5e7412\u670819\u65e5\uff09",
-            "terms": "\u5b8c\u5168\u79fb\u7c4d\u3002\u8cb7\u53d6\u30aa\u30d7\u30b7\u30e7\u30f3\u884c\u4f7f\uff08\u79fb\u7c4d\u91d1650\u4e07\u30e6\u30fc\u30ed\u3068\u5831\u9053\uff09\u30022030\u5e7412\u6708\u307e\u3067\u306e4\u5e74\u5951\u7d04",
-            "to": "\u30a8\u30b9\u30c8\u30a5\u30c7\u30a3\u30a2\u30f3\u30c6\u30b9\u30fb\u30c7\u30fb\u30e9\u30fb\u30d7\u30e9\u30bf"
-        },
-        {
-            "date": "2026-11-27",
-            "from": "\u30ea\u30fc\u30ba\u30fb\u30e6\u30ca\u30a4\u30c6\u30c3\u30c9",
-            "player": "\u7530\u4e2d\u78a7",
-            "position": "MF",
-            "source": "\u30af\u30e9\u30d6\u516c\u5f0f\u767a\u8868\uff082026\u5e7411\u670827\u65e5\uff09",
-            "terms": "2029\u5e74\u590f\u307e\u3067\u5951\u7d04\u5ef6\u9577\u3002\u51ac\u306e\u79fb\u7c4d\u306f\u306a\u3057",
-            "to": "\u30ea\u30fc\u30ba\u30fb\u30e6\u30ca\u30a4\u30c6\u30c3\u30c9\uff08\u6b8b\u7559\uff09"
-        }
-    ],
-    "note": "\u79fb\u7c4d\u6c7a\u5b9a\u306f\u516c\u5f0f\u767a\u8868\u306b\u57fa\u3065\u304f\u3082\u306e\u3001\u79fb\u7c4d\u306e\u5642\u306f\u5831\u9053\u6bb5\u968e\u306e\u60c5\u5831\u3067\u78ba\u5b9a\u60c5\u5831\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002\u79fb\u7c4d\u91d1\u3084\u6761\u4ef6\u306f\u5831\u9053\u6a5f\u95a2\u306b\u3088\u3063\u3066\u6570\u5b57\u304c\u7570\u306a\u308b\u5834\u5408\u304c\u3042\u308a\u307e\u3059\u3002",
-    "rumors": [
-        {
-            "date": "2026-12-21",
-            "from": "RB\u30e9\u30a4\u30d7\u30c4\u30a3\u30d2",
-            "player": "\u30a2\u30f3\u30c8\u30cb\u30aa\u30fb\u30cc\u30b5",
-            "position": "FW",
-            "source": "The Athletic\uff08\u30c7\u30d3\u30c3\u30c9\u30fb\u30aa\u30fc\u30f3\u30b7\u30e5\u30bf\u30a4\u30f3\u8a18\u8005\uff09\u307b\u304b",
-            "terms": "\u30a2\u30fc\u30bb\u30ca\u30eb\u304c\u6700\u512a\u5148\u30bf\u30fc\u30b2\u30c3\u30c8\u3068\u5831\u9053\u3002\u79fb\u7c4d\u91d1\u306f1\u5104\u30e6\u30fc\u30ed\u8d85\u3048\u304c\u5fc5\u8981\u3068\u3055\u308c\u30011\u6708\u306b\u52d5\u304f\u304b\u306f\u5225\u554f\u984c",
-            "to": "\u30a2\u30fc\u30bb\u30ca\u30eb\uff08\u30d1\u30ea\u30fb\u30b5\u30f3\u30b8\u30a7\u30eb\u30de\u30f3\u3001\u30c1\u30a7\u30eb\u30b7\u30fc\u306e\u540d\u524d\u3082\uff09"
-        },
-        {
-            "date": "2026-11-18",
-            "from": "\u30dc\u30fc\u30f3\u30de\u30b9",
-            "player": "\u30a2\u30ec\u30c3\u30af\u30b9\u30fb\u30b9\u30b3\u30c3\u30c8",
-            "position": "MF",
-            "source": "Sky Sports\uff082026\u5e7411\u670818\u65e5\uff09",
-            "terms": "\u30dc\u30fc\u30f3\u30de\u30b9\u306f\u6761\u4ef6\u8fbc\u307f\u3067\u6700\u59271\u5104\u30dd\u30f3\u30c9\u3092\u6c42\u3081\u308b\u898b\u8fbc\u307f\u3068\u5831\u9053\u30021\u6708\u306b\u6c7a\u307e\u3063\u305f\u308f\u3051\u3067\u306f\u306a\u3044\u3068\u660e\u8a18",
-            "to": "\u30ea\u30d0\u30d7\u30fc\u30eb\uff0f\u30c1\u30a7\u30eb\u30b7\u30fc"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30de\u30f3\u30c1\u30a7\u30b9\u30bf\u30fc\u30fb\u30e6\u30ca\u30a4\u30c6\u30c3\u30c9",
-            "player": "\u30b8\u30e7\u30b7\u30e5\u30a2\u30fb\u30b6\u30fc\u30af\u30c4\u30a3\u30fc",
-            "position": "FW",
-            "source": "Daily Mail\uff0fTEAMtalk",
-            "terms": "\u30e6\u30ca\u30a4\u30c6\u30c3\u30c9\u304c1\u6708\u306e\u4ea4\u6e09\u3092\u672c\u4eba\u306b\u8a31\u53ef\u3057\u305f\u3068\u5831\u9053",
-            "to": "\u30b3\u30e2\uff0f\u30ca\u30dd\u30ea\uff0f\u30e6\u30f4\u30a7\u30f3\u30c8\u30b9\uff08\u30d0\u30a4\u30a8\u30eb\u30f3\u30fb\u30df\u30e5\u30f3\u30d8\u30f3\u306e\u5019\u88dc\u5831\u9053\u3082\uff09"
-        },
-        {
-            "date": "2026-12-14",
-            "from": "\u30b3\u30f4\u30a7\u30f3\u30c8\u30ea\u30fc",
-            "player": "\u5742\u5143\u9054\u88d5",
-            "position": "MF",
-            "source": "\u30d5\u30c3\u30c8\u30dc\u30fc\u30eb\u30fb\u30a4\u30f3\u30b5\u30a4\u30c0\u30fc\uff082026\u5e7412\u670814\u65e5\uff09",
-            "terms": "\u53f3\u30b5\u30a4\u30c9\u306e\u88dc\u5f37\u5019\u88dc\u3068\u3057\u3066\u691c\u8a0e\u3068\u5831\u9053\u3002\u5951\u7d04\u306f\u4eca\u5b63\u672b\u307e\u3067\u3067\u30011\u6708\u304b\u3089\u4ed6\u30af\u30e9\u30d6\u3068\u4eee\u5951\u7d04\u53ef\u80fd\u3002\u516c\u5f0f\u767a\u8868\u3084\u30aa\u30d5\u30a1\u30fc\u306e\u5831\u9053\u306f\u306a\u3057",
-            "to": "\u30a2\u30b9\u30c8\u30f3\u30fb\u30f4\u30a3\u30e9"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30a2\u30fc\u30bb\u30ca\u30eb",
-            "player": "\u30de\u30eb\u30c6\u30a3\u30f3\u30fb\u30b9\u30d3\u30e1\u30f3\u30c7\u30a3",
-            "position": "MF",
-            "source": "Liverpool Echo",
-            "terms": "\u30af\u30e9\u30d6\u306f5,850\u4e07\u30dd\u30f3\u30c9\u3092\u6c42\u3081\u3066\u3044\u308b\u3068\u5831\u9053\u3002\u771f\u507d\u306f\u672a\u78ba\u8a8d",
-            "to": "\u672a\u5b9a\uff08\u9000\u56e3\u306b\u524d\u5411\u304d\u3068\u5831\u9053\uff09"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30dc\u30eb\u30b7\u30a2\u30fb\u30c9\u30eb\u30c8\u30e0\u30f3\u30c8",
-            "player": "\u30cb\u30b3\u30fb\u30b7\u30e5\u30ed\u30c3\u30bf\u30fc\u30d9\u30c3\u30af",
-            "position": "DF",
-            "source": "\u5404\u30e1\u30c7\u30a3\u30a2\u5831\u9053",
-            "terms": "\u5de6\u5229\u304d\u30bb\u30f3\u30bf\u30fc\u30d0\u30c3\u30af\u3068\u3057\u3066\u95a2\u5fc3\u3068\u5831\u9053\u3002\u30c9\u30eb\u30c8\u30e0\u30f3\u30c8\u304c\u51ac\u306b\u624b\u653e\u3059\u304b\u304c\u7126\u70b9",
-            "to": "\u30de\u30f3\u30c1\u30a7\u30b9\u30bf\u30fc\u30fb\u30e6\u30ca\u30a4\u30c6\u30c3\u30c9"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30d0\u30a4\u30a8\u30eb\u30f3\u30fb\u30df\u30e5\u30f3\u30d8\u30f3",
-            "player": "\u4f0a\u85e4\u6d0b\u8f1d",
-            "position": "DF",
-            "source": "\u30c9\u30a4\u30c4\u8a8c\u5831\u9053",
-            "terms": "\u30d0\u30a4\u30a8\u30eb\u30f3\u306f\u300c\u4e26\u5916\u308c\u3066\u826f\u3044\u300d\u30aa\u30d5\u30a1\u30fc\u4ee5\u5916\u3067\u306f1\u6708\u306b\u58f2\u3089\u306a\u3044\u65b9\u91dd\u3068\u5831\u9053\u3002\u6b8b\u7559\u304c\u57fa\u672c\u7dda",
-            "to": "\u30dc\u30eb\u30b7\u30a2\u30fb\u30e1\u30f3\u30d2\u30a7\u30f3\u30b0\u30e9\u30fc\u30c8\u30d0\u30c3\u30cf\uff0f\u30cf\u30f3\u30d6\u30eb\u30ac\u30fcSV\uff08\u95a2\u5fc3\uff09"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30de\u30a4\u30f3\u30c4",
-            "player": "\u4f50\u91ce\u6d77\u821f",
-            "position": "MF",
-            "source": "\u5404\u30e1\u30c7\u30a3\u30a2\u5831\u9053",
-            "terms": "\u30de\u30a4\u30f3\u30c4\u306e\u30cf\u30a4\u30c7\u30eb\u53d6\u7de0\u5f79\u304c\u51ac\u306e\u58f2\u5374\u3092\u5426\u5b9a\u3057\u306a\u304b\u3063\u305f\u3068\u5831\u9053\u3002\u30aa\u30d5\u30a1\u30fc\u6b21\u7b2c\u3067\u52d5\u304f\u53ef\u80fd\u6027",
-            "to": "\u672a\u5b9a"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30e6\u30f4\u30a7\u30f3\u30c8\u30b9",
-            "player": "\u30b1\u30ca\u30f3\u30fb\u30e6\u30eb\u30c7\u30a3\u30ba",
-            "position": "FW",
-            "source": "\u5404\u30e1\u30c7\u30a3\u30a2\u5831\u9053",
-            "terms": "\u82e5\u624b\u30a8\u30fc\u30b9\u3092\u51ac\u306b\u5f15\u304d\u629c\u304f\u306e\u306f\u96e3\u3057\u304f\u3001\u590f\u306e\u8a71\u306b\u306a\u308b\u53ef\u80fd\u6027\u304c\u9ad8\u3044",
-            "to": "\u30a2\u30fc\u30bb\u30ca\u30eb"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30ea\u30d0\u30d7\u30fc\u30eb",
-            "player": "\u30d5\u30a7\u30c7\u30ea\u30b3\u30fb\u30ad\u30a8\u30fc\u30b6",
-            "position": "FW",
-            "source": "\u5404\u30e1\u30c7\u30a3\u30a2\u5831\u9053",
-            "terms": "\u30ec\u30f3\u30bf\u30eb\u79fb\u7c4d\u3092\u5e0c\u671b\u3057\u3066\u3044\u308b\u3068\u5831\u9053\u3002\u51fa\u5834\u6a5f\u4f1a\u3092\u6c42\u3081\u308b\u5f62",
-            "to": "\u30b3\u30e2\uff0f\u30e9\u30c4\u30a3\u30aa\uff0f\u30ed\u30fc\u30de"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30a2\u30c8\u30ec\u30c6\u30a3\u30b3\u30fb\u30de\u30c9\u30ea\u30fc\u30c9",
-            "player": "\u30b8\u30e5\u30ea\u30a2\u30f3\u30fb\u30a2\u30eb\u30d0\u30ec\u30b9",
-            "position": "FW",
-            "source": "\u5404\u30e1\u30c7\u30a3\u30a2\u5831\u9053",
-            "terms": "\u5019\u88dc\u30ea\u30b9\u30c8\u306b\u5165\u308c\u305f\u3068\u5831\u9053\u3002\u73fe\u6642\u70b9\u3067\u306f\u95a2\u5fc3\u6bb5\u968e",
-            "to": "\u30d1\u30ea\u30fb\u30b5\u30f3\u30b8\u30a7\u30eb\u30de\u30f3"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30d0\u30ec\u30f3\u30b7\u30a2",
-            "player": "\u4f50\u85e4\u9f8d\u4e4b\u4ecb",
-            "position": "MF",
-            "source": "\u30ab\u30c7\u30ca\u30fb\u30bb\u30eb",
-            "terms": "\u51ac\u306e\u30ec\u30f3\u30bf\u30eb\u653e\u51fa\u3067\u30af\u30e9\u30d6\u3068\u672c\u4eba\u5074\u304c\u5408\u610f\u3057\u305f\u3068\u5831\u9053\u3002\u30d0\u30ec\u30f3\u30b7\u30a2\u306e\u30d6\u30e9\u30a6\u30ea\u30aa\u30fb\u30d0\u30b9\u30b1\u30b9SD\u3082\u300c\u304a\u305d\u3089\u304f\u51fa\u3066\u3044\u304f\u300d\u3068\u767a\u8a00",
-            "to": "\u30b5\u30d0\u30c7\u30eb\uff0f\u30d6\u30eb\u30b4\u30b9\uff0f\u30c6\u30cd\u30ea\u30d5\u30a7\u306a\u3069\uff08\u30b9\u30da\u30a4\u30f3\u56fd\u5185\u3092\u512a\u5148\uff09"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30ea\u30d0\u30d7\u30fc\u30eb",
-            "player": "\u9060\u85e4\u822a",
-            "position": "MF",
-            "source": "\u5404\u30e1\u30c7\u30a3\u30a2\u5831\u9053",
-            "terms": "\u3075\u304f\u3089\u306f\u304e\u306e\u8ca0\u50b7\u3067\u5fa9\u5e30\u306f1\u6708\u521d\u3081\u306e\u898b\u8fbc\u307f\u3068\u5831\u9053\u3055\u308c\u30011\u6708\u306e\u79fb\u7c4d\u306f\u96e3\u3057\u304f\u306a\u3063\u305f\u3068\u3055\u308c\u308b\u3002\u5951\u7d04\u306f2027\u5e746\u6708\u307e\u3067",
-            "to": "\u672a\u5b9a"
-        },
-        {
-            "date": "2026-12-21",
-            "from": "\u30e2\u30ca\u30b3",
-            "player": "\u5357\u91ce\u62d3\u5b9f",
-            "position": "FW",
-            "source": "\u5730\u5143\u7d19\u5831\u9053",
-            "terms": "\u30e2\u30ca\u30b3\u304c\u5951\u7d04\u5ef6\u9577\u4ea4\u6e09\u3092\u307e\u3060\u59cb\u3081\u3066\u3044\u306a\u3044\u3068\u5831\u9053\u3002\u4eca\u3059\u3050\u52d5\u304f\u8a71\u3067\u306f\u306a\u304f\u3001\u5951\u7d04\u306e\u6b8b\u308a\u671f\u9593\u6b21\u7b2c\u3067\u590f\u306e\u8a71\u984c\u306b",
-            "to": "\u672a\u5b9a"
-        }
-    ],
-    "updated": "2026-12-21"
+  "confirmed": [
+    {
+      "date": "2026-12-21",
+      "from": "トッテナム・ホットスパー",
+      "player": "リシャルリソン",
+      "position": "FW",
+      "source": "BBC／The Guardian／ファブリツィオ・ロマーノ／The Sun（2026年12月21日）",
+      "terms": "移籍で口頭合意と複数大手メディアが報道。移籍金1,000万ユーロ＋出来高200万ユーロ、将来の売却益の20%をトッテナムが受け取る条件。メディカル予定で、公式発表待ち。契約年数は未公表",
+      "to": "トラブゾンスポル"
+    },
+    {
+      "date": "2026-12-20",
+      "from": "パルメイラス（クルゼイロへ期限付き移籍中）",
+      "player": "ブルーノ・ロドリゲス",
+      "position": "FW",
+      "source": "グレミオ公式発表（2026年12月20日）",
+      "terms": "完全移籍。2029年末までの3年契約。グレミオの2027シーズン最初の補強",
+      "to": "グレミオ"
+    },
+    {
+      "date": "2026-12-20",
+      "from": "コリンチャンス",
+      "player": "ユーリ・アルベルト",
+      "position": "FW",
+      "source": "コリンチャンス公式発表（2026年12月20日）",
+      "terms": "退団決定。契約を2027年1月4日までに短縮する合意で、期限までに移籍が決まればコリンチャンスが移籍金の50%を受け取り、決まらなければフリーで退団",
+      "to": "未定"
+    },
+    {
+      "date": "2026-12-20",
+      "from": "グレミオ",
+      "player": "クリスティアン・パボン",
+      "position": "FW",
+      "source": "タジェレス公式発表／Olé・TyC Sports（2026年12月20日）",
+      "terms": "2029年12月までの3年契約。グレミオとの契約満了に伴うフリー移籍で、育成クラブへ12年半ぶりの復帰",
+      "to": "タジェレス・デ・コルドバ"
+    },
+    {
+      "date": "2026-12-19",
+      "from": "ロサンゼルス・ギャラクシー",
+      "player": "吉田麻也",
+      "position": "DF",
+      "source": "V・ファーレン長崎／Jリーグ公式発表（2026年12月19日）",
+      "terms": "完全移籍。背番号3、Jリーグへの選手登録は2027年2月1日以降。約18年ぶりのJリーグ復帰",
+      "to": "V・ファーレン長崎"
+    },
+    {
+      "date": "2026-12-19",
+      "from": "インテル（エストゥディアンテスへ期限付き移籍中）",
+      "player": "トマス・パラシオス",
+      "position": "DF",
+      "source": "エストゥディアンテス公式発表／Olé・TyC Sports（2026年12月19日）",
+      "terms": "完全移籍。買取オプション行使（移籍金650万ユーロと報道）。2030年12月までの4年契約",
+      "to": "エストゥディアンテス・デ・ラ・プラタ"
+    },
+    {
+      "date": "2026-11-27",
+      "from": "リーズ・ユナイテッド",
+      "player": "田中碧",
+      "position": "MF",
+      "source": "クラブ公式発表（2026年11月27日）",
+      "terms": "2029年夏まで契約延長。冬の移籍はなし",
+      "to": "リーズ・ユナイテッド（残留）"
+    }
+  ],
+  "note": "移籍決定は公式発表に基づくもの、移籍の噂は報道段階の情報で確定情報ではありません。移籍金や条件は報道機関によって数字が異なる場合があります。",
+  "rumors": [
+    {
+      "date": "2026-12-21",
+      "from": "RBライプツィヒ",
+      "player": "アントニオ・ヌサ",
+      "position": "FW",
+      "source": "The Athletic（デビッド・オーンシュタイン記者）ほか",
+      "terms": "アーセナルが最優先ターゲットと報道。移籍金は1億ユーロ超えが必要とされ、1月に動くかは別問題",
+      "to": "アーセナル（パリ・サンジェルマン、チェルシーの名前も）"
+    },
+    {
+      "date": "2026-11-18",
+      "from": "ボーンマス",
+      "player": "アレックス・スコット",
+      "position": "MF",
+      "source": "Sky Sports（2026年11月18日）",
+      "terms": "ボーンマスは条件込みで最大1億ポンドを求める見込みと報道。1月に決まったわけではないと明記",
+      "to": "リバプール／チェルシー"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "マンチェスター・ユナイテッド",
+      "player": "ジョシュア・ザークツィー",
+      "position": "FW",
+      "source": "Daily Mail／TEAMtalk",
+      "terms": "ユナイテッドが1月の交渉を本人に許可したと報道",
+      "to": "コモ／ナポリ／ユヴェントス（バイエルン・ミュンヘンの候補報道も）"
+    },
+    {
+      "date": "2026-12-14",
+      "from": "コヴェントリー",
+      "player": "坂元達裕",
+      "position": "MF",
+      "source": "フットボール・インサイダー（2026年12月14日）",
+      "terms": "右サイドの補強候補として検討と報道。契約は今季末までで、1月から他クラブと仮契約可能。公式発表やオファーの報道はなし",
+      "to": "アストン・ヴィラ"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "アーセナル",
+      "player": "マルティン・スビメンディ",
+      "position": "MF",
+      "source": "Liverpool Echo",
+      "terms": "クラブは5,850万ポンドを求めていると報道。真偽は未確認",
+      "to": "未定（退団に前向きと報道）"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "ボルシア・ドルトムント",
+      "player": "ニコ・シュロッターベック",
+      "position": "DF",
+      "source": "各メディア報道",
+      "terms": "左利きセンターバックとして関心と報道。ドルトムントが冬に手放すかが焦点",
+      "to": "マンチェスター・ユナイテッド"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "バイエルン・ミュンヘン",
+      "player": "伊藤洋輝",
+      "position": "DF",
+      "source": "ドイツ誌報道",
+      "terms": "バイエルンは「並外れて良い」オファー以外では1月に売らない方針と報道。残留が基本線",
+      "to": "ボルシア・メンヒェングラートバッハ／ハンブルガーSV（関心）"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "マインツ",
+      "player": "佐野海舟",
+      "position": "MF",
+      "source": "各メディア報道",
+      "terms": "マインツのハイデル取締役が冬の売却を否定しなかったと報道。オファー次第で動く可能性",
+      "to": "未定"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "ユヴェントス",
+      "player": "ケナン・ユルディズ",
+      "position": "FW",
+      "source": "各メディア報道",
+      "terms": "若手エースを冬に引き抜くのは難しく、夏の話になる可能性が高い",
+      "to": "アーセナル"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "リバプール",
+      "player": "フェデリコ・キエーザ",
+      "position": "FW",
+      "source": "各メディア報道",
+      "terms": "レンタル移籍を希望していると報道。出場機会を求める形",
+      "to": "コモ／ラツィオ／ローマ"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "アトレティコ・マドリード",
+      "player": "ジュリアン・アルバレス",
+      "position": "FW",
+      "source": "各メディア報道",
+      "terms": "候補リストに入れたと報道。現時点では関心段階",
+      "to": "パリ・サンジェルマン"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "バレンシア",
+      "player": "佐藤龍之介",
+      "position": "MF",
+      "source": "カデナ・セル",
+      "terms": "冬のレンタル放出でクラブと本人側が合意したと報道。バレンシアのブラウリオ・バスケスSDも「おそらく出ていく」と発言",
+      "to": "サバデル／ブルゴス／テネリフェなど（スペイン国内を優先）"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "リバプール",
+      "player": "遠藤航",
+      "position": "MF",
+      "source": "各メディア報道",
+      "terms": "ふくらはぎの負傷で復帰は1月初めの見込みと報道され、1月の移籍は難しくなったとされる。契約は2027年6月まで",
+      "to": "未定"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "モナコ",
+      "player": "南野拓実",
+      "position": "FW",
+      "source": "地元紙報道",
+      "terms": "モナコが契約延長交渉をまだ始めていないと報道。今すぐ動く話ではなく、契約の残り期間次第で夏の話題に",
+      "to": "未定"
+    }
+  ],
+  "updated": "2026-12-21"
 }
