@@ -55,6 +55,10 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 .featured{border:1px solid var(--accent)}
 .featured .league{color:var(--accent);font-size:12px;font-weight:800}
 .featured .why{color:var(--muted);font-size:13px;margin-top:6px}
+#transfer-banner{display:none;background:linear-gradient(135deg,#14532d,#166534);border:1px solid var(--accent);border-radius:12px;padding:12px 14px;margin:14px 0;cursor:pointer}
+#transfer-banner .label{font-size:12px;font-weight:800;color:#bbf7d0;letter-spacing:.08em}
+#transfer-banner .item{font-weight:700;margin-top:4px}
+#transfer-banner .more{font-size:12px;color:#bbf7d0;margin-top:6px}
 @media(max-width:640px){th.hide,td.hide{display:none}h1{font-size:22px}}
 </style>
 </head>
@@ -64,6 +68,7 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 <div class="sub">Jリーグ・欧州5大リーグ・南米・欧州カップ戦の順位、試合結果、得点ランキング、所属選手を無料で。データは公開APIから自動取得します。</div>
 <div id="ad-top" class="ad"></div>
 <nav id="nav"></nav>
+<div id="transfer-banner" role="button" tabindex="0" title="移籍情報ページへ"></div>
 </header>
 <main id="app"><p class="muted">読み込み中…</p></main>
 <footer>
@@ -365,8 +370,31 @@ function route(){
   const league=LEAGUES.find(l=>l.code===code)||LEAGUES[0];
   showLeague(league);
 }
+
+/* 移籍速報バナー：transfers.json の最新日付の確定移籍を最大3件表示する。
+   選手名・チーム名は transfers.json の表記（公式の漢字・カタカナ）をそのまま使い、推測で変換しない。 */
+async function loadTransferBanner(){
+  const el=document.getElementById("transfer-banner");
+  if(!el)return;
+  try{
+    const data=await getJSON("transfers.json");
+    const confirmed=(Array.isArray(data.confirmed)?data.confirmed:[]).filter(t=>t&&t.player);
+    if(!confirmed.length)return;
+    const latest=confirmed.map(t=>t.date||"").sort().pop();
+    const items=confirmed.filter(t=>(t.date||"")===latest).slice(0,3);
+    let html="<div class='label'>⚡ 移籍速報（確定）"+(latest?" "+esc(latest):"")+"</div>";
+    for(const t of items){
+      html+="<div class='item'>"+esc(t.player)+"："+esc(t.from||"")+" → "+esc(t.to||"")+"</div>";
+    }
+    html+="<div class='more'>移籍情報ページで詳細・出典を見る ›</div>";
+    el.innerHTML=html; el.style.display="block";
+    const go=()=>{location.hash="__transfers";};
+    el.onclick=go;
+    el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}};
+  }catch(e){/* バナーは補助表示のため、取得失敗時は非表示のまま */}
+}
 window.addEventListener("hashchange",route);
-renderAds();route();
+renderAds();loadTransferBanner();route();
 </script>
 </body>
 </html>
