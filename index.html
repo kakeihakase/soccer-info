@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>欧州サッカー情報サイト | 順位・結果・移籍・スター候補生</title>
+<title>欧州サッカー情報サイト | 順位・結果・今週の注目試合・移籍</title>
 <meta name="description" content="Jリーグ、欧州5大リーグ、チャンピオンズリーグ、ヨーロッパリーグ、南米リーグの順位表・試合結果・得点ランキング・所属選手を無料で見られるサッカー情報サイト。">
 <link rel="canonical" href="https://kakeihakase.github.io/soccer-info/">
 <meta property="og:type" content="website">
@@ -52,6 +52,9 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 .badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;vertical-align:2px;margin-left:8px}
 .badge.confirmed{background:var(--accent);color:#052e16}
 .badge.rumor{background:#f59e0b;color:#451a03}
+.featured{border:1px solid var(--accent)}
+.featured .league{color:var(--accent);font-size:12px;font-weight:800}
+.featured .why{color:var(--muted);font-size:13px;margin-top:6px}
 @media(max-width:640px){th.hide,td.hide{display:none}h1{font-size:22px}}
 </style>
 </head>
@@ -84,7 +87,7 @@ const LEAGUES=[
  {group:"欧州カップ戦",code:"uefa.champions",name:"UEFAチャンピオンズリーグ",country:"欧州"},
  {group:"欧州カップ戦",code:"uefa.europa",name:"UEFAヨーロッパリーグ",country:"欧州"},
 ];
-const SPECIAL=[{code:"__stars",name:"スター候補生"},{code:"__transfers",name:"移籍情報"}];
+const SPECIAL=[{code:"__featured",name:"今週の注目試合"},{code:"__stars",name:"スター候補生"},{code:"__transfers",name:"移籍情報"}];
 /* よく知られた選手のカタカナ表記（無い選手は原名表示） */
 const KANA={"Erling Haaland":"アーリング・ハーランド","Mohamed Salah":"モハメド・サラー","Bukayo Saka":"ブカヨ・サカ","Cole Palmer":"コール・パーマー","Kylian Mbappé":"キリアン・ムバッペ","Lamine Yamal":"ラミン・ヤマル","Vinícius Júnior":"ヴィニシウス・ジュニオール","Jude Bellingham":"ジュード・ベリンガム","Robert Lewandowski":"ロベルト・レヴァンドフスキ","Harry Kane":"ハリー・ケイン","Jamal Musiala":"ジャマル・ムシアラ","Florian Wirtz":"フロリアン・ヴィルツ","Lautaro Martínez":"ラウタロ・マルティネス","Victor Osimhen":"ヴィクター・オシムヘン","Ousmane Dembélé":"ウスマン・デンベレ","Takefusa Kubo":"久保建英","Kaoru Mitoma":"三笘薫","Wataru Endo":"遠藤航","Daichi Kamada":"鎌田大地","Takehiro Tomiyasu":"冨安健洋","Ritsu Doan":"堂安律","Hidemasa Morita":"守田英正","Ko Itakura":"板倉滉","Yukinari Sugawara":"菅原由勢","Ao Tanaka":"田中碧","Zion Suzuki":"鈴木彩艶","Koki Ogawa":"小川航基","Keito Nakamura":"中村敬斗","Junya Ito":"伊東純也","Daizen Maeda":"前田大然","Reo Hatate":"旗手怜央","Kyogo Furuhashi":"古橋亨梧","Cristiano Ronaldo":"クリスティアーノ・ロナウド","Lionel Messi":"リオネル・メッシ","Neymar":"ネイマール","Son Heung-Min":"ソン・フンミン","Heung-Min Son":"ソン・フンミン","Kevin De Bruyne":"ケヴィン・デ・ブライネ","Bruno Fernandes":"ブルーノ・フェルナンデス","Declan Rice":"デクラン・ライス","Phil Foden":"フィル・フォーデン","Rodri":"ロドリ","Pedri":"ペドリ","Raphinha":"ハフィーニャ","Antoine Griezmann":"アントワーヌ・グリーズマン","Julián Álvarez":"フリアン・アルバレス","Khvicha Kvaratskhelia":"フヴィチャ・クヴァラツヘリア","Rafael Leão":"ラファエル・レオン","Christian Pulisic":"クリスチャン・プリシッチ","Joshua Kimmich":"ヨシュア・キミッヒ","Serhou Guirassy":"セール・ギラシ","Viktor Gyökeres":"ヴィクトル・ギョケレシュ","Alexander Isak":"アレクサンデル・イサク","Ollie Watkins":"オリー・ワトキンス","Dominic Solanke":"ドミニク・ソランケ"};
 const kana=n=>KANA[n]?KANA[n]+"（"+n+"）":n;
@@ -291,9 +294,72 @@ async function showTransfers(){
   }
   window.scrollTo(0,0);
 }
+
+/* 今週の注目試合：今後7日間の予定試合を全リーグから集め、順位表の上位同士・勝点差の小さい対戦を優先表示する。
+   チーム名は既存の teamLabel（Jリーグは公式漢字・カタカナ辞書、それ以外は原名）を使い、推測で漢字を当てない。 */
+async function showFeatured(){
+  renderNav("__featured");
+  const app=document.getElementById("app");
+  app.innerHTML="<h2>今週の注目試合</h2><p class='muted'>今後7日間の試合予定を集めています…</p>";
+  const now=Date.now(), week=now+7*24*60*60*1000;
+  const fmtDate=d=>d.toLocaleString("ja-JP",{month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"});
+  const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+  const range=ymd(new Date(now))+"-"+ymd(new Date(week));
+  const all=[];
+  await Promise.all(LEAGUES.map(async l=>{
+    try{
+      const [sb,st]=await Promise.all([
+        getJSON(API+"/site/v2/sports/soccer/"+l.code+"/scoreboard?dates="+range+"&limit=100"),
+        cached(l.code+"-st",API+"/v2/sports/soccer/"+l.code+"/standings").catch(()=>null)
+      ]);
+      const rank={},pts={};
+      for(const g of standingsEntries(st))g.entries.forEach((e,i)=>{
+        const id=(e.team||{}).id; if(!id)return;
+        rank[id]=Number(stat(e,"rank"))||i+1; pts[id]=Number(stat(e,"points"))||0;
+      });
+      for(const ev of (sb.events||[])){
+        const when=new Date(ev.date).getTime();
+        if(!(when>=now-3*60*60*1000&&when<=week))continue;
+        const comp=(ev.competitions||[])[0]||{};const cs=comp.competitors||[];
+        const home=cs.find(c=>c.homeAway==="home")||cs[0]||{},away=cs.find(c=>c.homeAway==="away")||cs[1]||{};
+        const hid=(home.team||{}).id,aid=(away.team||{}).id;
+        const hr=rank[hid],ar=rank[aid];
+        let score=0,why=[];
+        if(hr&&ar){
+          if(hr<=6&&ar<=6){score+=50;why.push("上位同士の直接対決（"+hr+"位 vs "+ar+"位）");}
+          else if(hr<=4||ar<=4){score+=25;why.push("上位チーム（"+Math.min(hr,ar)+"位）が登場");}
+          const diff=Math.abs((pts[hid]||0)-(pts[aid]||0));
+          if(diff<=3){score+=20;why.push("勝点差"+diff+"の拮抗した対戦");}
+          if(hr>=16&&ar>=16){score+=15;why.push("残留争いの直接対決（"+hr+"位 vs "+ar+"位）");}
+        }
+        if(l.code==="uefa.champions"||l.code==="uefa.europa"){score+=30;why.push("欧州カップ戦");}
+        if(l.code==="jpn.1"){score+=10;why.push("J1リーグ");}
+        all.push({league:l,ev,home,away,hr,ar,score,why,when});
+      }
+    }catch(e){}
+  }));
+  all.sort((a,b)=>(b.score-a.score)||(a.when-b.when));
+  const top=all.slice(0,12);
+  let html="<h2>今週の注目試合</h2><p class='muted'>今後7日間の予定試合（"+all.length+"試合）から、順位表の上位同士・勝点差の小さい対戦・欧州カップ戦を優先して表示しています。日時は日本時間、データ出典はESPN公開APIです。順位・勝点は取得時点のものです。</p>";
+  if(!top.length)html+="<div class='card'>今後7日間に表示できる予定試合がありませんでした。時間をおいて再読み込みしてください。</div>";
+  for(const m of top){
+    const date=new Date(m.ev.date);
+    const hName=teamLabel(m.league.code,(m.home.team||{}).displayName||"");
+    const aName=teamLabel(m.league.code,(m.away.team||{}).displayName||"");
+    const rankTxt=(m.hr&&m.ar)?("（"+m.hr+"位 vs "+m.ar+"位）"):"";
+    html+="<div class='match featured'><div><div class='league'>"+esc(m.league.name)+"</div>"
+      +esc(hName)+" vs "+esc(aName)+esc(rankTxt)
+      +"<div class='meta'>"+esc(fmtDate(date))+"</div>"
+      +(m.why.length?"<div class='why'>注目理由："+esc(m.why.join("・"))+"</div>":"")
+      +"</div><div class='score'>vs</div></div>";
+  }
+  html+="<p class='muted'>各リーグの順位表・結果は上のリーグ名タブから確認できます。</p>";
+  app.innerHTML=html;window.scrollTo(0,0);
+}
 function goLeague(code){const l=LEAGUES.find(x=>x.code===code)||LEAGUES[0];if(location.hash==="#"+code)showLeague(l);else location.hash=code;}
 function route(){
   const code=(location.hash||"").replace("#","")||"jpn.1";
+  if(code==="__featured")return showFeatured();
   if(code==="__stars")return showStars();
   if(code==="__transfers")return showTransfers();
   const league=LEAGUES.find(l=>l.code===code)||LEAGUES[0];
