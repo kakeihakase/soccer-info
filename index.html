@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>欧州サッカー情報サイト | 順位・結果・代表チーム・今週の注目試合・移籍</title>
-<meta name="description" content="Jリーグ、欧州5大リーグ、チャンピオンズリーグ、ヨーロッパリーグ、南米リーグの順位表・試合結果・得点ランキング・所属選手と、日本代表など代表チームの試合・招集メンバーを無料で見られるサッカー情報サイト。">
+<title>欧州サッカー情報サイト | 順位・結果・代表チーム・ワールドカップ特集・今週の注目試合・移籍</title>
+<meta name="description" content="Jリーグ、欧州5大リーグ、チャンピオンズリーグ、ヨーロッパリーグ、南米リーグの順位表・試合結果・得点ランキング・所属選手と、日本代表など代表チームの試合・招集メンバー、FIFAワールドカップのグループ順位・試合結果・日程を無料で見られるサッカー情報サイト。">
 <link rel="canonical" href="https://kakeihakase.github.io/soccer-info/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="欧州サッカー情報サイト | 順位・結果・得点ランキング">
@@ -92,7 +92,7 @@ const LEAGUES=[
  {group:"欧州カップ戦",code:"uefa.champions",name:"UEFAチャンピオンズリーグ",country:"欧州"},
  {group:"欧州カップ戦",code:"uefa.europa",name:"UEFAヨーロッパリーグ",country:"欧州"},
 ];
-const SPECIAL=[{code:"__national",name:"代表チーム"},{code:"__featured",name:"今週の注目試合"},{code:"__stars",name:"スター候補生"},{code:"__transfers",name:"移籍情報"}];
+const SPECIAL=[{code:"__national",name:"代表チーム"},{code:"__worldcup",name:"ワールドカップ特集"},{code:"__featured",name:"今週の注目試合"},{code:"__stars",name:"スター候補生"},{code:"__transfers",name:"移籍情報"}];
 /* よく知られた選手のカタカナ表記（無い選手は原名表示） */
 const KANA={"Erling Haaland":"アーリング・ハーランド","Mohamed Salah":"モハメド・サラー","Bukayo Saka":"ブカヨ・サカ","Cole Palmer":"コール・パーマー","Kylian Mbappé":"キリアン・ムバッペ","Lamine Yamal":"ラミン・ヤマル","Vinícius Júnior":"ヴィニシウス・ジュニオール","Jude Bellingham":"ジュード・ベリンガム","Robert Lewandowski":"ロベルト・レヴァンドフスキ","Harry Kane":"ハリー・ケイン","Jamal Musiala":"ジャマル・ムシアラ","Florian Wirtz":"フロリアン・ヴィルツ","Lautaro Martínez":"ラウタロ・マルティネス","Victor Osimhen":"ヴィクター・オシムヘン","Ousmane Dembélé":"ウスマン・デンベレ","Takefusa Kubo":"久保建英","Kaoru Mitoma":"三笘薫","Wataru Endo":"遠藤航","Daichi Kamada":"鎌田大地","Takehiro Tomiyasu":"冨安健洋","Ritsu Doan":"堂安律","Hidemasa Morita":"守田英正","Ko Itakura":"板倉滉","Yukinari Sugawara":"菅原由勢","Ao Tanaka":"田中碧","Zion Suzuki":"鈴木彩艶","Koki Ogawa":"小川航基","Keito Nakamura":"中村敬斗","Junya Ito":"伊東純也","Daizen Maeda":"前田大然","Reo Hatate":"旗手怜央","Kyogo Furuhashi":"古橋亨梧","Cristiano Ronaldo":"クリスティアーノ・ロナウド","Lionel Messi":"リオネル・メッシ","Neymar":"ネイマール","Son Heung-Min":"ソン・フンミン","Heung-Min Son":"ソン・フンミン","Kevin De Bruyne":"ケヴィン・デ・ブライネ","Bruno Fernandes":"ブルーノ・フェルナンデス","Declan Rice":"デクラン・ライス","Phil Foden":"フィル・フォーデン","Rodri":"ロドリ","Pedri":"ペドリ","Raphinha":"ハフィーニャ","Antoine Griezmann":"アントワーヌ・グリーズマン","Julián Álvarez":"フリアン・アルバレス","Khvicha Kvaratskhelia":"フヴィチャ・クヴァラツヘリア","Rafael Leão":"ラファエル・レオン","Christian Pulisic":"クリスチャン・プリシッチ","Joshua Kimmich":"ヨシュア・キミッヒ","Serhou Guirassy":"セール・ギラシ","Viktor Gyökeres":"ヴィクトル・ギョケレシュ","Alexander Isak":"アレクサンデル・イサク","Ollie Watkins":"オリー・ワトキンス","Dominic Solanke":"ドミニク・ソランケ"};
 const kana=n=>KANA[n]?KANA[n]+"（"+n+"）":n;
@@ -468,10 +468,101 @@ async function showNationalTeam(teamId){
 }
 async function showNational(){return showNationalTeam("627");}
 
+/* ワールドカップ特集：ESPN公開API（fifa.world）の standings（全グループ順位）と
+   scoreboard（試合日程・結果）を表示する。scoreboard はまず通常取得で大会シーズンの年を
+   確認し、dates=<年>&limit=200 でその大会の全試合を取得する（年範囲指定は400になるため）。
+   国名は JCOUNTRY の日本語表記（natCountry）を使い、推測で漢字を当てない。
+   日本代表（チームID 627）の行・試合は緑枠で強調する。 */
+function wcStageLabel(note){
+  const s=String(note||"").replace(/^FIFA World Cup,\s*/,"");
+  const m={"Round of 32":"ラウンド32","Round of 16":"ラウンド16","Quarterfinals":"準々決勝","Semifinals":"準決勝","3rd-Place Match":"3位決定戦","Final":"決勝"};
+  if(m[s])return m[s];
+  return s.replace(/^Group\s+/,"グループ");
+}
+function wcMatchHtml(ev){
+  const comp=(ev.competitions||[])[0]||{},cs=comp.competitors||[];
+  const home=cs.find(c=>c.homeAway==="home")||cs[0]||{},away=cs.find(c=>c.homeAway==="away")||cs[1]||{};
+  const isJapan=c=>String((c.team||{}).id)==="627"||(c.team||{}).displayName==="Japan";
+  const japan=isJapan(home)||isJapan(away);
+  const type=(ev.status&&ev.status.type)||{};
+  const date=new Date(ev.date);
+  const done=!!type.completed, live=type.state==="in";
+  const short=type.shortDetail||"";
+  const st=done?({"FT":"試合終了","AET":"延長終了","Pens":"PK戦終了"}[short]||"試合終了")
+        :live?("試合中"+(short?"（"+short+"）":"")):"予定";
+  const sc=c=>{const v=c.score;if(v===undefined||v===null)return "-";return (typeof v==="object")?(v.displayValue??v.value??"-"):v;};
+  let score=(done||live)?esc(sc(home))+" - "+esc(sc(away)):"vs";
+  if((done||live)&&home.shootoutScore!==undefined&&away.shootoutScore!==undefined)
+    score+="<div class='meta'>PK "+esc(home.shootoutScore)+" - "+esc(away.shootoutScore)+"</div>";
+  const stage=wcStageLabel(comp.altGameNote);
+  return "<div class='match'"+(japan?" style='border:2px solid #22c55e'":"")+"><div>"
+    +esc(natCountry((home.team||{}).displayName||""))
+    +(japan?"<span class='badge confirmed'>日本代表</span>":"")
+    +"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{year:"numeric",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"}))
+    +(stage?" ・ "+esc(stage):"")+" ・ "+esc(st)+"</div></div>"
+    +"<div class='score'>"+score+"</div>"
+    +"<div style='text-align:right'>"+esc(natCountry((away.team||{}).displayName||""))+"</div></div>";
+}
+async function showWorldCup(){
+  renderNav("__worldcup");
+  const app=document.getElementById("app");
+  app.innerHTML="<h2>ワールドカップ特集</h2><p class='muted'>FIFAワールドカップのデータ取得中…</p>";
+  const [standings,board]=await Promise.all([
+    cached("nat-wc-standings",API+"/v2/sports/soccer/fifa.world/standings").catch(()=>null),
+    cached("wc-scoreboard",API+"/site/v2/sports/soccer/fifa.world/scoreboard?limit=200").catch(()=>null),
+  ]);
+  /* 大会シーズンの年で全試合を取得し直す（取得できない場合は通常取得分を使う） */
+  let events=(board&&board.events)||[];
+  const season=(board&&board.leagues&&board.leagues[0]&&board.leagues[0].season)||{};
+  const year=season.year;
+  if(year){
+    const full=await cached("wc-scoreboard-"+year,API+"/site/v2/sports/soccer/fifa.world/scoreboard?dates="+year+"&limit=200").catch(()=>null);
+    if(full&&Array.isArray(full.events)&&full.events.length)events=full.events;
+  }
+  events=events.slice().sort((a,b)=>new Date(a.date)-new Date(b.date));
+  const groups=standingsEntries(standings);
+  if(!groups.length&&!events.length){
+    app.innerHTML="<h2>ワールドカップ特集</h2><div class='card'>ワールドカップの情報はありません。時間をおいて再読み込みしてください。</div>";
+    window.scrollTo(0,0);return;
+  }
+  let html="<h2>ワールドカップ特集</h2>";
+  html+="<p class='muted'>"+(year?esc(year)+"年 ":"")+"FIFAワールドカップのグループ順位（全"+groups.length+"グループ）・試合結果・今後の日程を表示します。日本代表の試合と順位は緑枠で強調しています。日時は日本時間、データ出典はESPN公開APIで、順位・勝点は取得時点のものです。</p>";
+  const now=Date.now();
+  const isDone=ev=>!!(ev.status&&ev.status.type&&ev.status.type.completed);
+  const japanMatches=events.filter(ev=>((ev.competitions||[])[0]||{}).competitors
+    &&((ev.competitions||[])[0].competitors||[]).some(c=>String((c.team||{}).id)==="627"||(c.team||{}).displayName==="Japan"));
+  html+="<h3>日本代表の試合</h3>";
+  html+=japanMatches.length?japanMatches.map(wcMatchHtml).join(""):"<div class='card'>日本代表の試合の情報はありません。</div>";
+  const past=events.filter(ev=>isDone(ev)||new Date(ev.date).getTime()<=now).slice(-12).reverse();
+  html+="<h3>直近の試合結果</h3>";
+  html+=past.length?past.map(wcMatchHtml).join(""):"<div class='card'>直近の試合結果の情報はありません。</div>";
+  const future=events.filter(ev=>!isDone(ev)&&new Date(ev.date).getTime()>now).slice(0,16);
+  html+="<h3>今後の試合日程</h3>";
+  html+=future.length?future.map(wcMatchHtml).join(""):"<div class='card'>今後の試合日程の情報はありません。</div>";
+  /* グループ順位（全グループ） */
+  html+="<h3>グループ順位</h3>";
+  if(!groups.length)html+="<div class='card'>グループ順位の情報はありません。</div>";
+  for(const g of groups){
+    const gname=String(g.name||"").replace("Group ","グループ");
+    html+="<h3>"+esc(gname)+"</h3><table><tr><th>#</th><th style='text-align:left'>代表チーム</th><th>試合</th><th class='hide'>勝</th><th class='hide'>分</th><th class='hide'>敗</th><th class='hide'>得失</th><th>勝点</th></tr>";
+    g.entries.forEach((e,i)=>{const t=e.team||{};
+      const mine=String(t.id)==="627"||t.displayName==="Japan";
+      html+="<tr"+(mine?" style='outline:2px solid #22c55e;background:#14532d'":"")+"><td>"+(stat(e,"rank")!=="-"?stat(e,"rank"):i+1)+"</td><td class='team' style='cursor:default'>"+esc(natCountry(t.displayName||""))+(mine?"<span class='badge confirmed'>日本代表</span>":"")+"</td><td>"+stat(e,"gamesPlayed")+"</td><td class='hide'>"+stat(e,"wins")+"</td><td class='hide'>"+stat(e,"ties")+"</td><td class='hide'>"+stat(e,"losses")+"</td><td class='hide'>"+stat(e,"pointDifferential")+"</td><td><b>"+stat(e,"points")+"</b></td></tr>";});
+    html+="</table>";
+  }
+  /* 全試合一覧（折りたたみ） */
+  if(events.length){
+    html+="<h3>全試合一覧</h3><details><summary style='cursor:pointer'>全"+events.length+"試合の結果・日程を開く</summary>"
+      +events.map(wcMatchHtml).join("")+"</details>";
+  }
+  app.innerHTML=html;window.scrollTo(0,0);
+}
+
 function goLeague(code){const l=LEAGUES.find(x=>x.code===code)||LEAGUES[0];if(location.hash==="#"+code)showLeague(l);else location.hash=code;}
 function route(){
   const code=(location.hash||"").replace("#","")||"jpn.1";
   if(code==="__national")return showNational();
+  if(code==="__worldcup")return showWorldCup();
   if(code==="__featured")return showFeatured();
   if(code==="__stars")return showStars();
   if(code==="__transfers")return showTransfers();
