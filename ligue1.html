@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リーグ・アン 順位・試合結果・得点ランキング | 欧州サッカー情報サイト</title>
+<meta name="description" content="リーグ・アン（フランス）の順位表、試合結果・日程、得点ランキング、各チームの所属選手を無料で見られるページ。データは公開APIから自動取得します。">
+<link rel="canonical" href="https://kakeihakase.github.io/soccer-info/ligue1.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="リーグ・アン 順位・試合結果・得点ランキング | 欧州サッカー情報サイト">
+<meta property="og:description" content="リーグ・アン（フランス）の順位表、試合結果・日程、得点ランキング、各チームの所属選手を無料で見られるページ。データは公開APIから自動取得します。">
+<meta property="og:url" content="https://kakeihakase.github.io/soccer-info/ligue1.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G72SLEMRQ5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G72SLEMRQ5');</script>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--card2:#162032;--text:#f1f5f9;--muted:#94a3b8;--accent:#22c55e;--line:#334155}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+header{padding:20px 16px 8px;max-width:1080px;margin:auto}
+h1{font-size:26px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px}
+main{max-width:1080px;margin:auto;padding:8px 16px 32px}
+.ad{border:1px dashed var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--muted);font-size:13px;margin:14px 0;background:var(--card2)}
+.ad a{color:var(--accent);font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+nav button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+nav button.active{background:var(--accent);color:#052e16;border-color:var(--accent);font-weight:700}
+.group{width:100%;font-size:12px;color:var(--muted);margin-top:6px}
+h2{font-size:20px;margin:22px 0 10px}
+h3{font-size:16px;margin:18px 0 8px}
+.teams{display:flex;flex-wrap:wrap;gap:8px}
+.teams button{border:0;border-radius:10px;padding:9px 12px;font-size:13px;font-weight:700;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:14px}
+th,td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--line)}
+th{background:#0b1220;color:var(--muted);font-size:12px}
+td.team{text-align:left;font-weight:600;cursor:pointer}
+tr:hover td{background:#243349}
+.match{background:var(--card);border-radius:12px;padding:12px 14px;margin:8px 0;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.match .score{font-size:20px;font-weight:800;white-space:nowrap}
+.match .meta{color:var(--muted);font-size:12px}
+.card{background:var(--card);border-radius:12px;padding:14px;margin:10px 0}
+.muted{color:var(--muted);font-size:13px}
+.err{background:#450a0a;border:1px solid #7f1d1d;border-radius:12px;padding:14px}
+button.retry{background:var(--accent);border:0;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer}
+footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-size:12px}
+.pos{font-weight:800;color:var(--accent)}
+.transfer{background:var(--card);border-radius:12px;padding:14px;margin:10px 0}
+.transfer .player{font-size:16px;font-weight:800}
+.transfer .route{margin:4px 0;font-weight:700}
+.transfer .route .arrow{color:var(--accent)}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;vertical-align:2px;margin-left:8px}
+.badge.confirmed{background:var(--accent);color:#052e16}
+.badge.rumor{background:#f59e0b;color:#451a03}
+.featured{border:1px solid var(--accent)}
+.featured .league{color:var(--accent);font-size:12px;font-weight:800}
+.featured .why{color:var(--muted);font-size:13px;margin-top:6px}
+#transfer-banner{display:none;background:linear-gradient(135deg,#14532d,#166534);border:1px solid var(--accent);border-radius:12px;padding:12px 14px;margin:14px 0;cursor:pointer}
+#transfer-banner .label{font-size:12px;font-weight:800;color:#bbf7d0;letter-spacing:.08em}
+#transfer-banner .item{font-weight:700;margin-top:4px}
+#transfer-banner .more{font-size:12px;color:#bbf7d0;margin-top:6px}
+@media(max-width:640px){th.hide,td.hide{display:none}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+<h1>⚽ リーグ・アン 順位・結果</h1>
+<div class="sub">リーグ・アン（フランス）の順位表、試合結果・日程、得点ランキング、所属選手を無料で。データは公開APIから自動取得します。</div>
+<div id="ad-top" class="ad"></div>
+<nav aria-label="リーグ一覧" style="font-size:13px;line-height:2"><a href="./">トップ</a> ｜ <a href="j1.html">明治安田J1リーグ</a> ｜ <a href="premier.html">プレミアリーグ</a> ｜ <a href="laliga.html">ラ・リーガ</a> ｜ <a href="bundesliga.html">ブンデスリーガ</a> ｜ <a href="seriea.html">セリエA</a> ｜ <strong>リーグ・アン</strong> ｜ <a href="primeira.html">プリメイラ・リーガ</a> ｜ <a href="eredivisie.html">エールディヴィジ</a> ｜ <a href="brasileirao.html">カンピオナート・ブラジレイロ・セリエA</a> ｜ <a href="argentina.html">リーガ・プロフェシオナル・デ・フットボル</a> ｜ <a href="ucl.html">UEFAチャンピオンズリーグ</a> ｜ <a href="uel.html">UEFAヨーロッパリーグ</a> ｜ <a href="national.html">代表チーム</a> ｜ <a href="https://kakeihakase.github.io/links.html">家計博士 リンク集</a></nav>
+<nav id="nav"></nav>
+<div id="transfer-banner" role="button" tabindex="0" title="移籍情報ページへ"></div>
+</header>
+<main id="app"><p class="muted">読み込み中…</p></main>
+<footer>
+<div id="ad-bottom" class="ad"></div>
+<p>データ出典：ESPN公開API（順位・結果・選手）。表示は取得時点のもので、公式記録と異なる場合があります。走行距離・最高速度など、全リーグ共通で取得できる公開データがない項目は掲載していません。移籍情報は公開APIがないため自動取得ではなく、出典付きの手動更新ファイル（transfers.json）で掲載しています。「移籍の噂」は報道段階の情報で、確定情報ではありません。</p>
+</footer>
+<script src="ads.js"></script>
+<script>
+"use strict";
+const LEAGUES=[
+ {group:"日本",code:"jpn.1",name:"明治安田J1リーグ",country:"日本"},
+ {group:"欧州5大リーグ",code:"eng.1",name:"プレミアリーグ",country:"イングランド"},
+ {group:"欧州5大リーグ",code:"esp.1",name:"ラ・リーガ",country:"スペイン"},
+ {group:"欧州5大リーグ",code:"ger.1",name:"ブンデスリーガ",country:"ドイツ"},
+ {group:"欧州5大リーグ",code:"ita.1",name:"セリエA",country:"イタリア"},
+ {group:"欧州5大リーグ",code:"fra.1",name:"リーグ・アン",country:"フランス"},
+ {group:"欧州その他",code:"por.1",name:"プリメイラ・リーガ",country:"ポルトガル"},
+ {group:"欧州その他",code:"ned.1",name:"エールディヴィジ",country:"オランダ"},
+ {group:"南米",code:"bra.1",name:"カンピオナート・ブラジレイロ・セリエA",country:"ブラジル"},
+ {group:"南米",code:"arg.1",name:"リーガ・プロフェシオナル・デ・フットボル",country:"アルゼンチン"},
+ {group:"欧州カップ戦",code:"uefa.champions",name:"UEFAチャンピオンズリーグ",country:"欧州"},
+ {group:"欧州カップ戦",code:"uefa.europa",name:"UEFAヨーロッパリーグ",country:"欧州"},
+];
+const SPECIAL=[{code:"__national",name:"代表チーム"},{code:"__worldcup",name:"ワールドカップ特集"},{code:"__featured",name:"今週の注目試合"},{code:"__stars",name:"スター候補生"},{code:"__transfers",name:"移籍情報"}];
+/* よく知られた選手のカタカナ表記（無い選手は原名表示） */
+const KANA={"Erling Haaland":"アーリング・ハーランド","Mohamed Salah":"モハメド・サラー","Bukayo Saka":"ブカヨ・サカ","Cole Palmer":"コール・パーマー","Kylian Mbappé":"キリアン・ムバッペ","Lamine Yamal":"ラミン・ヤマル","Vinícius Júnior":"ヴィニシウス・ジュニオール","Jude Bellingham":"ジュード・ベリンガム","Robert Lewandowski":"ロベルト・レヴァンドフスキ","Harry Kane":"ハリー・ケイン","Jamal Musiala":"ジャマル・ムシアラ","Florian Wirtz":"フロリアン・ヴィルツ","Lautaro Martínez":"ラウタロ・マルティネス","Victor Osimhen":"ヴィクター・オシムヘン","Ousmane Dembélé":"ウスマン・デンベレ","Takefusa Kubo":"久保建英","Kaoru Mitoma":"三笘薫","Wataru Endo":"遠藤航","Daichi Kamada":"鎌田大地","Takehiro Tomiyasu":"冨安健洋","Ritsu Doan":"堂安律","Hidemasa Morita":"守田英正","Ko Itakura":"板倉滉","Yukinari Sugawara":"菅原由勢","Ao Tanaka":"田中碧","Zion Suzuki":"鈴木彩艶","Koki Ogawa":"小川航基","Keito Nakamura":"中村敬斗","Junya Ito":"伊東純也","Daizen Maeda":"前田大然","Reo Hatate":"旗手怜央","Kyogo Furuhashi":"古橋亨梧","Cristiano Ronaldo":"クリスティアーノ・ロナウド","Lionel Messi":"リオネル・メッシ","Neymar":"ネイマール","Son Heung-Min":"ソン・フンミン","Heung-Min Son":"ソン・フンミン","Kevin De Bruyne":"ケヴィン・デ・ブライネ","Bruno Fernandes":"ブルーノ・フェルナンデス","Declan Rice":"デクラン・ライス","Phil Foden":"フィル・フォーデン","Rodri":"ロドリ","Pedri":"ペドリ","Raphinha":"ハフィーニャ","Antoine Griezmann":"アントワーヌ・グリーズマン","Julián Álvarez":"フリアン・アルバレス","Khvicha Kvaratskhelia":"フヴィチャ・クヴァラツヘリア","Rafael Leão":"ラファエル・レオン","Christian Pulisic":"クリスチャン・プリシッチ","Joshua Kimmich":"ヨシュア・キミッヒ","Serhou Guirassy":"セール・ギラシ","Viktor Gyökeres":"ヴィクトル・ギョケレシュ","Alexander Isak":"アレクサンデル・イサク","Ollie Watkins":"オリー・ワトキンス","Dominic Solanke":"ドミニク・ソランケ"};
+const kana=n=>KANA[n]?KANA[n]+"（"+n+"）":n;
+/* Jリーグ：チーム名を漢字・カタカナの日本語表記に統一（ESPNの英語名→日本語名） */
+const JTEAMS={"FC Tokyo":"FC東京","Kashima Antlers":"鹿島アントラーズ","Urawa Red Diamonds":"浦和レッズ","Urawa Reds":"浦和レッズ","Yokohama F. Marinos":"横浜F・マリノス","Yokohama F Marinos":"横浜F・マリノス","Kawasaki Frontale":"川崎フロンターレ","Gamba Osaka":"ガンバ大阪","Cerezo Osaka":"セレッソ大阪","Nagoya Grampus":"名古屋グランパス","Sanfrecce Hiroshima":"サンフレッチェ広島","Vissel Kobe":"ヴィッセル神戸","Avispa Fukuoka":"アビスパ福岡","Hokkaido Consadole Sapporo":"北海道コンサドーレ札幌","Consadole Sapporo":"北海道コンサドーレ札幌","Shonan Bellmare":"湘南ベルマーレ","Kashiwa Reysol":"柏レイソル","FC Machida Zelvia":"FC町田ゼルビア","Machida Zelvia":"FC町田ゼルビア","Tokyo Verdy":"東京ヴェルディ","Kyoto Sanga":"京都サンガF.C.","Kyoto Sanga FC":"京都サンガF.C.","Albirex Niigata":"アルビレックス新潟","Jubilo Iwata":"ジュビロ磐田","Júbilo Iwata":"ジュビロ磐田","Sagan Tosu":"サガン鳥栖","Shimizu S-Pulse":"清水エスパルス","Fagiano Okayama":"ファジアーノ岡山","Yokohama FC":"横浜FC","V-Varen Nagasaki":"V・ファーレン長崎","Mito HollyHock":"水戸ホーリーホック","JEF United Chiba":"ジェフユナイテッド千葉","Vegalta Sendai":"ベガルタ仙台","Montedio Yamagata":"モンテディオ山形","Omiya Ardija":"RB大宮アルディージャ","RB Omiya Ardija":"RB大宮アルディージャ","Ventforet Kofu":"ヴァンフォーレ甲府","Matsumoto Yamaga":"松本山雅FC","Tokushima Vortis":"徳島ヴォルティス","Ehime FC":"愛媛FC","Oita Trinita":"大分トリニータ","Roasso Kumamoto":"ロアッソ熊本","Kagoshima United":"鹿児島ユナイテッドFC","FC Ryukyu":"FC琉球","Blaublitz Akita":"ブラウブリッツ秋田","Iwaki FC":"いわきFC","Tochigi SC":"栃木SC","Thespakusatsu Gunma":"ザスパ群馬","Thespa Gunma":"ザスパ群馬","Zweigen Kanazawa":"ツエーゲン金沢","Fujieda MYFC":"藤枝MYFC","Renofa Yamaguchi":"レノファ山口FC","Kamatamare Sanuki":"カマタマーレ讃岐","FC Imabari":"FC今治","Kataller Toyama":"カターレ富山","Vanraure Hachinohe":"ヴァンラーレ八戸","Fukushima United":"福島ユナイテッドFC","FC Osaka":"FC大阪","Nara Club":"奈良クラブ","Gainare Tottori":"ガイナーレ鳥取","FC Gifu":"FC岐阜","AC Nagano Parceiro":"AC長野パルセイロ","Matsumoto Yamaga FC":"松本山雅FC","SC Sagamihara":"SC相模原","YSCC Yokohama":"Y.S.C.C.横浜","Azul Claro Numazu":"アスルクラロ沼津","Tegevajaro Miyazaki":"テゲバジャーロ宮崎","Giravanz Kitakyushu":"ギラヴァンツ北九州","FC Ryukyu OKINAWA":"FC琉球","JEF United Ichihara-Chiba":"ジェフユナイテッド千葉","JEF United Ichihara Chiba":"ジェフユナイテッド千葉","Mito Hollyhock":"水戸ホーリーホック","Tokyo Verdy 1969":"東京ヴェルディ","FC Ryukyu Okinawa":"FC琉球","Ryukyu Okinawa":"FC琉球","Tochigi City":"栃木シティ","Tochigi City FC":"栃木シティ","Kochi United":"高知ユナイテッドSC","Kochi United SC":"高知ユナイテッドSC","Reilac Shiga":"レイラック滋賀FC","Reilac Shiga FC":"レイラック滋賀FC","FC Tiamo Hirakata":"FCティアモ枚方","Tiamo Hirakata":"FCティアモ枚方","Verspah Oita":"ヴェルスパ大分","Minebea Mitsumi FC":"ミネベアミツミFC","Minebea Mitsumi":"ミネベアミツミFC","Okinawa SV":"沖縄SV","Kagoshima United FC":"鹿児島ユナイテッドFC","Fukushima United FC":"福島ユナイテッドFC","Renofa Yamaguchi FC":"レノファ山口FC","ThespaKusatsu Gunma":"ザスパ群馬","Y.S.C.C. Yokohama":"Y.S.C.C.横浜","Nagano Parceiro":"AC長野パルセイロ","Sagan Tosu FC":"サガン鳥栖"};
+/* Jリーグ主要選手：漢字・カタカナ表記（ESPNのローマ字名→日本語名）。辞書にない選手は下の変換でカタカナ化する */
+const JPLAYERS={"Yuya Osako":"大迫勇也","Yoshinori Muto":"武藤嘉紀","Taisei Miyashiro":"宮代大聖","Erik":"エリキ","Leo Ceara":"レオ・セアラ","Léo Ceará":"レオ・セアラ","Rafael Elias":"ラファエル・エリアス","Motoki Nagakura":"長倉幹樹","Mao Hosoya":"細谷真大","Yuma Suzuki":"鈴木優磨","Yuki Kakita":"垣田裕暉","Kei Chinen":"知念慶","Hayato Nakama":"仲間隼斗","Kimito Nono":"濃野公人","Koki Anzai":"安西幸輝","Naomichi Ueda":"植田直通","Ikuma Sekigawa":"関川郁万","Tomoki Hayakawa":"早川友基","Gaku Shibasaki":"柴崎岳","Yuta Higuchi":"樋口雄太","Yuta Matsumura":"松村優太","Homare Tokuda":"徳田誉","Kyosuke Tagawa":"田川亨介","Shu Morooka":"師岡柊生","Anderson Lopes":"アンデルソン・ロペス","Elber":"エルベル","Élber":"エルベル","Yan Matheus":"ヤン・マテウス","Asahi Uenaka":"植中朝日","Riku Yamane":"山根陸","Takuya Kida":"喜田拓也","Ken Matsubara":"松原健","Katsuya Nagato":"永戸勝也","Ryotaro Tsunoda":"角田涼太朗","Yuhi Murakami":"村上悠緋","Daiya Tono":"遠野大弥","Kento Tachibanada":"橘田健人","Yasuto Wakizaka":"脇坂泰斗","Akihiro Ienaga":"家長昭博","Erison":"エリソン","Marcinho":"マルシーニョ","Sota Miura":"三浦颯太","Yuichi Maruyama":"丸山祐市","Shintaro Kurumaya":"車屋紳太郎","Jung Sung-ryong":"チョン・ソンリョン","Keisuke Osako":"大迫敬介","Hayao Kawabe":"川辺駿","Shuto Nakano":"中野就斗","Ryo Germain":"ジャーメイン良","Mutsuki Kato":"加藤陸次樹","Naoto Arai":"新井直人","Shunki Higashi":"東俊希","Taishi Matsumoto":"松本泰志","Sota Nakamura":"中村草太","Kosuke Kinoshita":"木下康介","Yuki Soma":"相馬勇紀","Kensuke Nagai":"永井謙佑","Ryoya Morishita":"森下龍矢","Kasper Junker":"キャスパー・ユンカー","Mateus Castro":"マテウス・カストロ","Mateus":"マテウス","Yuya Yamagishi":"山岸祐也","Keiya Shiihashi":"椎橋慧也","Shinnosuke Nakatani":"中谷進之介","Haruya Fujii":"藤井陽也","Yohei Takeda":"武田洋平","Ryosuke Kojima":"小島亨介","Takashi Usami":"宇佐美貴史","Issam Jebali":"イッサム・ジェバリ","Juan Alano":"ファン・アラーノ","Welton":"ウェルトン","Dawhan":"ダワン","Riku Handa":"半田陸","Shuto Abe":"安部柊斗","Takeru Kishimoto":"岸本武流","Hiroto Yamami":"山見大登","Shota Fukuoka":"福岡将太","Masaaki Higashiguchi":"東口順昭","Ryoya Yamashita":"山下諒也","Lucas Fernandes":"ルーカス・フェルナンデス","Shinji Kagawa":"香川真司","Hiroshi Kiyotake":"清武弘嗣","Kyohei Noborizato":"登里享平","Satoki Uejo":"上門知樹","Masaya Shibayama":"柴山昌也","Hayato Okuda":"奥田勇斗","Seiya Maikuma":"毎熊晟矢","Kim Jin-hyeon":"キム・ジンヒョン","Kota Watanabe":"渡邉皓太","Keigo Tsunemoto":"常本佳吾","Koki Morita":"森田晃樹","Yudai Kimura":"木村勇大","Hiroyuki Mae":"前寛之","Soma Anzai":"安斎颯馬","Koki Saito":"斉藤光毅","Kosuke Nakamura":"中村航輔","Yuta Koike":"小池裕太","Tomonobu Hiroi":"広井友信","Daiki Sugioka":"杉岡大暉","Shunki Nakamura":"中村駿","Yusuke Matsuo":"松尾佑介","Ryoma Watanabe":"渡邊凌磨","Shoya Nakajima":"中島翔哉","Takahiro Sekine":"関根貴大","Samuel Gustafson":"サミュエル・グスタフソン","Thiago Santana":"チアゴ・サンタナ","Bryan Linssen":"ブライアン・リンセン","Shusaku Nishikawa":"西川周作","Ayumu Ohata":"大畑歩夢","Hirokazu Ishihara":"石原広教","Danilo Boza":"ダニーロ・ボザ","Marius Hoibraten":"マリウス・ホイブローテン","Tomoya Inukai":"犬飼智也","Kaito Yasui":"安居海渡","Genki Haraguchi":"原口元気","Taishi Brandon Nozawa":"野澤大志ブランドン","Kein Sato":"佐藤恵允","Kei Koizumi":"小泉慶","Yota Komi":"小見洋太","Teruhito Nakagawa":"仲川輝人","Kota Tawaratsumida":"俵積田晃太","Ryotaro Araki":"荒木遼太郎","Masato Morishige":"森重真人","Keigo Higashi":"東慶悟","Takahiro Ko":"高宇洋","Satoshi Tanaka":"田中聡","Alexander Scholz":"アレクサンダー・ショルツ","Henrique Trevisan":"エンリケ・トレヴィザン","Marcelo Ryan":"マルセロ・ヒアン","Diego Oliveira":"ディエゴ・オリヴェイラ","Adailton":"アダイウトン","Shuhei Kawasaki":"川﨑修平","Kashif Bangnagande":"バングーナガンデ佳史扶","Yasuki Kimoto":"木本恭生","Sei Muroya":"室屋成","Go Hatano":"波多野豪","Yuito Suzuki":"鈴木唯人","Hiroki Abe":"阿部浩之","Kota Takai":"高井幸大","Shinnosuke Fukuda":"福田師王","Sota Kitano":"北野颯太","Koki Ogawa":"小川航基","Shin Yamada":"山田新","Koki Machida":"町田浩樹","Maya Yoshida":"吉田麻也","Yuto Nagatomo":"長友佑都","Daiki Hashioka":"橋岡大樹","Joel Chima Fujita":"藤田譲瑠チマ","Rihito Yamamoto":"山本理仁","Kuryu Matsuki":"松木玖生","Keisuke Goto":"後藤啓介","Shion Homma":"本間至恩","Kota Mizunuma":"水沼宏太","Takahiro Yanagi":"柳貴博","Musashi Suzuki":"鈴木武蔵","Daisuke Suzuki":"鈴木大輔","Tomoya Miki":"三木智也","Shun Ayukawa":"鮎川峻","Ryotaro Ito":"伊藤涼太郎","Yoshiaki Takagi":"高木善朗","Motoki Hasegawa":"長谷川元希","Koji Miyoshi":"三好康児","Yosuke Ideguchi":"井手口陽介","Jean Patric":"ジャン・パトリック","Takuma Nishimura":"西村拓真","Daichi Hayashi":"林大地","Yuki Ohashi":"大橋祐紀","Kaito Taniguchi":"谷口海斗","Yusuke Chajima":"茶島雄介","Takumi Kamijima":"上島拓巳","Masahiro Sekiguchi":"関口正大","Sota Koshimichi":"越道草太","Shuto Machino":"町野修斗","Sho Fukuda":"福田翔生","Yuto Misao":"三竿雄斗","Akito Fukumori":"福森晃斗","Shohei Takahashi":"高橋祥平","Koki Yonekura":"米倉恒貴","Hiroki Fujiharu":"藤春廣輝","Yuta Toyokawa":"豊川雄太","Koya Kitagawa":"北川航也","Reon Yamahara":"山原怜音","Takashi Inui":"乾貴士","Koya Yuruki":"汰木康也","Shinya Yajima":"矢島慎也","Ryo Sato":"佐藤凌我","Keita Yamashita":"山下敬大","Shohei Otsuka":"大塚翔平","Yusuke Goto":"後藤優介","Kodai Sano":"佐野航大","Takuya Iwanami":"岩波拓也","Yuki Kobayashi":"小林祐希","Kazuki Kozuka":"小塚和季","Keisuke Kurokawa":"黒川圭介","Rin Mito":"水戸凜","Towa Yamane":"山根永遠","Hinata Kida":"木田陽向","Shota Kofie":"木吹翔太","Issa Kallon":"イッサ・カロン","Patric":"パトリック","Yuta Kamiya":"神谷優太","Ryunosuke Sato":"佐藤龍之介","Haruki Arai":"荒井悠汰","Kosei Tani":"谷晃生","Leo Kokubo":"小久保玲央ブライアン","Zion Suzuki":"鈴木彩艶","Daniel Schmidt":"シュミット・ダニエル","Mitch Langerak":"ミッチェル・ランゲラック","Thomas Deng":"トーマス・デン","Jordy Croux":"ジョルディ・クルークス","Kyo Sato":"佐藤響","Takuro Kaneko":"金子拓郎","Supachok Sarachat":"スパチョーク・サラチャート","Seiya Baba":"馬場晴也","Daiki Suga":"菅大輝","Yuya Asano":"浅野雄也","Toyofumi Sakano":"坂野豊史","Ren Shibamoto":"柴本蓮","Ryosuke Shindo":"進藤亮佑","Yota Sato":"佐藤陽太","Shingo Omori":"大森真吾","Tomoki Kondo":"近藤友喜","Hiroto Nakagawa":"中川寛斗","Kanta Doi":"土居聖真","Shintaro Nago":"名古新太郎","Tatsuya Tanaka":"田中達也","Keijiro Ogawa":"小川慶治朗","Dai Hirata":"平田大","Shosei Okamoto":"岡本將成","Yuta Fujiwara":"藤原悠汰","Ryota Aoki":"青木亮太","Yoshio Koizumi":"小泉佳穂","Shunta Tanaka":"田中駿汰","Yasuto Wakisaka":"脇坂泰斗","Samuel Gustafsson":"サミュエル・グスタフソン","Kashifu Bangunagande":"バングーナガンデ佳史扶","Takahiro Koh":"高宇洋","Hirokazu Ishikara":"石原広教","Kouta Watanabe":"渡邉皓太","Takumi Kamijma":"上島拓巳","Welton Felipe":"ウェルトン","Léo Pereira":"レオ・ペレイラ","Leo Pereira":"レオ・ペレイラ","Kaina Tanimura":"谷村海那","Soromon Sakuragawa":"櫻川ソロモン","Solomon Sakuragawa":"櫻川ソロモン","Deniz Hümmet":"デニス・ヒュメット","Deniz Hummet":"デニス・ヒュメット","Oh Se-Hun":"オ・セフン","Oh Se Hun":"オ・セフン","Thiago":"チアゴ・アンドラーデ","Jun Amano":"天野純","Katsuhiro Nakayama":"中山克広","Akito Suzuki":"鈴木章斗","Matheus Sávio":"マテウス・サヴィオ","Matheus Savio":"マテウス・サヴィオ","Matheus Jesus":"マテウス・ジェズス","Motohiko Nakajima":"中島元彦","Shuichi Gonda":"権田修一","Daiya Maekawa":"前川黛也","Gotoku Sakai":"酒井高徳","Tetsushi Yamakawa":"山川哲史","Nanasei Iino":"飯野七聖","Daiju Sasaki":"佐々木大樹","Ren Komatsu":"小松蓮","Hotaru Yamaguchi":"山口蛍","Diego Pituca":"ジエゴ・ピトゥカ","Takuma Ominami":"大南拓磨","Gen Shoji":"昌子源","Hokuto Shimoda":"下田北斗","Mitchell Duke":"ミッチェル・デューク","Tete Yengi":"テテ・イェンギ","Kusini Yengi":"クシニ・イェンギ","Takuma Asano":"浅野拓磨","Naoki Maeda":"前田直輝","Sébastien Haller":"セバスティアン・アレ","Tsukasa Shiotani":"塩谷司","Sho Sasaki":"佐々木翔","Hayato Araki":"荒木隼人","Kim Seung-Gyu":"キム・スンギュ","Kento Hashimoto":"橋本拳人","Fuki Yamada":"山田楓喜","Dani Gómez":"ダニ・ゴメス","Jackson Irvine":"ジャクソン・アーバイン","Dion Cools":"ディオン・クールス","Pablo Sabbag":"パブロ・サバーグ","Shinnosuke Hatanaka":"畠中槙之輔","Oriol Romeu":"オリオル・ロメウ","Hisashi Jogo":"城後寿","Ataru Esaka":"江坂任","Na Sang-Ho":"ナ・サンホ","Marco Túlio":"マルコ・トゥーリオ","Masaya Okugawa":"奥川雅也","Shun Nagasawa":"長澤駿","Ryosuke Yamanaka":"山中亮輔","Takuji Yonemoto":"米本拓司","Genki Omae":"大前元紀","Ado Onaiwu":"オナイウ阿道","Harumi Minamino":"南野遥海","Miki Yamane":"山根視来","Yoichi Naganuma":"長沼洋一","Matheus Vidotto":"マテウス・ヴィドット","Kazunari Ichimi":"一美和成","Itsuki Someno":"染野唯月","Kanya Fujimoto":"藤本寛也","Ryo Miyaichi":"宮市亮","Dean David":"ディーン・デイヴィッド","Rubén Blanco":"ルベン・ブランコ","Hiroki Iikura":"飯倉大樹","Yutaka Yoshida":"吉田豊","Yuji Takahashi":"高橋祐治","Capixaba":"カピシャーバ","Dieguinho":"ジエゴ","Won Du-Jae":"ウォン・ドゥジェ","Shu Kurata":"倉田秋","Genta Miura":"三浦弦太","Ryotaro Meshino":"食野亮太郎","Tsuyoshi Ogashiwa":"小柏剛","Jun Ichimori":"一森純","Svend Brodersen":"スヴェンド・ブローダーセン","Ryota Oshima":"大島僚太","Yu Kobayashi":"小林悠","Tatsuya Ito":"伊藤達哉","Kazuya Konno":"紺野和也","Yuki Yamamoto":"山本悠樹","Taiyo Koga":"古賀太陽","Keita Endo":"遠藤渓太","Riki Harakawa":"原川力","Kento Misao":"三竿健斗","Aleksandar Cavric":"アレクサンダル・チャヴリッチ","Matheus Bueno":"マテウス・ブエノ","Ryuta Koike":"小池龍太","Leonardo Rocha":"レオナルド・ローシャ","Daniel Hall":"ダニエル・ホール","Boniface Nduka":"ボニフェイス・ンドゥカ","José Suárez":"ホセ・スアレス","Jakub Slowik":"ヤクブ・スウォビィク","Sho Inagaki":"稲垣祥","Tsukasa Morishima":"森島司","Ryuji Izumi":"和泉竜司","Tomoya Koyamatsu":"小屋松知哉","Alexandre Pisano":"ピサノ・アレックス幸冬堀尾"};
+const JCOUNTRY={"Japan":"日本","Brazil":"ブラジル","South Korea":"韓国","Korea Republic":"韓国","China":"中国","Thailand":"タイ","Vietnam":"ベトナム","Indonesia":"インドネシア","Australia":"オーストラリア","New Zealand":"ニュージーランド","USA":"アメリカ","United States":"アメリカ","Canada":"カナダ","Mexico":"メキシコ","Argentina":"アルゼンチン","Uruguay":"ウルグアイ","Chile":"チリ","Colombia":"コロンビア","Peru":"ペルー","Paraguay":"パラグアイ","Ecuador":"エクアドル","Venezuela":"ベネズエラ","Bolivia":"ボリビア","Spain":"スペイン","Portugal":"ポルトガル","France":"フランス","Germany":"ドイツ","Italy":"イタリア","England":"イングランド","Netherlands":"オランダ","Belgium":"ベルギー","Croatia":"クロアチア","Serbia":"セルビア","Denmark":"デンマーク","Sweden":"スウェーデン","Norway":"ノルウェー","Poland":"ポーランド","Austria":"オーストリア","Switzerland":"スイス","Czech Republic":"チェコ","Czechia":"チェコ","Slovakia":"スロバキア","Hungary":"ハンガリー","Romania":"ルーマニア","Bulgaria":"ブルガリア","Greece":"ギリシャ","Turkey":"トルコ","Türkiye":"トルコ","Russia":"ロシア","Ukraine":"ウクライナ","Georgia":"ジョージア","Israel":"イスラエル","Iran":"イラン","Iraq":"イラク","Saudi Arabia":"サウジアラビア","Qatar":"カタール","Nigeria":"ナイジェリア","Ghana":"ガーナ","Cameroon":"カメルーン","Senegal":"セネガル","Morocco":"モロッコ","Algeria":"アルジェリア","Tunisia":"チュニジア","Egypt":"エジプト","South Africa":"南アフリカ","DR Congo":"コンゴ民主共和国","Congo DR":"コンゴ民主共和国","Mali":"マリ","Ivory Coast":"コートジボワール","Côte d'Ivoire":"コートジボワール","Guinea":"ギニア","Angola":"アンゴラ","Mozambique":"モザンビーク","Zambia":"ザンビア","Zimbabwe":"ジンバブエ","Kenya":"ケニア","Uganda":"ウガンダ","Tanzania":"タンザニア","Ethiopia":"エチオピア","Philippines":"フィリピン","Malaysia":"マレーシア","Singapore":"シンガポール","Myanmar":"ミャンマー","Cambodia":"カンボジア","India":"インド","Pakistan":"パキスタン","Bangladesh":"バングラデシュ","Sri Lanka":"スリランカ","Nepal":"ネパール","Mongolia":"モンゴル","Taiwan":"台湾","Hong Kong":"香港","North Korea":"北朝鮮","Korea DPR":"北朝鮮","Scotland":"スコットランド","Wales":"ウェールズ","Ireland":"アイルランド","Northern Ireland":"北アイルランド","Iceland":"アイスランド","Finland":"フィンランド","Estonia":"エストニア","Latvia":"ラトビア","Lithuania":"リトアニア","Belarus":"ベラルーシ","Moldova":"モルドバ","Albania":"アルバニア","Bosnia and Herzegovina":"ボスニア・ヘルツェゴビナ","Bosnia-Herzegovina":"ボスニア・ヘルツェゴビナ","North Macedonia":"北マケドニア","Montenegro":"モンテネグロ","Kosovo":"コソボ","Slovenia":"スロベニア","Luxembourg":"ルクセンブルク","Malta":"マルタ","Cyprus":"キプロス","Armenia":"アルメニア","Azerbaijan":"アゼルバイジャン","Kazakhstan":"カザフスタン","Uzbekistan":"ウズベキスタン","Kyrgyzstan":"キルギス","Tajikistan":"タジキスタン","Turkmenistan":"トルクメニスタン","Afghanistan":"アフガニスタン","Lebanon":"レバノン","Jordan":"ヨルダン","Syria":"シリア","Yemen":"イエメン","Oman":"オマーン","Kuwait":"クウェート","Bahrain":"バーレーン","United Arab Emirates":"アラブ首長国連邦","Palestine":"パレスチナ","Costa Rica":"コスタリカ","Panama":"パナマ","Honduras":"ホンジュラス","Guatemala":"グアテマラ","El Salvador":"エルサルバドル","Nicaragua":"ニカラグア","Jamaica":"ジャマイカ","Haiti":"ハイチ","Cuba":"キューバ","Dominican Republic":"ドミニカ共和国","Trinidad and Tobago":"トリニダード・トバゴ","Guyana":"ガイアナ","Suriname":"スリナム","Fiji":"フィジー","Papua New Guinea":"パプアニューギニア","Solomon Islands":"ソロモン諸島","Tahiti":"タヒチ","New Caledonia":"ニューカレドニア","Vanuatu":"バヌアツ","Samoa":"サモア","Tonga":"トンガ","Guam":"グアム","Puerto Rico":"プエルトリコ","Curacao":"キュラソー","Curaçao":"キュラソー","Burkina Faso":"ブルキナファソ","Benin":"ベナン","Togo":"トーゴ","Niger":"ニジェール","Chad":"チャド","Sudan":"スーダン","South Sudan":"南スーダン","Libya":"リビア","Mauritania":"モーリタニア","Gambia":"ガンビア","Guinea-Bissau":"ギニアビサウ","Sierra Leone":"シエラレオネ","Liberia":"リベリア","Cape Verde":"カーボベルデ","Cabo Verde":"カーボベルデ","Gabon":"ガボン","Congo":"コンゴ共和国","Central African Republic":"中央アフリカ共和国","Equatorial Guinea":"赤道ギニア","Sao Tome and Principe":"サントメ・プリンシペ","Rwanda":"ルワンダ","Burundi":"ブルンジ","Somalia":"ソマリア","Djibouti":"ジブチ","Eritrea":"エリトリア","Madagascar":"マダガスカル","Mauritius":"モーリシャス","Comoros":"コモロ","Seychelles":"セーシェル","Botswana":"ボツワナ","Namibia":"ナミビア","Lesotho":"レソト","Eswatini":"エスワティニ","Malawi":"マラウイ"};
+/* ローマ字・英語名をカタカナに変換する（辞書にない選手用。推測で漢字は当てない） */
+function romajiToKatakana(word){
+  let s=String(word||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z]/g,"");
+  if(!s)return "";
+  const T={a:"ア",i:"イ",u:"ウ",e:"エ",o:"オ",ka:"カ",ki:"キ",ku:"ク",ke:"ケ",ko:"コ",sa:"サ",si:"シ",shi:"シ",su:"ス",se:"セ",so:"ソ",ta:"タ",ti:"チ",chi:"チ",tu:"ツ",tsu:"ツ",te:"テ",to:"ト",na:"ナ",ni:"ニ",nu:"ヌ",ne:"ネ",no:"ノ",ha:"ハ",hi:"ヒ",hu:"フ",fu:"フ",he:"ヘ",ho:"ホ",ma:"マ",mi:"ミ",mu:"ム",me:"メ",mo:"モ",ya:"ヤ",yu:"ユ",yo:"ヨ",ra:"ラ",ri:"リ",ru:"ル",re:"レ",ro:"ロ",wa:"ワ",wo:"ヲ",ga:"ガ",gi:"ギ",gu:"グ",ge:"ゲ",go:"ゴ",za:"ザ",zi:"ジ",ji:"ジ",zu:"ズ",ze:"ゼ",zo:"ゾ",da:"ダ",di:"ヂ",du:"ヅ",de:"デ",do:"ド",ba:"バ",bi:"ビ",bu:"ブ",be:"ベ",bo:"ボ",pa:"パ",pi:"ピ",pu:"プ",pe:"ペ",po:"ポ",kya:"キャ",kyu:"キュ",kyo:"キョ",sha:"シャ",shu:"シュ",sho:"ショ",cha:"チャ",chu:"チュ",cho:"チョ",nya:"ニャ",nyu:"ニュ",nyo:"ニョ",hya:"ヒャ",hyu:"ヒュ",hyo:"ヒョ",mya:"ミャ",myu:"ミュ",myo:"ミョ",rya:"リャ",ryu:"リュ",ryo:"リョ",gya:"ギャ",gyu:"ギュ",gyo:"ギョ",ja:"ジャ",ju:"ジュ",jo:"ジョ",jya:"ジャ",jyu:"ジュ",jyo:"ジョ",bya:"ビャ",byu:"ビュ",byo:"ビョ",pya:"ピャ",pyu:"ピュ",pyo:"ピョ",fa:"ファ",fi:"フィ",fe:"フェ",fo:"フォ",va:"ヴァ",vi:"ヴィ",vu:"ヴ",ve:"ヴェ",vo:"ヴォ",ca:"カ",ci:"シ",cu:"ク",ce:"セ",co:"コ",la:"ラ",li:"リ",lu:"ル",le:"レ",lo:"ロ",xa:"ァ",xi:"ィ",xu:"ゥ",xe:"ェ",xo:"ォ",wi:"ウィ",we:"ウェ",ti2:"ティ",di2:"ディ"};
+  let out="",i=0;
+  while(i<s.length){
+    const c=s[i],n=s[i+1]||"";
+    if(c==="n"&&(!n||!"aiueoy".includes(n))){out+="ン";i++;continue;}
+    if(c===n&&!"aiueon".includes(c)){out+="ッ";i++;continue;}
+    let hit=null;
+    for(const len of [3,2,1]){const sub=s.substr(i,len);if(T[sub]){hit=sub;break;}}
+    if(hit){out+=T[hit];i+=hit.length;continue;}
+    /* 子音だけ残った場合はウ段で補う（例: s→ス、t→ト、r→ル） */
+    const lone={b:"ブ",c:"ク",d:"ド",f:"フ",g:"グ",h:"フ",j:"ジ",k:"ク",l:"ル",m:"ム",p:"プ",q:"ク",r:"ル",s:"ス",t:"ト",v:"ヴ",w:"ウ",x:"クス",y:"イ",z:"ズ"};
+    out+=lone[c]||"";i++;
+  }
+  return out.replace(/オウ/g,"オー").replace(/エイ/g,"エー");
+}
+function nameToKatakana(name){
+  return String(name||"").split(/[\s\-]+/).filter(Boolean).map(romajiToKatakana).filter(Boolean).join("・");
+}
+/* Jリーグ表示用：選手名は漢字・カタカナに統一し、原名を併記 */
+/* キーの大文字小文字・記号・アクセントゆれを吸収する（例: Mito Hollyhock / HollyHock） */
+function normKey(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");}
+const JTEAMS_NORM={},JPLAYERS_NORM={};
+for(const k in JTEAMS)JTEAMS_NORM[normKey(k)]=JTEAMS[k];
+for(const k in JPLAYERS)JPLAYERS_NORM[normKey(k)]=JPLAYERS[k];
+function jPlayer(name){
+  if(!name)return "";
+  const hit=JPLAYERS[name]||JPLAYERS_NORM[normKey(name)];
+  if(hit)return hit+"（"+name+"）";
+  if(KANA[name])return KANA[name]+"（"+name+"）";
+  const k=nameToKatakana(name);
+  return k?k+"（"+name+"）":name;
+}
+function jTeam(name){return JTEAMS[name]||JTEAMS_NORM[normKey(name)]||nameToKatakana(name)||name||"";}
+function teamLabel(code,name){return code==="jpn.1"?jTeam(name):(name||"");}
+function playerLabel(code,name){return code==="jpn.1"?jPlayer(name):kana(name);}
+function countryLabel(code,name){return code==="jpn.1"?(JCOUNTRY[name]||nameToKatakana(name)||name||"-"):(name||"-");}
+function statusLabel(code,st){
+  if(code!=="jpn.1")return st;
+  const m={"FT":"試合終了","Full Time":"試合終了","HT":"ハーフタイム","Half Time":"ハーフタイム","Scheduled":"予定","Postponed":"延期","Canceled":"中止","Cancelled":"中止","Abandoned":"中止","Delayed":"遅延","Suspended":"中断","In Progress":"試合中"};
+  return m[st]||st;
+}
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const API="https://site.api.espn.com/apis";
+async function getJSON(url){const r=await fetch(url);if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}
+const cache={};
+async function cached(key,url){if(!cache[key])cache[key]=await getJSON(url);return cache[key];}
+function textColor(hex){if(!hex)return"#fff";const h=hex.replace("#","");if(h.length<6)return"#fff";const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (0.299*r+0.587*g+0.114*b)>150?"#111":"#fff";}
+
+function posLabel(code,pos){const ab=(pos||{}).abbreviation||"";const nm=(pos||{}).name||"";if(code!=="jpn.1")return ab||nm||"-";const m={G:"GK",GK:"GK",D:"DF",DF:"DF",M:"MF",MF:"MF",F:"FW",FW:"FW",Goalkeeper:"GK",Defender:"DF",Midfielder:"MF",Forward:"FW"};return m[ab]||m[nm]||ab||nm||"-";}
+function renderAds(){
+  const ads=(window.SITE_ADS||[]);
+  [["ad-top","上部"],["ad-bottom","下部"]].forEach(([id,label])=>{
+    const el=document.getElementById(id);
+    const a=ads.find(x=>x.position===label&&x.url);
+    el.innerHTML=a?('<a href="'+esc(a.url)+'" target="_blank" rel="noopener sponsored">'+esc(a.text||"おすすめはこちら")+"</a>")
+                  :("広告枠（"+label+"）— アフィリエイトリンク登録式。ads.js にリンクを設定すると表示されます");
+  });
+}
+function renderNav(active){
+  const nav=document.getElementById("nav");let html="",lastGroup="";
+  for(const l of LEAGUES){if(l.group!==lastGroup){html+='<div class="group">'+esc(l.group)+"</div>";lastGroup=l.group;}
+    html+='<button data-code="'+l.code+'" class="'+(l.code===active?"active":"")+'">'+esc(l.name)+"</button>";}
+  html+='<div class="group">注目</div>';
+  for(const s of SPECIAL)html+='<button data-code="'+s.code+'" class="'+(s.code===active?"active":"")+'">'+esc(s.name)+"</button>";
+  nav.innerHTML=html;
+  nav.querySelectorAll("button").forEach(b=>b.onclick=()=>{location.hash=b.dataset.code;});
+}
+function stat(entry,name){const s=(entry.stats||[]).find(x=>x.name===name||x.type===name);return s?(s.displayValue??s.value??"-"):"-";}
+async function leagueData(code){
+  const [standings,scoreboard,leaders,teams]=await Promise.allSettled([
+    cached(code+"-st",API+"/v2/sports/soccer/"+code+"/standings"),
+    cached(code+"-sb",API+"/site/v2/sports/soccer/"+code+"/scoreboard"),
+    cached(code+"-ld",API+"/site/v2/sports/soccer/"+code+"/statistics"),
+    cached(code+"-tm",API+"/site/v2/sports/soccer/"+code+"/teams"),
+  ]);
+  const val=r=>r.status==="fulfilled"?r.value:null;
+  return {standings:val(standings),scoreboard:val(scoreboard),leaders:val(leaders),teams:val(teams),
+          errors:[standings,scoreboard,leaders,teams].filter(r=>r.status==="rejected").length};
+}
+function teamColors(teamsJson){
+  const map={};
+  try{for(const t of teamsJson.sports[0].leagues[0].teams){const team=t.team||t;map[team.id]={color:team.color,alt:team.alternateColor,name:team.displayName};}}catch(e){}
+  return map;
+}
+function standingsEntries(st){
+  const out=[];
+  const walk=n=>{if(!n)return;if(n.standings&&n.standings.entries)out.push({name:n.name||"",entries:n.standings.entries});(n.children||[]).forEach(walk);};
+  walk(st);return out;
+}
+async function showLeague(league){
+  renderNav(league.code);
+  const app=document.getElementById("app");
+  app.innerHTML="<h2>"+esc(league.name)+"（"+esc(league.country)+"）</h2><p class='muted'>データ取得中…</p>";
+  const d=await leagueData(league.code);
+  if(!d.standings&&!d.scoreboard){app.innerHTML="<h2>"+esc(league.name)+"</h2><div class='err'>データを取得できませんでした。通信環境を確認して再読み込みしてください。<br><br><button class='retry' onclick='location.reload()'>再読み込み</button></div>";return;}
+  const colors=teamColors(d.teams);
+  let html="<h2>"+esc(league.name)+"（"+esc(league.country)+"）</h2>";
+  const groups=standingsEntries(d.standings);
+  /* チームタブ（ユニフォーム色） */
+  const seen=new Set();let tabs="";
+  for(const g of groups)for(const e of g.entries){const t=e.team;if(!t||seen.has(t.id))continue;seen.add(t.id);
+    const c=(colors[t.id]&&colors[t.id].color)||"334155";
+    tabs+='<button style="background:#'+esc(c)+';color:'+textColor(c)+'" onclick="showRoster(\''+league.code+"','"+t.id+"','"+esc(t.displayName).replace(/'/g,"")+'\')">'+esc(teamLabel(league.code,t.displayName))+"</button>";}
+  if(tabs)html+="<h3>チーム（タップで所属選手）</h3><div class='teams'>"+tabs+"</div>";
+  /* 順位表 */
+  for(const g of groups){
+    html+="<h3>順位表"+(groups.length>1&&g.name?"："+esc(g.name):"")+"</h3><table><tr><th>#</th><th style='text-align:left'>チーム</th><th>試合</th><th class='hide'>勝</th><th class='hide'>分</th><th class='hide'>敗</th><th class='hide'>得失</th><th>勝点</th></tr>";
+    g.entries.forEach((e,i)=>{const t=e.team||{};
+      html+="<tr><td>"+(stat(e,"rank")!=="-"?stat(e,"rank"):i+1)+"</td><td class='team' onclick=\"showRoster('"+league.code+"','"+t.id+"','"+esc(t.displayName||"").replace(/'/g,"")+"')\">"+esc(teamLabel(league.code,t.displayName||""))+"</td><td>"+stat(e,"gamesPlayed")+"</td><td class='hide'>"+stat(e,"wins")+"</td><td class='hide'>"+stat(e,"ties")+"</td><td class='hide'>"+stat(e,"losses")+"</td><td class='hide'>"+stat(e,"pointDifferential")+"</td><td><b>"+stat(e,"points")+"</b></td></tr>";});
+    html+="</table>";
+  }
+  /* 試合結果・予定 */
+  const events=(d.scoreboard&&d.scoreboard.events)||[];
+  if(events.length){html+="<h3>試合結果・予定</h3>";
+    for(const ev of events){const comp=(ev.competitions||[])[0]||{};const cs=comp.competitors||[];
+      const home=cs.find(c=>c.homeAway==="home")||cs[0]||{},away=cs.find(c=>c.homeAway==="away")||cs[1]||{};
+      const st=(ev.status&&ev.status.type&&(ev.status.type.shortDetail||ev.status.type.description))||"";
+      const done=ev.status&&ev.status.type&&ev.status.type.completed;
+      const date=new Date(ev.date);
+      html+="<div class='match'><div>"+esc(teamLabel(league.code,(home.team||{}).displayName||""))+"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}))+" ・ "+esc(statusLabel(league.code,st))+"</div></div><div class='score'>"+(done||home.score!==undefined?esc(home.score??"-")+" - "+esc(away.score??"-"):"vs")+"</div><div style='text-align:right'>"+esc(teamLabel(league.code,(away.team||{}).displayName||""))+"</div></div>";}}
+  /* 得点・アシストランキング */
+  const cats=(d.leaders&&d.leaders.stats)||[];
+  for(const cat of cats.slice(0,2)){
+    const leaders=(cat.leaders||[]).slice(0,10);if(!leaders.length)continue;
+    const catName=cat.name==="goalsLeaders"?"得点ランキング":cat.name==="assistsLeaders"?"アシストランキング":(cat.displayName||cat.name||"ランキング");
+    html+="<h3>"+esc(catName)+"</h3><table><tr><th>#</th><th style='text-align:left'>選手</th><th style='text-align:left'>チーム</th><th>記録</th></tr>";
+    leaders.forEach((l,i)=>{const team=(l.athlete&&l.athlete.team)||l.team||{};html+="<tr><td>"+(i+1)+"</td><td style='text-align:left'>"+esc(playerLabel(league.code,(l.athlete||{}).displayName||""))+"</td><td style='text-align:left'>"+esc(teamLabel(league.code,team.displayName||""))+"</td><td><b>"+esc(l.value??l.displayValue??"-")+"</b></td></tr>";});
+    html+="</table>";
+  }
+  if(d.errors)html+="<p class='muted'>※一部のデータは取得できませんでした（"+d.errors+"件）。時間をおいて再読み込みしてください。</p>";
+  app.innerHTML=html;
+  window.scrollTo(0,0);
+}
+async function showRoster(code,teamId,teamName){
+  const app=document.getElementById("app");
+  const teamTitle=teamLabel(code,teamName);app.innerHTML="<h2>"+esc(teamTitle)+" 所属選手</h2><p class='muted'>取得中…</p>";
+  try{
+    const data=await cached(code+"-roster-"+teamId,API+"/site/v2/sports/soccer/"+code+"/teams/"+teamId+"/roster");
+    const athletes=data.athletes||[];
+    const order={Goalkeeper:0,Defender:1,Midfielder:2,Forward:3};
+    athletes.sort((a,b)=>((order[(a.position||{}).name]??9)-(order[(b.position||{}).name]??9)));
+    let html="<button class='retry' onclick=\"goLeague('"+code+"')\">← リーグに戻る</button><h2>"+esc(teamTitle)+" 所属選手（"+athletes.length+"人）</h2>";
+    if(!athletes.length)html+="<div class='card'>所属選手データを取得できませんでした。</div>";
+    else{html+="<table><tr><th>背番号</th><th style='text-align:left'>選手</th><th>ポジション</th><th class='hide'>年齢</th><th class='hide'>国籍</th></tr>";
+      for(const a of athletes)html+="<tr><td>"+esc(a.jersey??"-")+"</td><td style='text-align:left'>"+esc(playerLabel(code,a.displayName||a.fullName||""))+"</td><td class='pos'>"+esc(posLabel(code,a.position))+"</td><td class='hide'>"+esc(a.age??"-")+"</td><td class='hide'>"+esc(countryLabel(code,a.citizenship||"-"))+"</td></tr>";
+      html+="</table>";}
+    app.innerHTML=html;window.scrollTo(0,0);
+  }catch(e){app.innerHTML="<h2>"+esc(teamTitle)+"</h2><div class='err'>所属選手を取得できませんでした。<br><br><button class='retry' onclick=\"goLeague('"+code+"')\">リーグに戻る</button></div>";}
+}
+async function showStars(){
+  renderNav("__stars");
+  const app=document.getElementById("app");
+  app.innerHTML="<h2>スター候補生</h2><p class='muted'>各リーグの得点ランキング上位から自動で集めています…</p>";
+  let html="<h2>スター候補生</h2><p class='muted'>公開版では、各リーグの得点・アシストランキング上位選手を自動表示します（年齢による23歳以下選出は、本サイト側の詳細版で行っています）。</p>";
+  for(const l of LEAGUES.slice(0,10)){
+    try{const d=await cached(l.code+"-ld",API+"/site/v2/sports/soccer/"+l.code+"/statistics");
+      const cat=(d.stats||[])[0];const leaders=((cat&&cat.leaders)||[]).slice(0,3);
+      if(!leaders.length)continue;
+      html+="<div class='card'><b>"+esc(l.name)+"</b>";
+      leaders.forEach((x,i)=>{const team=(x.athlete&&x.athlete.team)||x.team||{};html+="<div>"+(i+1)+". "+esc(playerLabel(l.code,(x.athlete||{}).displayName||""))+"（"+esc(teamLabel(l.code,team.displayName||""))+"） "+esc(x.value??"")+"得点</div>";});
+      html+="</div>";
+    }catch(e){}
+  }
+  app.innerHTML=html;window.scrollTo(0,0);
+}
+function transferCard(t,kind){
+  const badge=kind==="confirmed"?"<span class='badge confirmed'>移籍決定</span>":"<span class='badge rumor'>噂</span>";
+  return "<div class='transfer'><div class='player'>"+esc(t.player||"")+(t.position?"（"+esc(t.position)+"）":"")+badge+"</div>"
+    +"<div class='route'>"+esc(t.from||"")+" <span class='arrow'>→</span> "+esc(t.to||"")+"</div>"
+    +(t.terms?"<div>"+esc(t.terms)+"</div>":"")
+    +"<div class='muted'>出典："+esc(t.source||"不明")+(t.date?"／"+esc(t.date):"")+"</div></div>";
+}
+async function showTransfers(){
+  renderNav("__transfers");
+  const app=document.getElementById("app");
+  app.innerHTML="<h2>移籍情報</h2><p class='muted'>読み込み中…</p>";
+  try{
+    const data=await getJSON("transfers.json");
+    const confirmed=Array.isArray(data.confirmed)?data.confirmed:[];
+    const rumors=Array.isArray(data.rumors)?data.rumors:[];
+    if(!confirmed.length&&!rumors.length)throw new Error("empty");
+    let html="<h2>移籍情報</h2>";
+    html+="<p class='muted'>更新日："+esc(data.updated||"不明")+"。移籍決定は公式発表に基づくもの、移籍の噂は報道段階の情報で確定情報ではありません。</p>";
+    if(data.note)html+="<p class='muted'>"+esc(data.note)+"</p>";
+    html+="<h3>移籍決定（"+confirmed.length+"件）</h3>";
+    html+=confirmed.length?confirmed.map(t=>transferCard(t,"confirmed")).join(""):"<div class='card'>現在、公式発表済みの移籍はありません。</div>";
+    html+="<h3>移籍の噂（"+rumors.length+"件）</h3>";
+    html+=rumors.length?rumors.map(t=>transferCard(t,"rumor")).join(""):"<div class='card'>現在、掲載中の噂はありません。</div>";
+    app.innerHTML=html;
+  }catch(e){
+    app.innerHTML="<h2>移籍情報</h2><div class='card'>移籍の決定・噂は、無料で使える公開APIがないため、この公開版では自動取得できません。<br>最新の移籍情報は本サイト（詳細版）で毎日更新しています。公開版への掲載方法は、出典付きの手動更新ファイル（transfers.json）を追加する形で拡張できます。</div>";
+  }
+  window.scrollTo(0,0);
+}
+
+/* 今週の注目試合：今後7日間の予定試合を全リーグから集め、順位表の上位同士・勝点差の小さい対戦を優先表示する。
+   チーム名は既存の teamLabel（Jリーグは公式漢字・カタカナ辞書、それ以外は原名）を使い、推測で漢字を当てない。 */
+async function showFeatured(){
+  renderNav("__featured");
+  const app=document.getElementById("app");
+  app.innerHTML="<h2>今週の注目試合</h2><p class='muted'>今後7日間の試合予定を集めています…</p>";
+  const now=Date.now(), week=now+7*24*60*60*1000;
+  const fmtDate=d=>d.toLocaleString("ja-JP",{month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"});
+  const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+  const range=ymd(new Date(now))+"-"+ymd(new Date(week));
+  const all=[];
+  await Promise.all(LEAGUES.map(async l=>{
+    try{
+      const [sb,st]=await Promise.all([
+        getJSON(API+"/site/v2/sports/soccer/"+l.code+"/scoreboard?dates="+range+"&limit=100"),
+        cached(l.code+"-st",API+"/v2/sports/soccer/"+l.code+"/standings").catch(()=>null)
+      ]);
+      const rank={},pts={};
+      for(const g of standingsEntries(st))g.entries.forEach((e,i)=>{
+        const id=(e.team||{}).id; if(!id)return;
+        rank[id]=Number(stat(e,"rank"))||i+1; pts[id]=Number(stat(e,"points"))||0;
+      });
+      for(const ev of (sb.events||[])){
+        const when=new Date(ev.date).getTime();
+        if(!(when>=now-3*60*60*1000&&when<=week))continue;
+        const comp=(ev.competitions||[])[0]||{};const cs=comp.competitors||[];
+        const home=cs.find(c=>c.homeAway==="home")||cs[0]||{},away=cs.find(c=>c.homeAway==="away")||cs[1]||{};
+        const hid=(home.team||{}).id,aid=(away.team||{}).id;
+        const hr=rank[hid],ar=rank[aid];
+        let score=0,why=[];
+        if(hr&&ar){
+          if(hr<=6&&ar<=6){score+=50;why.push("上位同士の直接対決（"+hr+"位 vs "+ar+"位）");}
+          else if(hr<=4||ar<=4){score+=25;why.push("上位チーム（"+Math.min(hr,ar)+"位）が登場");}
+          const diff=Math.abs((pts[hid]||0)-(pts[aid]||0));
+          if(diff<=3){score+=20;why.push("勝点差"+diff+"の拮抗した対戦");}
+          if(hr>=16&&ar>=16){score+=15;why.push("残留争いの直接対決（"+hr+"位 vs "+ar+"位）");}
+        }
+        if(l.code==="uefa.champions"||l.code==="uefa.europa"){score+=30;why.push("欧州カップ戦");}
+        if(l.code==="jpn.1"){score+=10;why.push("J1リーグ");}
+        all.push({league:l,ev,home,away,hr,ar,score,why,when});
+      }
+    }catch(e){}
+  }));
+  all.sort((a,b)=>(b.score-a.score)||(a.when-b.when));
+  const top=all.slice(0,12);
+  let html="<h2>今週の注目試合</h2><p class='muted'>今後7日間の予定試合（"+all.length+"試合）から、順位表の上位同士・勝点差の小さい対戦・欧州カップ戦を優先して表示しています。日時は日本時間、データ出典はESPN公開APIです。順位・勝点は取得時点のものです。</p>";
+  if(!top.length)html+="<div class='card'>今後7日間に表示できる予定試合がありませんでした。時間をおいて再読み込みしてください。</div>";
+  for(const m of top){
+    const date=new Date(m.ev.date);
+    const hName=teamLabel(m.league.code,(m.home.team||{}).displayName||"");
+    const aName=teamLabel(m.league.code,(m.away.team||{}).displayName||"");
+    const rankTxt=(m.hr&&m.ar)?("（"+m.hr+"位 vs "+m.ar+"位）"):"";
+    html+="<div class='match featured'><div><div class='league'>"+esc(m.league.name)+"</div>"
+      +esc(hName)+" vs "+esc(aName)+esc(rankTxt)
+      +"<div class='meta'>"+esc(fmtDate(date))+"</div>"
+      +(m.why.length?"<div class='why'>注目理由："+esc(m.why.join("・"))+"</div>":"")
+      +"</div><div class='score'>vs</div></div>";
+  }
+  html+="<p class='muted'>各リーグの順位表・結果は上のリーグ名タブから確認できます。</p>";
+  app.innerHTML=html;window.scrollTo(0,0);
+}
+
+/* 代表チーム版：日本代表を中心に主要国の代表チームを扱う。
+   試合日程・結果と招集メンバーは ESPN公開API（fifa.friendly / fifa.world）から取得する。
+   国名は JCOUNTRY の日本語表記、選手名は日本代表は公式の漢字・カタカナ辞書（jPlayer）、
+   それ以外はカタカナ辞書（KANA）に無い場合は原名表示とし、推測で漢字を当てない。
+   FIFAランキングは公開APIで取得できないため掲載しない（情報なし）。
+   監督名はAPIのデータが古い場合があるため表示しない。 */
+const NAT_TEAMS=[
+ {id:"627",en:"Japan",ja:"日本代表"},
+ {id:"451",en:"South Korea",ja:"韓国代表"},
+ {id:"164",en:"Spain",ja:"スペイン代表"},
+ {id:"478",en:"France",ja:"フランス代表"},
+ {id:"448",en:"England",ja:"イングランド代表"},
+ {id:"481",en:"Germany",ja:"ドイツ代表"},
+ {id:"162",en:"Italy",ja:"イタリア代表"},
+ {id:"449",en:"Netherlands",ja:"オランダ代表"},
+ {id:"482",en:"Portugal",ja:"ポルトガル代表"},
+ {id:"459",en:"Belgium",ja:"ベルギー代表"},
+ {id:"477",en:"Croatia",ja:"クロアチア代表"},
+ {id:"202",en:"Argentina",ja:"アルゼンチン代表"},
+ {id:"205",en:"Brazil",ja:"ブラジル代表"},
+ {id:"212",en:"Uruguay",ja:"ウルグアイ代表"},
+ {id:"208",en:"Colombia",ja:"コロンビア代表"},
+ {id:"203",en:"Mexico",ja:"メキシコ代表"},
+ {id:"2869",en:"Morocco",ja:"モロッコ代表"},
+];
+function natCountry(name){return JCOUNTRY[name]||name||"";}
+function natPlayer(teamEn,name){return teamEn==="Japan"?jPlayer(name):kana(name);}
+async function natEvents(teamId){
+  const lists=await Promise.allSettled([
+    cached("nat-sched-f-"+teamId,API+"/site/v2/sports/soccer/fifa.friendly/teams/"+teamId+"/schedule"),
+    cached("nat-sched-w-"+teamId,API+"/site/v2/sports/soccer/fifa.world/teams/"+teamId+"/schedule"),
+  ]);
+  const seen=new Set(),out=[];
+  const labels=["国際親善試合等","FIFAワールドカップ"];
+  lists.forEach((r,i)=>{
+    if(r.status!=="fulfilled")return;
+    for(const ev of (r.value.events||[])){
+      if(!ev||seen.has(ev.id))continue;seen.add(ev.id);
+      out.push({ev,comp:labels[i]});
+    }
+  });
+  out.sort((a,b)=>new Date(a.ev.date)-new Date(b.ev.date));
+  return out;
+}
+function natMatchHtml(item){
+  const ev=item.ev,comp=(ev.competitions||[])[0]||{},cs=comp.competitors||[];
+  const home=cs.find(c=>c.homeAway==="home")||cs[0]||{},away=cs.find(c=>c.homeAway==="away")||cs[1]||{};
+  const date=new Date(ev.date);
+  const done=date.getTime()<=Date.now();
+  const st=done?"試合終了":"予定";
+  const sc=c=>{const v=c.score;if(v===undefined||v===null)return "-";return (typeof v==="object")?(v.displayValue??v.value??"-"):v;};
+  const score=done?esc(sc(home))+" - "+esc(sc(away)):"vs";
+  return "<div class='match'><div>"+esc(natCountry((home.team||{}).displayName||""))
+    +"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{year:"numeric",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}))
+    +" ・ "+esc(item.comp)+" ・ "+esc(st)+"</div></div>"
+    +"<div class='score'>"+score+"</div>"
+    +"<div style='text-align:right'>"+esc(natCountry((away.team||{}).displayName||""))+"</div></div>";
+}
+async function showNationalTeam(teamId){
+  const team=NAT_TEAMS.find(t=>t.id===String(teamId))||NAT_TEAMS[0];
+  renderNav("__national");
+  const app=document.getElementById("app");
+  app.innerHTML="<h2>代表チーム</h2><p class='muted'>"+esc(team.ja)+"のデータ取得中…</p>";
+  const [events,roster,standings]=await Promise.all([
+    natEvents(team.id).catch(()=>[]),
+    cached("nat-roster-"+team.id,API+"/site/v2/sports/soccer/fifa.friendly/teams/"+team.id+"/roster").catch(()=>null),
+    cached("nat-wc-standings",API+"/v2/sports/soccer/fifa.world/standings").catch(()=>null),
+  ]);
+  let html="<h2>代表チーム</h2>";
+  html+="<div class='teams'>"+NAT_TEAMS.map(t=>'<button style="background:'+(t.id===team.id?"#22c55e":"#1e293b")+';color:'+(t.id===team.id?"#052e16":"#f1f5f9")+';border:1px solid #334155" onclick="showNationalTeam(\''+t.id+'\')">'+esc(t.ja)+"</button>").join("")+"</div>";
+  html+="<p class='muted'>日本代表を中心に、欧州・南米などの主要国の代表チームの直近の試合結果・今後の試合日程と招集メンバーを表示します。データ出典はESPN公開API（国際親善試合・FIFAワールドカップ）です。FIFAランキングは公開APIで取得できないため、ここでは掲載していません（情報なし）。</p>";
+  const now=Date.now();
+  const past=events.filter(x=>new Date(x.ev.date).getTime()<=now).slice(-8).reverse();
+  const future=events.filter(x=>new Date(x.ev.date).getTime()>now).slice(0,8);
+  html+="<h3>"+esc(team.ja)+" 今後の試合日程</h3>";
+  html+=future.length?future.map(natMatchHtml).join(""):"<div class='card'>今後の試合日程の情報はありません。</div>";
+  html+="<h3>"+esc(team.ja)+" 直近の試合結果</h3>";
+  html+=past.length?past.map(natMatchHtml).join(""):"<div class='card'>直近の試合結果の情報はありません。</div>";
+  /* 招集メンバー */
+  const athletes=((roster&&roster.athletes)||[]).slice();
+  const order={Goalkeeper:0,Defender:1,Midfielder:2,Forward:3};
+  athletes.sort((a,b)=>((order[(a.position||{}).name]??9)-(order[(b.position||{}).name]??9)));
+  html+="<h3>"+esc(team.ja)+" 招集メンバー（"+athletes.length+"人）</h3>";
+  if(!athletes.length)html+="<div class='card'>招集メンバーの情報はありません。</div>";
+  else{
+    html+="<table><tr><th>背番号</th><th style='text-align:left'>選手</th><th>ポジション</th><th class='hide'>年齢</th></tr>";
+    for(const a of athletes)html+="<tr><td>"+esc(a.jersey??"-")+"</td><td style='text-align:left'>"+esc(natPlayer(team.en,a.displayName||a.fullName||""))+"</td><td class='pos'>"+esc(posLabel("jpn.1",a.position))+"</td><td class='hide'>"+esc(a.age??"-")+"</td></tr>";
+    html+="</table><p class='muted'>※招集メンバーは公開APIに登録されている選手です。最新の招集発表と異なる場合があります。</p>";
+  }
+  /* FIFAワールドカップ グループ順位 */
+  const groups=standingsEntries(standings);
+  if(groups.length){
+    html+="<h3>FIFAワールドカップ グループ順位</h3><p class='muted'>大会開始前は全チーム勝点0で表示されます。順位・勝点は取得時点のものです。</p>";
+    for(const g of groups){
+      const gname=String(g.name||"").replace("Group ","グループ");
+      html+="<h3>"+esc(gname)+"</h3><table><tr><th>#</th><th style='text-align:left'>代表チーム</th><th>試合</th><th class='hide'>勝</th><th class='hide'>分</th><th class='hide'>敗</th><th class='hide'>得失</th><th>勝点</th></tr>";
+      g.entries.forEach((e,i)=>{const t=e.team||{};
+        const mine=t.id===team.id;
+        html+="<tr"+(mine?" style='outline:2px solid #22c55e'":"")+"><td>"+(stat(e,"rank")!=="-"?stat(e,"rank"):i+1)+"</td><td class='team' style='cursor:default'>"+esc(natCountry(t.displayName||""))+"</td><td>"+stat(e,"gamesPlayed")+"</td><td class='hide'>"+stat(e,"wins")+"</td><td class='hide'>"+stat(e,"ties")+"</td><td class='hide'>"+stat(e,"losses")+"</td><td class='hide'>"+stat(e,"pointDifferential")+"</td><td><b>"+stat(e,"points")+"</b></td></tr>";});
+      html+="</table>";
+    }
+  }
+  app.innerHTML=html;window.scrollTo(0,0);
+}
+async function showNational(){return showNationalTeam("627");}
+
+/* ワールドカップ特集：ESPN公開API（fifa.world）の standings（全グループ順位）と
+   scoreboard（試合日程・結果）を表示する。scoreboard はまず通常取得で大会シーズンの年を
+   確認し、dates=<年>&limit=200 でその大会の全試合を取得する（年範囲指定は400になるため）。
+   国名は JCOUNTRY の日本語表記（natCountry）を使い、推測で漢字を当てない。
+   日本代表（チームID 627）の行・試合は緑枠で強調する。 */
+function wcStageLabel(note){
+  const s=String(note||"").replace(/^FIFA World Cup,\s*/,"");
+  const m={"Round of 32":"ラウンド32","Round of 16":"ラウンド16","Quarterfinals":"準々決勝","Semifinals":"準決勝","3rd-Place Match":"3位決定戦","Final":"決勝"};
+  if(m[s])return m[s];
+  return s.replace(/^Group\s+/,"グループ");
+}
+function wcMatchHtml(ev){
+  const comp=(ev.competitions||[])[0]||{},cs=comp.competitors||[];
+  const home=cs.find(c=>c.homeAway==="home")||cs[0]||{},away=cs.find(c=>c.homeAway==="away")||cs[1]||{};
+  const isJapan=c=>String((c.team||{}).id)==="627"||(c.team||{}).displayName==="Japan";
+  const japan=isJapan(home)||isJapan(away);
+  const type=(ev.status&&ev.status.type)||{};
+  const date=new Date(ev.date);
+  const done=!!type.completed, live=type.state==="in";
+  const short=type.shortDetail||"";
+  const st=done?({"FT":"試合終了","AET":"延長終了","Pens":"PK戦終了"}[short]||"試合終了")
+        :live?("試合中"+(short?"（"+short+"）":"")):"予定";
+  const sc=c=>{const v=c.score;if(v===undefined||v===null)return "-";return (typeof v==="object")?(v.displayValue??v.value??"-"):v;};
+  let score=(done||live)?esc(sc(home))+" - "+esc(sc(away)):"vs";
+  if((done||live)&&home.shootoutScore!==undefined&&away.shootoutScore!==undefined)
+    score+="<div class='meta'>PK "+esc(home.shootoutScore)+" - "+esc(away.shootoutScore)+"</div>";
+  const stage=wcStageLabel(comp.altGameNote);
+  return "<div class='match'"+(japan?" style='border:2px solid #22c55e'":"")+"><div>"
+    +esc(natCountry((home.team||{}).displayName||""))
+    +(japan?"<span class='badge confirmed'>日本代表</span>":"")
+    +"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{year:"numeric",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"}))
+    +(stage?" ・ "+esc(stage):"")+" ・ "+esc(st)+"</div></div>"
+    +"<div class='score'>"+score+"</div>"
+    +"<div style='text-align:right'>"+esc(natCountry((away.team||{}).displayName||""))+"</div></div>";
+}
+async function showWorldCup(){
+  renderNav("__worldcup");
+  const app=document.getElementById("app");
+  app.innerHTML="<h2>ワールドカップ特集</h2><p class='muted'>FIFAワールドカップのデータ取得中…</p>";
+  const [standings,board]=await Promise.all([
+    cached("nat-wc-standings",API+"/v2/sports/soccer/fifa.world/standings").catch(()=>null),
+    cached("wc-scoreboard",API+"/site/v2/sports/soccer/fifa.world/scoreboard?limit=200").catch(()=>null),
+  ]);
+  /* 大会シーズンの年で全試合を取得し直す（取得できない場合は通常取得分を使う） */
+  let events=(board&&board.events)||[];
+  const season=(board&&board.leagues&&board.leagues[0]&&board.leagues[0].season)||{};
+  const year=season.year;
+  if(year){
+    const full=await cached("wc-scoreboard-"+year,API+"/site/v2/sports/soccer/fifa.world/scoreboard?dates="+year+"&limit=200").catch(()=>null);
+    if(full&&Array.isArray(full.events)&&full.events.length)events=full.events;
+  }
+  events=events.slice().sort((a,b)=>new Date(a.date)-new Date(b.date));
+  const groups=standingsEntries(standings);
+  if(!groups.length&&!events.length){
+    app.innerHTML="<h2>ワールドカップ特集</h2><div class='card'>ワールドカップの情報はありません。時間をおいて再読み込みしてください。</div>";
+    window.scrollTo(0,0);return;
+  }
+  let html="<h2>ワールドカップ特集</h2>";
+  html+="<p class='muted'>"+(year?esc(year)+"年 ":"")+"FIFAワールドカップのグループ順位（全"+groups.length+"グループ）・試合結果・今後の日程を表示します。日本代表の試合と順位は緑枠で強調しています。日時は日本時間、データ出典はESPN公開APIで、順位・勝点は取得時点のものです。</p>";
+  const now=Date.now();
+  const isDone=ev=>!!(ev.status&&ev.status.type&&ev.status.type.completed);
+  const japanMatches=events.filter(ev=>((ev.competitions||[])[0]||{}).competitors
+    &&((ev.competitions||[])[0].competitors||[]).some(c=>String((c.team||{}).id)==="627"||(c.team||{}).displayName==="Japan"));
+  html+="<h3>日本代表の試合</h3>";
+  html+=japanMatches.length?japanMatches.map(wcMatchHtml).join(""):"<div class='card'>日本代表の試合の情報はありません。</div>";
+  const past=events.filter(ev=>isDone(ev)||new Date(ev.date).getTime()<=now).slice(-12).reverse();
+  html+="<h3>直近の試合結果</h3>";
+  html+=past.length?past.map(wcMatchHtml).join(""):"<div class='card'>直近の試合結果の情報はありません。</div>";
+  const future=events.filter(ev=>!isDone(ev)&&new Date(ev.date).getTime()>now).slice(0,16);
+  html+="<h3>今後の試合日程</h3>";
+  html+=future.length?future.map(wcMatchHtml).join(""):"<div class='card'>今後の試合日程の情報はありません。</div>";
+  /* グループ順位（全グループ） */
+  html+="<h3>グループ順位</h3>";
+  if(!groups.length)html+="<div class='card'>グループ順位の情報はありません。</div>";
+  for(const g of groups){
+    const gname=String(g.name||"").replace("Group ","グループ");
+    html+="<h3>"+esc(gname)+"</h3><table><tr><th>#</th><th style='text-align:left'>代表チーム</th><th>試合</th><th class='hide'>勝</th><th class='hide'>分</th><th class='hide'>敗</th><th class='hide'>得失</th><th>勝点</th></tr>";
+    g.entries.forEach((e,i)=>{const t=e.team||{};
+      const mine=String(t.id)==="627"||t.displayName==="Japan";
+      html+="<tr"+(mine?" style='outline:2px solid #22c55e;background:#14532d'":"")+"><td>"+(stat(e,"rank")!=="-"?stat(e,"rank"):i+1)+"</td><td class='team' style='cursor:default'>"+esc(natCountry(t.displayName||""))+(mine?"<span class='badge confirmed'>日本代表</span>":"")+"</td><td>"+stat(e,"gamesPlayed")+"</td><td class='hide'>"+stat(e,"wins")+"</td><td class='hide'>"+stat(e,"ties")+"</td><td class='hide'>"+stat(e,"losses")+"</td><td class='hide'>"+stat(e,"pointDifferential")+"</td><td><b>"+stat(e,"points")+"</b></td></tr>";});
+    html+="</table>";
+  }
+  /* 全試合一覧（折りたたみ） */
+  if(events.length){
+    html+="<h3>全試合一覧</h3><details><summary style='cursor:pointer'>全"+events.length+"試合の結果・日程を開く</summary>"
+      +events.map(wcMatchHtml).join("")+"</details>";
+  }
+  app.innerHTML=html;window.scrollTo(0,0);
+}
+
+function goLeague(code){const l=LEAGUES.find(x=>x.code===code)||LEAGUES[0];if(location.hash==="#"+code)showLeague(l);else location.hash=code;}
+function route(){
+  const code=(location.hash||"").replace("#","")||"fra.1";
+  if(code==="__national")return showNational();
+  if(code==="__worldcup")return showWorldCup();
+  if(code==="__featured")return showFeatured();
+  if(code==="__stars")return showStars();
+  if(code==="__transfers")return showTransfers();
+  const league=LEAGUES.find(l=>l.code===code)||LEAGUES[0];
+  showLeague(league);
+}
+
+/* 移籍速報バナー：transfers.json の最新日付の確定移籍を最大3件表示する。
+   選手名・チーム名は transfers.json の表記（公式の漢字・カタカナ）をそのまま使い、推測で変換しない。 */
+async function loadTransferBanner(){
+  const el=document.getElementById("transfer-banner");
+  if(!el)return;
+  try{
+    const data=await getJSON("transfers.json");
+    const confirmed=(Array.isArray(data.confirmed)?data.confirmed:[]).filter(t=>t&&t.player);
+    if(!confirmed.length)return;
+    const latest=confirmed.map(t=>t.date||"").sort().pop();
+    const items=confirmed.filter(t=>(t.date||"")===latest).slice(0,3);
+    let html="<div class='label'>⚡ 移籍速報（確定）"+(latest?" "+esc(latest):"")+"</div>";
+    for(const t of items){
+      html+="<div class='item'>"+esc(t.player)+"："+esc(t.from||"")+" → "+esc(t.to||"")+"</div>";
+    }
+    html+="<div class='more'>移籍情報ページで詳細・出典を見る ›</div>";
+    el.innerHTML=html; el.style.display="block";
+    const go=()=>{location.hash="__transfers";};
+    el.onclick=go;
+    el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}};
+  }catch(e){/* バナーは補助表示のため、取得失敗時は非表示のまま */}
+}
+window.addEventListener("hashchange",route);
+renderAds();loadTransferBanner();route();
+</script>
+</body>
+</html>
