@@ -17,7 +17,7 @@
 :root{--bg:#f7f5ef;--card:#ffffff;--card2:#eef6f0;--text:#1f2937;--muted:#5b6b7a;--accent:#15803d;--line:#d8e2d8}
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;font-size:17px}
-header{padding:28px 20px 16px;max-width:1080px;margin:16px auto;border-radius:20px;background:linear-gradient(135deg,#14532d,#166534 40%,#b45309);color:#fff} header a{color:#fde68a;font-weight:700} header .sub{color:#dcfce7}
+header{padding:28px 20px 16px;max-width:1080px;margin:16px auto;border-radius:20px;background:linear-gradient(135deg,#1e3a8a,#dc2626 55%,#f59e0b);color:#fff} header a{color:#fde68a;font-weight:700} header .sub{color:#dcfce7}
 h1{font-size:32px;margin:0 0 4px}
 .sub{color:var(--muted);font-size:13px}
 main{max-width:1080px;margin:auto;padding:8px 16px 32px}
@@ -65,7 +65,7 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 <body>
 <header>
 <h1>⚽ サッカー代表チーム情報サイト</h1>
-<div class="sub">日本代表を中心に17代表の試合結果・招集メンバーと、FIFAワールドカップ特集を無料で。クラブチーム版は <a href="index.html" style="color:var(--accent);font-weight:700">欧州サッカー情報サイト</a> へ。データは公開APIから自動取得します。</div>
+<div class="sub">日本代表を中心に17代表の試合結果・招集メンバーと、FIFAワールドカップ特集を無料で。クラブチーム版は <a href="index.html" style="color:var(--accent);font-weight:700">みんなのサッカー情報</a> へ。データは公開APIから自動取得します。</div>
 <div id="ad-top" class="ad"></div>
 <nav id="nav"></nav>
 <div id="transfer-banner" role="button" tabindex="0" title="移籍情報ページへ"></div>
@@ -206,7 +206,7 @@ async function showLeague(league){
   const seen=new Set();let tabs="";
   for(const g of groups)for(const e of g.entries){const t=e.team;if(!t||seen.has(t.id))continue;seen.add(t.id);
     const c=(colors[t.id]&&colors[t.id].color)||"334155";
-    tabs+='<button style="background:#'+esc(c)+';color:'+textColor(c)+'" onclick="showRoster(\''+league.code+"','"+t.id+"','"+esc(t.displayName).replace(/'/g,"")+'\')">'+esc(teamLabel(league.code,t.displayName))+"</button>";}
+    const alt=(colors[t.id]&&colors[t.id].alt)||"ffffff";const ini=esc((t.displayName||"?").replace(/[^A-Za-z]/g,"").slice(0,2).toUpperCase()||"?");tabs+='<button style="background:#'+esc(c)+';color:'+textColor(c)+'" onclick="showRoster(\''+league.code+"','"+t.id+"','"+esc(t.displayName).replace(/'/g,"")+'\')"><span style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#'+esc(alt)+';color:'+textColor(alt)+';border:2px solid #'+esc(c)+';font-size:11px;font-weight:800;margin-right:6px;vertical-align:-8px">'+ini+'</span>'+esc(teamLabel(league.code,t.displayName))+"</button>";}
   if(tabs)html+="<h3>チーム（タップで所属選手）</h3><div class='teams'>"+tabs+"</div>";
   /* 順位表 */
   for(const g of groups){
