@@ -26,7 +26,7 @@ main{max-width:1080px;margin:auto;padding:8px 16px 32px}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 nav button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:12px 18px;font-size:16px;cursor:pointer}
 nav button.active{background:linear-gradient(135deg,#16a34a,#f59e0b);color:#ffffff;border-color:var(--accent);font-weight:700}
-.group{width:100%;font-size:12px;color:var(--muted);margin-top:6px}
+.group{width:100%;font-size:18px;font-weight:800;color:#1e3a8a;background:#dbeafe;border-left:8px solid #dc2626;padding:6px 10px;margin-top:14px;border-radius:8px}
 h2{font-size:24px;margin:32px 0 14px;border-left:8px solid #f59e0b;padding-left:12px;color:#14532d}
 h3{font-size:16px;margin:18px 0 8px}
 .teams{display:flex;flex-wrap:wrap;gap:8px}
@@ -141,7 +141,8 @@ function jPlayer(name){
   return k?k+"（"+name+"）":name;
 }
 function jTeam(name){return JTEAMS[name]||JTEAMS_NORM[normKey(name)]||nameToKatakana(name)||name||"";}
-function teamLabel(code,name){return code==="jpn.1"?jTeam(name):(name||"");}
+const CLUBS={"Arsenal":"アーセナル","Chelsea":"チェルシー","Liverpool":"リヴァプール","Manchester City":"マンチェスター・シティ","Manchester United":"マンチェスター・ユナイテッド","Tottenham Hotspur":"トッテナム・ホットスパー","Newcastle United":"ニューカッスル・ユナイテッド","Aston Villa":"アストン・ヴィラ","Brighton & Hove Albion":"ブライトン","West Ham United":"ウェストハム・ユナイテッド","Real Madrid":"レアル・マドリード","Barcelona":"バルセロナ","Atlético Madrid":"アトレティコ・マドリード","Atletico Madrid":"アトレティコ・マドリード","Bayern Munich":"バイエルン・ミュンヘン","Borussia Dortmund":"ボルシア・ドルトムント","Inter Milan":"インテル","AC Milan":"ミラン","Juventus":"ユヴェントス","Napoli":"ナポリ","Paris Saint-Germain":"パリ・サンジェルマン","Marseille":"マルセイユ","Benfica":"ベンフィカ","Porto":"ポルト","Sporting CP":"スポルティングCP","Ajax":"アヤックス","PSV Eindhoven":"PSVアイントホーフェン","Feyenoord":"フェイエノールト"};
+function teamLabel(code,name){return code==="jpn.1"?jTeam(name):(CLUBS[name]||nameToKatakana(name)||name||"");}
 function playerLabel(code,name){return jPlayer(name);}
 function countryLabel(code,name){return code==="jpn.1"?(JCOUNTRY[name]||nameToKatakana(name)||name||"-"):(name||"-");}
 function statusLabel(code,st){
