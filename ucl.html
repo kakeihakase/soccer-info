@@ -17,7 +17,7 @@
 :root{--bg:#f7f5ef;--card:#ffffff;--card2:#eef6f0;--text:#1f2937;--muted:#5b6b7a;--accent:#15803d;--line:#d8e2d8}
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;font-size:17px}
-header{padding:28px 20px 16px;max-width:1080px;margin:16px auto;border-radius:20px;background:linear-gradient(135deg,#14532d,#166534 40%,#b45309);color:#fff} header a{color:#fde68a;font-weight:700} header .sub{color:#dcfce7}
+header{padding:28px 20px 16px;max-width:1080px;margin:16px auto;border-radius:20px;background:linear-gradient(135deg,#1e3a8a,#dc2626 55%,#f59e0b);color:#fff} header a{color:#fde68a;font-weight:700} header .sub{color:#dcfce7}
 h1{font-size:32px;margin:0 0 4px}
 .sub{color:var(--muted);font-size:13px}
 main{max-width:1080px;margin:auto;padding:8px 16px 32px}
@@ -26,7 +26,7 @@ main{max-width:1080px;margin:auto;padding:8px 16px 32px}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 nav button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:12px 18px;font-size:16px;cursor:pointer}
 nav button.active{background:linear-gradient(135deg,#16a34a,#f59e0b);color:#ffffff;border-color:var(--accent);font-weight:700}
-.group{width:100%;font-size:12px;color:var(--muted);margin-top:6px}
+.group{width:100%;font-size:18px;font-weight:800;color:#1e3a8a;background:#dbeafe;border-left:8px solid #dc2626;padding:6px 10px;margin-top:14px;border-radius:8px}
 h2{font-size:24px;margin:32px 0 14px;border-left:8px solid #f59e0b;padding-left:12px;color:#14532d}
 h3{font-size:16px;margin:18px 0 8px}
 .teams{display:flex;flex-wrap:wrap;gap:8px}
@@ -64,50 +64,17 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 </head>
 <body>
 <header>
-<h1>⚽ UEFAチャンピオンズリーグ 順位・結果</h1>
+<h1>⚽ みんなのサッカー情報</h1>
 <div class="sub">UEFAチャンピオンズリーグ（欧州）の順位表、試合結果・日程、得点ランキング、所属選手を無料で。データは公開APIから自動取得します。</div>
 <div id="ad-top" class="ad"></div>
-<nav aria-label="リーグ一覧" style="font-size:13px;line-height:2"><a href="./">トップ</a> ｜ <a href="j1.html">明治安田J1リーグ</a> ｜ <a href="premier.html">プレミアリーグ</a> ｜ <a href="laliga.html">ラ・リーガ</a> ｜ <a href="bundesliga.html">ブンデスリーガ</a> ｜ <a href="seriea.html">セリエA</a> ｜ <a href="ligue1.html">リーグ・アン</a> ｜ <a href="primeira.html">ポルトガルリーグ（プリメイラ・リーガ）</a> ｜ <a href="eredivisie.html">エールディヴィジ</a> ｜ <strong>UEFAチャンピオンズリーグ</strong> ｜ <a href="uel.html">UEFAヨーロッパリーグ</a> ｜ <a href="national.html">代表チーム</a> ｜ <a href="https://kakeihakase.github.io/links.html">家計博士 リンク集</a></nav>
+<p><a href="index.html">クラブチーム</a> ｜ <a href="national.html">代表チーム</a> ｜ <a href="news.html">ニュース</a> ｜ <a href="column.html">コラム</a> ｜ <a href="stars.html">スター候補生</a></p>
+<nav aria-label="リーグ一覧" style="font-size:13px;line-height:2"><a href="./">トップ</a> ｜ <a href="j1.html">明治安田J1リーグ</a> ｜ <a href="premier.html">プレミアリーグ</a> ｜ <a href="laliga.html">ラ・リーガ</a> ｜ <a href="bundesliga.html">ブンデスリーガ</a> ｜ <a href="seriea.html">セリエA</a> ｜ <a href="ligue1.html">リーグ・アン</a> ｜ <a href="primeira.html">プリメイラ・リーガ</a> ｜ <a href="eredivisie.html">エールディヴィジ</a> ｜ <a href="brasileirao.html">カンピオナート・ブラジレイロ・セリエA</a> ｜ <a href="argentina.html">リーガ・プロフェシオナル・デ・フットボル</a> ｜ <strong>UEFAチャンピオンズリーグ</strong> ｜ <a href="uel.html">UEFAヨーロッパリーグ</a> ｜ <a href="national.html">代表チーム</a> ｜ <a href="https://kakeihakase.github.io/links.html">家計博士 リンク集</a></nav>
 <nav id="nav"></nav>
 <div id="transfer-banner" role="button" tabindex="0" title="移籍情報ページへ"></div>
 </header>
-<main style="padding-bottom:0">
-<section id="news">
-<h2>ニュース</h2>
-<div class="card">
-<p><strong>2026年12月22日：ラツィオ、スーペルコッパ・イタリアーナ制覇</strong></p>
-<p>スーペルコッパ・イタリアーナ決勝が12月22日にサン・シーロで行われ、ラツィオがインテルを2対1で破って優勝しました。グスタフ・イサクセンが29分と56分に2ゴールを挙げ、インテルは76分にジェド・スペンスが1点を返しました。ラツィオの同大会制覇は2019年以来と報じられています。</p>
-<p class="muted">出典：Reuters <a href="https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/" target="_blank" rel="noopener">https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/</a></p>
-</div>
-<div class="card">
-<p><strong>2026年12月23日：天皇杯準々決勝が本日開催</strong></p>
-<p>天皇杯JFA第106回全日本サッカー選手権大会の準々決勝が12月23日に行われます。組み合わせは清水エスパルス対鹿島アントラーズ、横浜FC対横浜F・マリノス、FC町田ゼルビア対柏レイソル、サンフレッチェ広島対ガンバ大阪です。準決勝は12月27日、決勝は2027年1月1日に予定されています。</p>
-<p class="muted">出典：チケットぴあ（Yahoo!ニュース掲載） <a href="https://news.yahoo.co.jp/articles/b31ec047e2b8f2d9360a0c2c11d523f04dd6030e" target="_blank" rel="noopener">https://news.yahoo.co.jp/articles/b31ec047e2b8f2d9360a0c2c11d523f04dd6030e</a></p>
-</div>
-<div class="card">
-<p><strong>【噂】2026年12月22日：ケヴィン・デ・ブライネのPSV移籍交渉が進行中と報道</strong></p>
-<p>噂・報道段階の情報です。ナポリのケヴィン・デ・ブライネについて、PSVからの2度目のオファーが拒否された一方で、クラブ間交渉は順調に進んでいると報じられています。移籍が決まったわけではありません。</p>
-<p class="muted">出典：サッカーキング <a href="https://www.soccer-king.jp/news/world/ita/20261222/2240924.html" target="_blank" rel="noopener">https://www.soccer-king.jp/news/world/ita/20261222/2240924.html</a></p>
-</div>
-<div class="card">
-<p><strong>2026年12月21日：ネイマール、サントスと2027年末まで契約延長</strong></p>
-<p>サントスは12月21日、ネイマールとの契約延長を発表しました。新契約は2027年12月31日までです。今シーズンは公式戦31試合で12ゴール・9アシストを記録したと報じられています。</p>
-<p class="muted">出典：サッカーキング <a href="https://www.soccer-king.jp/news/world/southamerica/20261222/2240956.html" target="_blank" rel="noopener">https://www.soccer-king.jp/news/world/southamerica/20261222/2240956.html</a></p>
-</div>
-</section>
-<section id="column">
-<h2>コラム</h2>
-<div class="card">
-<p><strong>一発勝負のカップ戦が、年末のサッカーを面白くする</strong></p>
-<p>リーグ戦は長いシーズンの積み重ねで強さが表れますが、カップ戦は一試合で流れが決まります。先制点の重み、終盤の守備の集中、ベンチワークの判断――短い時間にドラマが凝縮されるのが一発勝負の魅力です。イタリアのスーペルコッパのように、タイトルが一夜で決まる試合は、リーグ順位表だけでは見えないチームの勝負強さを教えてくれます。日本でも天皇杯が佳境に入り、元日の決勝に向けて熱が高まっています。リーグ戦の順位とあわせて、カップ戦の勝ち上がりを追うと、年末年始のサッカー観戦がもう一段楽しくなります。</p>
-<p class="muted">クマのコラム（2026年12月23日）</p>
-</div>
-<div class="card">
-<p><strong>リーグ別ページで見る楽しみ方</strong></p>
-<p>サッカーの面白さは、リーグごとに少しずつ違います。プレミアリーグの速い展開、ラ・リーガの技術、ブンデスリーガの得点の多さ――同じ「順位表」でも、眺め方が変わります。このサイトのリーグ別ページでは、気になるリーグだけを開いて、順位・結果・得点ランキングをまとめて確認できます。まずは推しのチームがあるリーグを1つ決めて、毎週順位の動きを追ってみてください。ほかのリーグと比べ始めると、欧州サッカー全体の流れが見えてきます。</p>
-<p class="muted">クマのコラム（2026年12月22日）</p>
-</div>
-</section>
+<main style="padding-bottom:0"><nav><a href="news.html">ニュース</a> ｜ <a href="column.html">コラム</a> ｜ <a href="stars.html">スター候補生（20歳以下）</a></nav>
+
+
 </main>
 <main id="app"><p class="muted">読み込み中…</p></main>
 <footer>
@@ -118,18 +85,16 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 <script>
 "use strict";
 const LEAGUES=[
- {group:"日本",code:"jpn.1",name:"明治安田J1リーグ",country:"日本"},
- {group:"欧州5大リーグ",code:"eng.1",name:"プレミアリーグ",country:"イングランド"},
- {group:"欧州5大リーグ",code:"esp.1",name:"ラ・リーガ",country:"スペイン"},
- {group:"欧州5大リーグ",code:"ger.1",name:"ブンデスリーガ",country:"ドイツ"},
- {group:"欧州5大リーグ",code:"ita.1",name:"セリエA",country:"イタリア"},
- {group:"欧州5大リーグ",code:"fra.1",name:"リーグ・アン",country:"フランス"},
- {group:"欧州その他",code:"por.1",name:"ポルトガルリーグ（プリメイラ・リーガ）",country:"ポルトガル"},
- {group:"欧州その他",code:"ned.1",name:"エールディヴィジ",country:"オランダ"},
- {group:"南米",code:"bra.1",name:"カンピオナート・ブラジレイロ・セリエA",country:"ブラジル"},
- {group:"南米",code:"arg.1",name:"リーガ・プロフェシオナル・デ・フットボル",country:"アルゼンチン"},
- {group:"欧州カップ戦",code:"uefa.champions",name:"UEFAチャンピオンズリーグ",country:"欧州"},
- {group:"欧州カップ戦",code:"uefa.europa",name:"UEFAヨーロッパリーグ",country:"欧州"},
+ {group:"日本",code:"jpn.1",color:"#e60012",name:"明治安田J1リーグ",country:"日本"},
+ {group:"欧州5大リーグ",code:"eng.1",color:"#3d195b",name:"プレミアリーグ",country:"イングランド"},
+ {group:"欧州5大リーグ",code:"esp.1",color:"#ee8707",name:"ラ・リーガ",country:"スペイン"},
+ {group:"欧州5大リーグ",code:"ger.1",color:"#d20515",name:"ブンデスリーガ",country:"ドイツ"},
+ {group:"欧州5大リーグ",code:"ita.1",color:"#024494",name:"セリエA",country:"イタリア"},
+ {group:"欧州5大リーグ",code:"fra.1",color:"#091c3e",name:"リーグ・アン",country:"フランス"},
+ {group:"欧州その他",code:"por.1",color:"#046a38",name:"ポルトガルリーグ（プリメイラ・リーガ）",country:"ポルトガル"},
+ {group:"欧州その他",code:"ned.1",color:"#ff6b00",name:"エールディヴィジ",country:"オランダ"},
+ {group:"欧州カップ戦",code:"uefa.champions",color:"#0a1e5e",name:"UEFAチャンピオンズリーグ",country:"欧州"},
+ {group:"欧州カップ戦",code:"uefa.europa",color:"#f26522",name:"UEFAヨーロッパリーグ",country:"欧州"},
 ];
 const SPECIAL=[{code:"__national",name:"代表チーム"},{code:"__worldcup",name:"ワールドカップ特集"},{code:"__featured",name:"今週の注目試合"},{code:"__stars",name:"スター候補生"},{code:"__transfers",name:"移籍情報"}];
 /* よく知られた選手のカタカナ表記（無い選手は原名表示） */
@@ -177,8 +142,9 @@ function jPlayer(name){
   return k?k+"（"+name+"）":name;
 }
 function jTeam(name){return JTEAMS[name]||JTEAMS_NORM[normKey(name)]||nameToKatakana(name)||name||"";}
-function teamLabel(code,name){return code==="jpn.1"?jTeam(name):(name||"");}
-function playerLabel(code,name){return code==="jpn.1"?jPlayer(name):kana(name);}
+const CLUBS={"Arsenal":"アーセナル","Chelsea":"チェルシー","Liverpool":"リヴァプール","Manchester City":"マンチェスター・シティ","Manchester United":"マンチェスター・ユナイテッド","Tottenham Hotspur":"トッテナム・ホットスパー","Newcastle United":"ニューカッスル・ユナイテッド","Aston Villa":"アストン・ヴィラ","Brighton & Hove Albion":"ブライトン","West Ham United":"ウェストハム・ユナイテッド","Real Madrid":"レアル・マドリード","Barcelona":"バルセロナ","Atlético Madrid":"アトレティコ・マドリード","Atletico Madrid":"アトレティコ・マドリード","Bayern Munich":"バイエルン・ミュンヘン","Borussia Dortmund":"ボルシア・ドルトムント","Inter Milan":"インテル","AC Milan":"ミラン","Juventus":"ユヴェントス","Napoli":"ナポリ","Paris Saint-Germain":"パリ・サンジェルマン","Marseille":"マルセイユ","Benfica":"ベンフィカ","Porto":"ポルト","Sporting CP":"スポルティングCP","Ajax":"アヤックス","PSV Eindhoven":"PSVアイントホーフェン","Feyenoord":"フェイエノールト"};
+function teamLabel(code,name){return code==="jpn.1"?jTeam(name):(CLUBS[name]||nameToKatakana(name)||name||"");}
+function playerLabel(code,name){return jPlayer(name);}
 function countryLabel(code,name){return code==="jpn.1"?(JCOUNTRY[name]||nameToKatakana(name)||name||"-"):(name||"-");}
 function statusLabel(code,st){
   if(code!=="jpn.1")return st;
@@ -205,7 +171,7 @@ function renderAds(){
 function renderNav(active){
   const nav=document.getElementById("nav");let html="",lastGroup="";
   for(const l of LEAGUES){if(l.group!==lastGroup){html+='<div class="group">'+esc(l.group)+"</div>";lastGroup=l.group;}
-    html+='<button data-code="'+l.code+'" class="'+(l.code===active?"active":"")+'">'+esc(l.name)+"</button>";}
+    html+='<button data-code="'+l.code+'" class="'+(l.code===active?"active":"")+'" style="border-top:6px solid '+(l.color||"#16a34a")+'"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:'+(l.color||"#16a34a")+';vertical-align:-2px;margin-right:6px"></span>'+esc(l.name)+"</button>";}
   html+='<div class="group">注目</div>';
   for(const s of SPECIAL)html+='<button data-code="'+s.code+'" class="'+(s.code===active?"active":"")+'">'+esc(s.name)+"</button>";
   nav.innerHTML=html;
@@ -246,7 +212,7 @@ async function showLeague(league){
   const seen=new Set();let tabs="";
   for(const g of groups)for(const e of g.entries){const t=e.team;if(!t||seen.has(t.id))continue;seen.add(t.id);
     const c=(colors[t.id]&&colors[t.id].color)||"334155";
-    tabs+='<button style="background:#'+esc(c)+';color:'+textColor(c)+'" onclick="showRoster(\''+league.code+"','"+t.id+"','"+esc(t.displayName).replace(/'/g,"")+'\')">'+esc(teamLabel(league.code,t.displayName))+"</button>";}
+    const alt=(colors[t.id]&&colors[t.id].alt)||"ffffff";const ini=esc((t.displayName||"?").replace(/[^A-Za-z]/g,"").slice(0,2).toUpperCase()||"?");tabs+='<button style="background:#'+esc(c)+';color:'+textColor(c)+'" onclick="showRoster(\''+league.code+"','"+t.id+"','"+esc(t.displayName).replace(/'/g,"")+'\')"><span style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#'+esc(alt)+';color:'+textColor(alt)+';border:2px solid #'+esc(c)+';font-size:11px;font-weight:800;margin-right:6px;vertical-align:-8px">'+ini+'</span>'+esc(teamLabel(league.code,t.displayName))+"</button>";}
   if(tabs)html+="<h3>チーム（タップで所属選手）</h3><div class='teams'>"+tabs+"</div>";
   /* 順位表 */
   for(const g of groups){
@@ -408,26 +374,26 @@ async function showFeatured(){
    FIFAランキングは公開APIで取得できないため掲載しない（情報なし）。
    監督名はAPIのデータが古い場合があるため表示しない。 */
 const NAT_TEAMS=[
- {id:"627",en:"Japan",ja:"日本代表"},
- {id:"451",en:"South Korea",ja:"韓国代表"},
- {id:"164",en:"Spain",ja:"スペイン代表"},
- {id:"478",en:"France",ja:"フランス代表"},
- {id:"448",en:"England",ja:"イングランド代表"},
- {id:"481",en:"Germany",ja:"ドイツ代表"},
- {id:"162",en:"Italy",ja:"イタリア代表"},
- {id:"449",en:"Netherlands",ja:"オランダ代表"},
- {id:"482",en:"Portugal",ja:"ポルトガル代表"},
- {id:"459",en:"Belgium",ja:"ベルギー代表"},
- {id:"477",en:"Croatia",ja:"クロアチア代表"},
- {id:"202",en:"Argentina",ja:"アルゼンチン代表"},
- {id:"205",en:"Brazil",ja:"ブラジル代表"},
- {id:"212",en:"Uruguay",ja:"ウルグアイ代表"},
- {id:"208",en:"Colombia",ja:"コロンビア代表"},
- {id:"203",en:"Mexico",ja:"メキシコ代表"},
- {id:"2869",en:"Morocco",ja:"モロッコ代表"},
+ {id:"627",en:"Japan",flag:"🇯🇵",ja:"日本代表"},
+ {id:"451",en:"South Korea",flag:"🇰🇷",ja:"韓国代表"},
+ {id:"164",en:"Spain",flag:"🇪🇸",ja:"スペイン代表"},
+ {id:"478",en:"France",flag:"🇫🇷",ja:"フランス代表"},
+ {id:"448",en:"England",flag:"🏴󠁧󠁢󠁥󠁮󠁧󠁿",ja:"イングランド代表"},
+ {id:"481",en:"Germany",flag:"🇩🇪",ja:"ドイツ代表"},
+ {id:"162",en:"Italy",flag:"🇮🇹",ja:"イタリア代表"},
+ {id:"449",en:"Netherlands",flag:"🇳🇱",ja:"オランダ代表"},
+ {id:"482",en:"Portugal",flag:"🇵🇹",ja:"ポルトガル代表"},
+ {id:"459",en:"Belgium",flag:"🇧🇪",ja:"ベルギー代表"},
+ {id:"477",en:"Croatia",flag:"🇭🇷",ja:"クロアチア代表"},
+ {id:"202",en:"Argentina",flag:"🇦🇷",ja:"アルゼンチン代表"},
+ {id:"205",en:"Brazil",flag:"🇧🇷",ja:"ブラジル代表"},
+ {id:"212",en:"Uruguay",flag:"🇺🇾",ja:"ウルグアイ代表"},
+ {id:"208",en:"Colombia",flag:"🇨🇴",ja:"コロンビア代表"},
+ {id:"203",en:"Mexico",flag:"🇲🇽",ja:"メキシコ代表"},
+ {id:"2869",en:"Morocco",flag:"🇲🇦",ja:"モロッコ代表"},
 ];
 function natCountry(name){return JCOUNTRY[name]||name||"";}
-function natPlayer(teamEn,name){return teamEn==="Japan"?jPlayer(name):kana(name);}
+function natPlayer(teamEn,name){return jPlayer(name);}
 async function natEvents(teamId){
   const lists=await Promise.allSettled([
     cached("nat-sched-f-"+teamId,API+"/site/v2/sports/soccer/fifa.friendly/teams/"+teamId+"/schedule"),
@@ -470,7 +436,7 @@ async function showNationalTeam(teamId){
     cached("nat-wc-standings",API+"/v2/sports/soccer/fifa.world/standings").catch(()=>null),
   ]);
   let html="<h2>代表チーム</h2>";
-  html+="<div class='teams'>"+NAT_TEAMS.map(t=>'<button style="background:'+(t.id===team.id?"#22c55e":"#1e293b")+';color:'+(t.id===team.id?"#052e16":"#f1f5f9")+';border:1px solid #334155" onclick="showNationalTeam(\''+t.id+'\')">'+esc(t.ja)+"</button>").join("")+"</div>";
+  html+="<div class='teams'>"+NAT_TEAMS.map(t=>'<button style="background:'+(t.id===team.id?"#22c55e":"#1e293b")+';color:'+(t.id===team.id?"#052e16":"#f1f5f9")+';border:1px solid #334155" onclick="showNationalTeam(\''+t.id+'\')">'+esc((t.flag||'')+' '+t.ja)+"</button>").join("")+"</div>";
   html+="<p class='muted'>日本代表を中心に、欧州・南米などの主要国の代表チームの直近の試合結果・今後の試合日程と招集メンバーを表示します。データ出典はESPN公開API（国際親善試合・FIFAワールドカップ）です。FIFAランキングは公開APIで取得できないため、ここでは掲載していません（情報なし）。</p>";
   const now=Date.now();
   const past=events.filter(x=>new Date(x.ev.date).getTime()<=now).slice(-8).reverse();
