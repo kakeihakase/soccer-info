@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>欧州サッカー情報サイト | 順位・結果・代表チーム・ワールドカップ特集・今週の注目試合・移籍</title>
-<meta name="description" content="Jリーグ、欧州5大リーグ、チャンピオンズリーグ、ヨーロッパリーグ、南米リーグの順位表・試合結果・得点ランキング・所属選手と、日本代表など代表チームの試合・招集メンバー、FIFAワールドカップのグループ順位・試合結果・日程を無料で見られるサッカー情報サイト。">
+<meta name="description" content="Jリーグ、欧州5大リーグ、チャンピオンズリーグ、ヨーロッパリーグ、欧州リーグの順位表・試合結果・得点ランキング・所属選手と、日本代表など代表チームの試合・招集メンバー、FIFAワールドカップのグループ順位・試合結果・日程を無料で見られるサッカー情報サイト。">
 <link rel="canonical" href="https://kakeihakase.github.io/soccer-info/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="欧州サッカー情報サイト | 順位・結果・得点ランキング">
-<meta property="og:description" content="Jリーグ・欧州5大リーグ・南米・欧州カップ戦の順位、試合結果、得点ランキング、所属選手を無料で。">
+<meta property="og:description" content="Jリーグ・欧州リーグ・欧州カップ戦の順位、試合結果、得点ランキング、所属選手を無料で。">
 <meta property="og:url" content="https://kakeihakase.github.io/soccer-info/">
 <meta name="twitter:card" content="summary">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G72SLEMRQ5"></script>
@@ -65,7 +65,7 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 <body>
 <header>
 <h1>⚽ 欧州サッカー情報サイト</h1>
-<div class="sub">Jリーグ・欧州5大リーグ・南米・欧州カップ戦の順位、試合結果、得点ランキング、所属選手と、日本代表など代表チームの試合・招集メンバーを無料で。データは公開APIから自動取得します。</div>
+<div class="sub">Jリーグ・欧州リーグ・欧州カップ戦の順位、試合結果、得点ランキング、所属選手と、日本代表など代表チームの試合・招集メンバーを無料で。データは公開APIから自動取得します。</div>
 <div id="ad-top" class="ad"></div>
 <nav aria-label="リーグ一覧" style="font-size:13px;line-height:2"><a href="j1.html">明治安田J1リーグ</a> ｜ <a href="premier.html">プレミアリーグ</a> ｜ <a href="laliga.html">ラ・リーガ</a> ｜ <a href="bundesliga.html">ブンデスリーガ</a> ｜ <a href="seriea.html">セリエA</a> ｜ <a href="ligue1.html">リーグ・アン</a> ｜ <a href="primeira.html">ポルトガルリーグ（プリメイラ・リーガ）</a> ｜ <a href="eredivisie.html">エールディヴィジ</a> ｜ <a href="ucl.html">UEFAチャンピオンズリーグ</a> ｜ <a href="uel.html">UEFAヨーロッパリーグ</a></nav>
 <nav id="nav"></nav>
@@ -92,8 +92,6 @@ const LEAGUES=[
  {group:"欧州5大リーグ",code:"fra.1",name:"リーグ・アン",country:"フランス"},
  {group:"欧州その他",code:"por.1",name:"ポルトガルリーグ（プリメイラ・リーガ）",country:"ポルトガル"},
  {group:"欧州その他",code:"ned.1",name:"エールディヴィジ",country:"オランダ"},
- {group:"南米",code:"bra.1",name:"カンピオナート・ブラジレイロ・セリエA",country:"ブラジル"},
- {group:"南米",code:"arg.1",name:"リーガ・プロフェシオナル・デ・フットボル",country:"アルゼンチン"},
  {group:"欧州カップ戦",code:"uefa.champions",name:"UEFAチャンピオンズリーグ",country:"欧州"},
  {group:"欧州カップ戦",code:"uefa.europa",name:"UEFAヨーロッパリーグ",country:"欧州"},
 ];
