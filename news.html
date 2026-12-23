@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サッカー ニュース</title>
+<meta name="description" content="Jリーグ、欧州5大リーグ、チャンピオンズリーグ、ヨーロッパリーグ、南米リーグの順位表・試合結果・得点ランキング・所属選手と、日本代表など代表チームの試合・招集メンバー、FIFAワールドカップのグループ順位・試合結果・日程を無料で見られるサッカー情報サイト。">
+<link rel="canonical" href="https://kakeihakase.github.io/soccer-info/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="欧州サッカー情報サイト | 順位・結果・得点ランキング">
+<meta property="og:description" content="Jリーグ・欧州5大リーグ・南米・欧州カップ戦の順位、試合結果、得点ランキング、所属選手を無料で。">
+<meta property="og:url" content="https://kakeihakase.github.io/soccer-info/">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G72SLEMRQ5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-G72SLEMRQ5');</script>
+<style>
+:root{--bg:#f7f5ef;--card:#ffffff;--card2:#eef6f0;--text:#1f2937;--muted:#5b6b7a;--accent:#15803d;--line:#d8e2d8}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;font-size:17px}
+header{padding:20px 16px 8px;max-width:1080px;margin:auto}
+h1{font-size:32px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px}
+main{max-width:1080px;margin:auto;padding:8px 16px 32px}
+.ad{border:1px dashed var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--muted);font-size:13px;margin:14px 0;background:var(--card2)}
+.ad a{color:var(--accent);font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+nav button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:12px 18px;font-size:16px;cursor:pointer}
+nav button.active{background:var(--accent);color:#ffffff;border-color:var(--accent);font-weight:700}
+.group{width:100%;font-size:12px;color:var(--muted);margin-top:6px}
+h2{font-size:24px;margin:32px 0 14px;border-left:6px solid var(--accent);padding-left:12px}
+h3{font-size:16px;margin:18px 0 8px}
+.teams{display:flex;flex-wrap:wrap;gap:8px}
+.teams button{border:0;border-radius:10px;padding:9px 12px;font-size:13px;font-weight:700;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:14px}
+th,td{padding:12px 8px;text-align:center;border-bottom:1px solid var(--line)}
+th{background:#eef6f0;color:var(--muted);font-size:12px}
+td.team{text-align:left;font-weight:600;cursor:pointer}
+tr:hover td{background:#f0f7f0}
+.match{background:var(--card);border-radius:12px;padding:12px 14px;margin:8px 0;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.match .score{font-size:20px;font-weight:800;white-space:nowrap}
+.match .meta{color:var(--muted);font-size:12px}
+.card{background:var(--card);border-radius:16px;padding:20px;margin:16px 0}
+.muted{color:var(--muted);font-size:13px}
+.err{background:#450a0a;border:1px solid #7f1d1d;border-radius:12px;padding:14px}
+button.retry{background:var(--accent);border:0;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer}
+footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-size:12px}
+.pos{font-weight:800;color:var(--accent)}
+.transfer{background:var(--card);border-radius:12px;padding:14px;margin:10px 0}
+.transfer .player{font-size:16px;font-weight:800}
+.transfer .route{margin:4px 0;font-weight:700}
+.transfer .route .arrow{color:var(--accent)}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;vertical-align:2px;margin-left:8px}
+.badge.confirmed{background:var(--accent);color:#052e16}
+.badge.rumor{background:#f59e0b;color:#451a03}
+.featured{border:1px solid var(--accent)}
+.featured .league{color:var(--accent);font-size:12px;font-weight:800}
+.featured .why{color:var(--muted);font-size:13px;margin-top:6px}
+#transfer-banner{display:none;background:linear-gradient(135deg,#14532d,#166534);border:1px solid var(--accent);border-radius:12px;padding:12px 14px;margin:14px 0;cursor:pointer}
+#transfer-banner .label{font-size:12px;font-weight:800;color:#bbf7d0;letter-spacing:.08em}
+#transfer-banner .item{font-weight:700;margin-top:4px}
+#transfer-banner .more{font-size:12px;color:#bbf7d0;margin-top:6px}
+@media(max-width:640px){th.hide,td.hide{display:none}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header><h1>サッカー ニュース</h1><nav><a href="index.html">トップへ戻る</a> ｜ <a href="news.html">ニュース</a> ｜ <a href="column.html">コラム</a> ｜ <a href="stars.html">スター候補生</a></nav></header><main><section id="news">
+<h2>ニュース</h2>
+<div class="card">
+<p><strong>2026年12月22日：ラツィオ、スーペルコッパ・イタリアーナ制覇</strong></p>
+<p>スーペルコッパ・イタリアーナ決勝が12月22日にサン・シーロで行われ、ラツィオがインテルを2対1で破って優勝しました。グスタフ・イサクセンが29分と56分に2ゴールを挙げ、インテルは76分にジェド・スペンスが1点を返しました。ラツィオの同大会制覇は2019年以来と報じられています。</p>
+<p class="muted">出典：Reuters <a href="https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/" target="_blank" rel="noopener">https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/</a></p>
+</div>
+<div class="card">
+<p><strong>2026年12月23日：天皇杯準々決勝が本日開催</strong></p>
+<p>天皇杯JFA第106回全日本サッカー選手権大会の準々決勝が12月23日に行われます。組み合わせは清水エスパルス対鹿島アントラーズ、横浜FC対横浜F・マリノス、FC町田ゼルビア対柏レイソル、サンフレッチェ広島対ガンバ大阪です。準決勝は12月27日、決勝は2027年1月1日に予定されています。</p>
+<p class="muted">出典：チケットぴあ（Yahoo!ニュース掲載） <a href="https://news.yahoo.co.jp/articles/b31ec047e2b8f2d9360a0c2c11d523f04dd6030e" target="_blank" rel="noopener">https://news.yahoo.co.jp/articles/b31ec047e2b8f2d9360a0c2c11d523f04dd6030e</a></p>
+</div>
+<div class="card">
+<p><strong>【噂】2026年12月22日：ケヴィン・デ・ブライネのPSV移籍交渉が進行中と報道</strong></p>
+<p>噂・報道段階の情報です。ナポリのケヴィン・デ・ブライネについて、PSVからの2度目のオファーが拒否された一方で、クラブ間交渉は順調に進んでいると報じられています。移籍が決まったわけではありません。</p>
+<p class="muted">出典：サッカーキング <a href="https://www.soccer-king.jp/news/world/ita/20261222/2240924.html" target="_blank" rel="noopener">https://www.soccer-king.jp/news/world/ita/20261222/2240924.html</a></p>
+</div>
+<div class="card">
+<p><strong>2026年12月21日：ネイマール、サントスと2027年末まで契約延長</strong></p>
+<p>サントスは12月21日、ネイマールとの契約延長を発表しました。新契約は2027年12月31日までです。今シーズンは公式戦31試合で12ゴール・9アシストを記録したと報じられています。</p>
+<p class="muted">出典：サッカーキング <a href="https://www.soccer-king.jp/news/world/southamerica/20261222/2240956.html" target="_blank" rel="noopener">https://www.soccer-king.jp/news/world/southamerica/20261222/2240956.html</a></p>
+</div>
+</section></main></body></html>
