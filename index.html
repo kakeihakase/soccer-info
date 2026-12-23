@@ -210,7 +210,7 @@ async function showLeague(league){
   const seen=new Set();let tabs="";
   for(const g of groups)for(const e of g.entries){const t=e.team;if(!t||seen.has(t.id))continue;seen.add(t.id);
     const c=(colors[t.id]&&colors[t.id].color)||"334155";
-    tabs+='<button style="background:#'+esc(c)+';color:'+textColor(c)+'" onclick="showRoster(\''+league.code+"','"+t.id+"','"+esc(t.displayName).replace(/'/g,"")+'\')">'+esc(teamLabel(league.code,t.displayName))+"</button>";}
+    const alt=(colors[t.id]&&colors[t.id].alt)||"ffffff";const ini=esc((t.displayName||"?").replace(/[^A-Za-z]/g,"").slice(0,2).toUpperCase()||"?");tabs+='<button style="background:#'+esc(c)+';color:'+textColor(c)+'" onclick="showRoster(\''+league.code+"','"+t.id+"','"+esc(t.displayName).replace(/'/g,"")+'\')"><span style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#'+esc(alt)+';color:'+textColor(alt)+';border:2px solid #'+esc(c)+';font-size:11px;font-weight:800;margin-right:6px;vertical-align:-8px">'+ini+'</span>'+esc(teamLabel(league.code,t.displayName))+"</button>";}
   if(tabs)html+="<h3>チーム（タップで所属選手）</h3><div class='teams'>"+tabs+"</div>";
   /* 順位表 */
   for(const g of groups){
