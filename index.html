@@ -17,7 +17,7 @@
 :root{--bg:#f7f5ef;--card:#ffffff;--card2:#eef6f0;--text:#1f2937;--muted:#5b6b7a;--accent:#15803d;--line:#d8e2d8}
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;font-size:17px}
-header{padding:20px 16px 8px;max-width:1080px;margin:auto}
+header{padding:28px 20px 16px;max-width:1080px;margin:16px auto;border-radius:20px;background:linear-gradient(135deg,#14532d,#166534 40%,#b45309);color:#fff} header a{color:#fde68a;font-weight:700} header .sub{color:#dcfce7}
 h1{font-size:32px;margin:0 0 4px}
 .sub{color:var(--muted);font-size:13px}
 main{max-width:1080px;margin:auto;padding:8px 16px 32px}
@@ -25,9 +25,9 @@ main{max-width:1080px;margin:auto;padding:8px 16px 32px}
 .ad a{color:var(--accent);font-weight:700}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 nav button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:12px 18px;font-size:16px;cursor:pointer}
-nav button.active{background:var(--accent);color:#ffffff;border-color:var(--accent);font-weight:700}
+nav button.active{background:linear-gradient(135deg,#16a34a,#f59e0b);color:#ffffff;border-color:var(--accent);font-weight:700}
 .group{width:100%;font-size:12px;color:var(--muted);margin-top:6px}
-h2{font-size:24px;margin:32px 0 14px;border-left:6px solid var(--accent);padding-left:12px}
+h2{font-size:24px;margin:32px 0 14px;border-left:8px solid #f59e0b;padding-left:12px;color:#14532d}
 h3{font-size:16px;margin:18px 0 8px}
 .teams{display:flex;flex-wrap:wrap;gap:8px}
 .teams button{border:0;border-radius:10px;padding:9px 12px;font-size:13px;font-weight:700;cursor:pointer}
@@ -67,7 +67,7 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 <h1>⚽ 欧州サッカー情報サイト</h1>
 <div class="sub">Jリーグ・欧州5大リーグ・南米・欧州カップ戦の順位、試合結果、得点ランキング、所属選手と、日本代表など代表チームの試合・招集メンバーを無料で。データは公開APIから自動取得します。</div>
 <div id="ad-top" class="ad"></div>
-<nav aria-label="リーグ一覧" style="font-size:13px;line-height:2"><a href="j1.html">明治安田J1リーグ</a> ｜ <a href="premier.html">プレミアリーグ</a> ｜ <a href="laliga.html">ラ・リーガ</a> ｜ <a href="bundesliga.html">ブンデスリーガ</a> ｜ <a href="seriea.html">セリエA</a> ｜ <a href="ligue1.html">リーグ・アン</a> ｜ <a href="primeira.html">プリメイラ・リーガ</a> ｜ <a href="eredivisie.html">エールディヴィジ</a> ｜ <a href="brasileirao.html">カンピオナート・ブラジレイロ・セリエA</a> ｜ <a href="argentina.html">リーガ・プロフェシオナル・デ・フットボル</a> ｜ <a href="ucl.html">UEFAチャンピオンズリーグ</a> ｜ <a href="uel.html">UEFAヨーロッパリーグ</a></nav>
+<nav aria-label="リーグ一覧" style="font-size:13px;line-height:2"><a href="j1.html">明治安田J1リーグ</a> ｜ <a href="premier.html">プレミアリーグ</a> ｜ <a href="laliga.html">ラ・リーガ</a> ｜ <a href="bundesliga.html">ブンデスリーガ</a> ｜ <a href="seriea.html">セリエA</a> ｜ <a href="ligue1.html">リーグ・アン</a> ｜ <a href="primeira.html">ポルトガルリーグ（プリメイラ・リーガ）</a> ｜ <a href="eredivisie.html">エールディヴィジ</a> ｜ <a href="ucl.html">UEFAチャンピオンズリーグ</a> ｜ <a href="uel.html">UEFAヨーロッパリーグ</a></nav>
 <nav id="nav"></nav>
 <div id="transfer-banner" role="button" tabindex="0" title="移籍情報ページへ"></div>
 </header>
@@ -90,7 +90,7 @@ const LEAGUES=[
  {group:"欧州5大リーグ",code:"ger.1",name:"ブンデスリーガ",country:"ドイツ"},
  {group:"欧州5大リーグ",code:"ita.1",name:"セリエA",country:"イタリア"},
  {group:"欧州5大リーグ",code:"fra.1",name:"リーグ・アン",country:"フランス"},
- {group:"欧州その他",code:"por.1",name:"プリメイラ・リーガ",country:"ポルトガル"},
+ {group:"欧州その他",code:"por.1",name:"ポルトガルリーグ（プリメイラ・リーガ）",country:"ポルトガル"},
  {group:"欧州その他",code:"ned.1",name:"エールディヴィジ",country:"オランダ"},
  {group:"南米",code:"bra.1",name:"カンピオナート・ブラジレイロ・セリエA",country:"ブラジル"},
  {group:"南米",code:"arg.1",name:"リーガ・プロフェシオナル・デ・フットボル",country:"アルゼンチン"},
