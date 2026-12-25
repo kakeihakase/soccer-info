@@ -77,7 +77,34 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 
 
 </main>
-<main id="app"><p class="muted">読み込み中…</p></main>
+<main id="app">
+<!--static-standings:start-->
+<section aria-label="リーグ・アン順位表">
+<h2>リーグ・アン（フランス）順位表</h2>
+<p class="muted">2026年12月25日時点の順位表です（出典：ESPN公開API）。ページを開くと最新の順位・試合結果・得点ランキングを自動取得して表示します。</p>
+<table><thead><tr><th>順位</th><th style='text-align:left'>チーム</th><th>試合</th><th class='hide'>勝</th><th class='hide'>分</th><th class='hide'>敗</th><th class='hide'>得失点差</th><th>勝点</th></tr></thead><tbody>
+<tr><td>1</td><td style='text-align:left;font-weight:600'>パリ・サンジェルマン（Paris Saint-Germain）</td><td>14</td><td class='hide'>11</td><td class='hide'>2</td><td class='hide'>1</td><td class='hide'>+19</td><td><b>35</b></td></tr>
+<tr><td>2</td><td style='text-align:left;font-weight:600'>マルセイユ（Marseille）</td><td>14</td><td class='hide'>9</td><td class='hide'>0</td><td class='hide'>5</td><td class='hide'>+11</td><td><b>27</b></td></tr>
+<tr><td>3</td><td style='text-align:left;font-weight:600'>Paris FC</td><td>14</td><td class='hide'>7</td><td class='hide'>3</td><td class='hide'>4</td><td class='hide'>+8</td><td><b>24</b></td></tr>
+<tr><td>4</td><td style='text-align:left;font-weight:600'>Lyon</td><td>14</td><td class='hide'>7</td><td class='hide'>2</td><td class='hide'>5</td><td class='hide'>+5</td><td><b>23</b></td></tr>
+<tr><td>5</td><td style='text-align:left;font-weight:600'>AS Monaco</td><td>14</td><td class='hide'>6</td><td class='hide'>5</td><td class='hide'>3</td><td class='hide'>+3</td><td><b>23</b></td></tr>
+<tr><td>6</td><td style='text-align:left;font-weight:600'>Stade Rennais</td><td>14</td><td class='hide'>7</td><td class='hide'>2</td><td class='hide'>5</td><td class='hide'>+2</td><td><b>23</b></td></tr>
+<tr><td>7</td><td style='text-align:left;font-weight:600'>Lille</td><td>14</td><td class='hide'>6</td><td class='hide'>4</td><td class='hide'>4</td><td class='hide'>+3</td><td><b>22</b></td></tr>
+<tr><td>8</td><td style='text-align:left;font-weight:600'>Lorient</td><td>14</td><td class='hide'>6</td><td class='hide'>4</td><td class='hide'>4</td><td class='hide'>+3</td><td><b>22</b></td></tr>
+<tr><td>9</td><td style='text-align:left;font-weight:600'>Brest</td><td>14</td><td class='hide'>6</td><td class='hide'>3</td><td class='hide'>5</td><td class='hide'>+6</td><td><b>21</b></td></tr>
+<tr><td>10</td><td style='text-align:left;font-weight:600'>Lens</td><td>14</td><td class='hide'>6</td><td class='hide'>2</td><td class='hide'>6</td><td class='hide'>+5</td><td><b>20</b></td></tr>
+<tr><td>11</td><td style='text-align:left;font-weight:600'>Nice</td><td>14</td><td class='hide'>6</td><td class='hide'>2</td><td class='hide'>6</td><td class='hide'>+3</td><td><b>20</b></td></tr>
+<tr><td>12</td><td style='text-align:left;font-weight:600'>Toulouse</td><td>14</td><td class='hide'>4</td><td class='hide'>6</td><td class='hide'>4</td><td class='hide'>0</td><td><b>18</b></td></tr>
+<tr><td>13</td><td style='text-align:left;font-weight:600'>Le Mans</td><td>14</td><td class='hide'>3</td><td class='hide'>6</td><td class='hide'>5</td><td class='hide'>-7</td><td><b>15</b></td></tr>
+<tr><td>14</td><td style='text-align:left;font-weight:600'>Troyes</td><td>14</td><td class='hide'>4</td><td class='hide'>2</td><td class='hide'>8</td><td class='hide'>-11</td><td><b>14</b></td></tr>
+<tr><td>15</td><td style='text-align:left;font-weight:600'>Strasbourg</td><td>14</td><td class='hide'>4</td><td class='hide'>1</td><td class='hide'>9</td><td class='hide'>-6</td><td><b>13</b></td></tr>
+<tr><td>16</td><td style='text-align:left;font-weight:600'>AJ Auxerre</td><td>14</td><td class='hide'>3</td><td class='hide'>4</td><td class='hide'>7</td><td class='hide'>-13</td><td><b>13</b></td></tr>
+<tr><td>17</td><td style='text-align:left;font-weight:600'>Angers</td><td>14</td><td class='hide'>3</td><td class='hide'>2</td><td class='hide'>9</td><td class='hide'>-17</td><td><b>11</b></td></tr>
+<tr><td>18</td><td style='text-align:left;font-weight:600'>Le Havre AC</td><td>14</td><td class='hide'>2</td><td class='hide'>2</td><td class='hide'>10</td><td class='hide'>-14</td><td><b>8</b></td></tr>
+</tbody></table>
+</section>
+<!--static-standings:end-->
+</main>
 <footer>
 <div id="ad-bottom" class="ad"></div>
 <p>データ出典：ESPN公開API（順位・結果・選手）。表示は取得時点のもので、公式記録と異なる場合があります。走行距離・最高速度など、全リーグ共通で取得できる公開データがない項目は掲載していません。移籍情報は公開APIがないため自動取得ではなく、出典付きの手動更新ファイル（transfers.json）で掲載しています。「移籍の噂」は報道段階の情報で、確定情報ではありません。</p>
@@ -95,6 +122,8 @@ const LEAGUES=[
  {group:"欧州5大リーグ",code:"fra.1",color:"#091c3e",name:"リーグ・アン",country:"フランス"},
  {group:"欧州その他",code:"por.1",color:"#046a38",name:"ポルトガルリーグ（プリメイラ・リーガ）",country:"ポルトガル"},
  {group:"欧州その他",code:"ned.1",color:"#ff6b00",name:"エールディヴィジ",country:"オランダ"},
+ {group:"南米",code:"bra.1",color:"#009739",name:"カンピオナート・ブラジレイロ・セリエA",country:"ブラジル"},
+ {group:"南米",code:"arg.1",color:"#75aadb",name:"リーガ・プロフェシオナル・デ・フットボル",country:"アルゼンチン"},
  {group:"欧州カップ戦",code:"uefa.champions",color:"#0a1e5e",name:"UEFAチャンピオンズリーグ",country:"欧州"},
  {group:"欧州カップ戦",code:"uefa.europa",color:"#f26522",name:"UEFAヨーロッパリーグ",country:"欧州"},
 ];

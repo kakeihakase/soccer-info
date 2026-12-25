@@ -1,0 +1,2895 @@
+{
+ "fetched": "2026-12-25",
+ "source": "ESPN公開API (site.api.espn.com)",
+ "leagues": {
+  "jpn.1": {
+   "file": "j1.html",
+   "name": "明治安田J1リーグ",
+   "country": "日本",
+   "groups": [
+    {
+     "name": "Regular Season",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "FC東京（FC Tokyo）",
+       "played": "20",
+       "wins": "13",
+       "ties": "6",
+       "losses": "1",
+       "diff": "+31",
+       "points": "45"
+      },
+      {
+       "rank": "2",
+       "team": "サンフレッチェ広島（Sanfrecce Hiroshima）",
+       "played": "20",
+       "wins": "11",
+       "ties": "5",
+       "losses": "4",
+       "diff": "+25",
+       "points": "38"
+      },
+      {
+       "rank": "3",
+       "team": "柏レイソル（Kashiwa Reysol）",
+       "played": "20",
+       "wins": "12",
+       "ties": "2",
+       "losses": "6",
+       "diff": "+8",
+       "points": "38"
+      },
+      {
+       "rank": "4",
+       "team": "FC町田ゼルビア（Machida Zelvia）",
+       "played": "20",
+       "wins": "10",
+       "ties": "7",
+       "losses": "3",
+       "diff": "+22",
+       "points": "37"
+      },
+      {
+       "rank": "5",
+       "team": "ヴィッセル神戸（Vissel Kobe）",
+       "played": "19",
+       "wins": "11",
+       "ties": "3",
+       "losses": "5",
+       "diff": "+11",
+       "points": "36"
+      },
+      {
+       "rank": "6",
+       "team": "川崎フロンターレ（Kawasaki Frontale）",
+       "played": "20",
+       "wins": "10",
+       "ties": "4",
+       "losses": "6",
+       "diff": "+11",
+       "points": "34"
+      },
+      {
+       "rank": "7",
+       "team": "横浜F・マリノス（Yokohama F. Marinos）",
+       "played": "20",
+       "wins": "7",
+       "ties": "10",
+       "losses": "3",
+       "diff": "+7",
+       "points": "31"
+      },
+      {
+       "rank": "8",
+       "team": "鹿島アントラーズ（Kashima Antlers）",
+       "played": "20",
+       "wins": "9",
+       "ties": "4",
+       "losses": "7",
+       "diff": "+4",
+       "points": "31"
+      },
+      {
+       "rank": "9",
+       "team": "ファジアーノ岡山（Fagiano Okayama）",
+       "played": "20",
+       "wins": "7",
+       "ties": "5",
+       "losses": "8",
+       "diff": "-7",
+       "points": "26"
+      },
+      {
+       "rank": "10",
+       "team": "京都サンガF.C.（Kyoto Sanga）",
+       "played": "19",
+       "wins": "7",
+       "ties": "4",
+       "losses": "8",
+       "diff": "+1",
+       "points": "25"
+      },
+      {
+       "rank": "11",
+       "team": "ガンバ大阪（Gamba Osaka）",
+       "played": "20",
+       "wins": "6",
+       "ties": "7",
+       "losses": "7",
+       "diff": "-5",
+       "points": "25"
+      },
+      {
+       "rank": "12",
+       "team": "ジェフユナイテッド千葉（JEF United Ichihara-Chiba）",
+       "played": "20",
+       "wins": "7",
+       "ties": "4",
+       "losses": "9",
+       "diff": "-6",
+       "points": "25"
+      },
+      {
+       "rank": "13",
+       "team": "浦和レッズ（Urawa Red Diamonds）",
+       "played": "20",
+       "wins": "7",
+       "ties": "4",
+       "losses": "9",
+       "diff": "-11",
+       "points": "25"
+      },
+      {
+       "rank": "14",
+       "team": "名古屋グランパス（Nagoya Grampus）",
+       "played": "20",
+       "wins": "6",
+       "ties": "5",
+       "losses": "9",
+       "diff": "-10",
+       "points": "23"
+      },
+      {
+       "rank": "15",
+       "team": "清水エスパルス（Shimizu S-Pulse）",
+       "played": "20",
+       "wins": "6",
+       "ties": "5",
+       "losses": "9",
+       "diff": "-13",
+       "points": "23"
+      },
+      {
+       "rank": "16",
+       "team": "水戸ホーリーホック（Mito Hollyhock）",
+       "played": "20",
+       "wins": "5",
+       "ties": "6",
+       "losses": "9",
+       "diff": "-11",
+       "points": "21"
+      },
+      {
+       "rank": "17",
+       "team": "セレッソ大阪（Cerezo Osaka）",
+       "played": "20",
+       "wins": "4",
+       "ties": "7",
+       "losses": "9",
+       "diff": "-17",
+       "points": "19"
+      },
+      {
+       "rank": "18",
+       "team": "東京ヴェルディ（Tokyo Verdy 1969）",
+       "played": "20",
+       "wins": "4",
+       "ties": "6",
+       "losses": "10",
+       "diff": "-15",
+       "points": "18"
+      },
+      {
+       "rank": "19",
+       "team": "V・ファーレン長崎（V-Varen Nagasaki）",
+       "played": "20",
+       "wins": "3",
+       "ties": "7",
+       "losses": "10",
+       "diff": "-8",
+       "points": "16"
+      },
+      {
+       "rank": "20",
+       "team": "アビスパ福岡（Avispa Fukuoka）",
+       "played": "20",
+       "wins": "2",
+       "ties": "3",
+       "losses": "15",
+       "diff": "-17",
+       "points": "9"
+      }
+     ]
+    }
+   ]
+  },
+  "eng.1": {
+   "file": "premier.html",
+   "name": "プレミアリーグ",
+   "country": "イングランド",
+   "groups": [
+    {
+     "name": "2026-27 English Premier League",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "アーセナル（Arsenal）",
+       "played": "16",
+       "wins": "11",
+       "ties": "4",
+       "losses": "1",
+       "diff": "+14",
+       "points": "37"
+      },
+      {
+       "rank": "2",
+       "team": "マンチェスター・シティ（Manchester City）",
+       "played": "16",
+       "wins": "9",
+       "ties": "4",
+       "losses": "3",
+       "diff": "+11",
+       "points": "31"
+      },
+      {
+       "rank": "3",
+       "team": "ブライトン（Brighton & Hove Albion）",
+       "played": "16",
+       "wins": "9",
+       "ties": "3",
+       "losses": "4",
+       "diff": "+21",
+       "points": "30"
+      },
+      {
+       "rank": "4",
+       "team": "リヴァプール（Liverpool）",
+       "played": "16",
+       "wins": "8",
+       "ties": "5",
+       "losses": "3",
+       "diff": "+7",
+       "points": "29"
+      },
+      {
+       "rank": "5",
+       "team": "Leeds United",
+       "played": "16",
+       "wins": "7",
+       "ties": "6",
+       "losses": "3",
+       "diff": "+10",
+       "points": "27"
+      },
+      {
+       "rank": "6",
+       "team": "Brentford",
+       "played": "16",
+       "wins": "6",
+       "ties": "7",
+       "losses": "3",
+       "diff": "+12",
+       "points": "25"
+      },
+      {
+       "rank": "7",
+       "team": "アストン・ヴィラ（Aston Villa）",
+       "played": "16",
+       "wins": "6",
+       "ties": "7",
+       "losses": "3",
+       "diff": "+6",
+       "points": "25"
+      },
+      {
+       "rank": "8",
+       "team": "ニューカッスル・ユナイテッド（Newcastle United）",
+       "played": "16",
+       "wins": "7",
+       "ties": "4",
+       "losses": "5",
+       "diff": "+4",
+       "points": "25"
+      },
+      {
+       "rank": "9",
+       "team": "Hull City",
+       "played": "16",
+       "wins": "6",
+       "ties": "6",
+       "losses": "4",
+       "diff": "+6",
+       "points": "24"
+      },
+      {
+       "rank": "10",
+       "team": "チェルシー（Chelsea）",
+       "played": "16",
+       "wins": "7",
+       "ties": "2",
+       "losses": "7",
+       "diff": "+1",
+       "points": "23"
+      },
+      {
+       "rank": "11",
+       "team": "AFC Bournemouth",
+       "played": "16",
+       "wins": "6",
+       "ties": "5",
+       "losses": "5",
+       "diff": "0",
+       "points": "23"
+      },
+      {
+       "rank": "12",
+       "team": "トッテナム・ホットスパー（Tottenham Hotspur）",
+       "played": "16",
+       "wins": "5",
+       "ties": "5",
+       "losses": "6",
+       "diff": "0",
+       "points": "20"
+      },
+      {
+       "rank": "13",
+       "team": "Nottingham Forest",
+       "played": "16",
+       "wins": "4",
+       "ties": "6",
+       "losses": "6",
+       "diff": "-4",
+       "points": "18"
+      },
+      {
+       "rank": "14",
+       "team": "Everton",
+       "played": "16",
+       "wins": "4",
+       "ties": "6",
+       "losses": "6",
+       "diff": "-5",
+       "points": "18"
+      },
+      {
+       "rank": "15",
+       "team": "Coventry City",
+       "played": "16",
+       "wins": "5",
+       "ties": "1",
+       "losses": "10",
+       "diff": "-17",
+       "points": "16"
+      },
+      {
+       "rank": "16",
+       "team": "Sunderland",
+       "played": "16",
+       "wins": "3",
+       "ties": "5",
+       "losses": "8",
+       "diff": "-11",
+       "points": "14"
+      },
+      {
+       "rank": "17",
+       "team": "Fulham",
+       "played": "16",
+       "wins": "2",
+       "ties": "7",
+       "losses": "7",
+       "diff": "-8",
+       "points": "13"
+      },
+      {
+       "rank": "18",
+       "team": "Crystal Palace",
+       "played": "16",
+       "wins": "3",
+       "ties": "3",
+       "losses": "10",
+       "diff": "-16",
+       "points": "12"
+      },
+      {
+       "rank": "19",
+       "team": "Ipswich Town",
+       "played": "16",
+       "wins": "3",
+       "ties": "3",
+       "losses": "10",
+       "diff": "-17",
+       "points": "12"
+      },
+      {
+       "rank": "20",
+       "team": "マンチェスター・ユナイテッド（Manchester United）",
+       "played": "16",
+       "wins": "2",
+       "ties": "5",
+       "losses": "9",
+       "diff": "-14",
+       "points": "11"
+      }
+     ]
+    }
+   ]
+  },
+  "esp.1": {
+   "file": "laliga.html",
+   "name": "ラ・リーガ",
+   "country": "スペイン",
+   "groups": [
+    {
+     "name": "2026-27 LALIGA",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "バルセロナ（Barcelona）",
+       "played": "18",
+       "wins": "17",
+       "ties": "0",
+       "losses": "1",
+       "diff": "+53",
+       "points": "51"
+      },
+      {
+       "rank": "2",
+       "team": "レアル・マドリード（Real Madrid）",
+       "played": "18",
+       "wins": "14",
+       "ties": "1",
+       "losses": "3",
+       "diff": "+33",
+       "points": "43"
+      },
+      {
+       "rank": "3",
+       "team": "アトレティコ・マドリード（Atlético Madrid）",
+       "played": "18",
+       "wins": "12",
+       "ties": "2",
+       "losses": "4",
+       "diff": "+17",
+       "points": "38"
+      },
+      {
+       "rank": "4",
+       "team": "Real Betis",
+       "played": "17",
+       "wins": "9",
+       "ties": "4",
+       "losses": "4",
+       "diff": "+4",
+       "points": "31"
+      },
+      {
+       "rank": "5",
+       "team": "Sevilla",
+       "played": "17",
+       "wins": "8",
+       "ties": "5",
+       "losses": "4",
+       "diff": "+9",
+       "points": "29"
+      },
+      {
+       "rank": "6",
+       "team": "Athletic Club",
+       "played": "17",
+       "wins": "7",
+       "ties": "6",
+       "losses": "4",
+       "diff": "+10",
+       "points": "27"
+      },
+      {
+       "rank": "7",
+       "team": "Villarreal",
+       "played": "17",
+       "wins": "8",
+       "ties": "3",
+       "losses": "6",
+       "diff": "+8",
+       "points": "27"
+      },
+      {
+       "rank": "8",
+       "team": "Real Sociedad",
+       "played": "18",
+       "wins": "8",
+       "ties": "1",
+       "losses": "9",
+       "diff": "-9",
+       "points": "25"
+      },
+      {
+       "rank": "9",
+       "team": "Alavés",
+       "played": "17",
+       "wins": "6",
+       "ties": "6",
+       "losses": "5",
+       "diff": "+3",
+       "points": "24"
+      },
+      {
+       "rank": "10",
+       "team": "Espanyol",
+       "played": "17",
+       "wins": "5",
+       "ties": "6",
+       "losses": "6",
+       "diff": "+2",
+       "points": "21"
+      },
+      {
+       "rank": "11",
+       "team": "Rayo Vallecano",
+       "played": "17",
+       "wins": "6",
+       "ties": "3",
+       "losses": "8",
+       "diff": "-11",
+       "points": "21"
+      },
+      {
+       "rank": "12",
+       "team": "Racing Santander",
+       "played": "17",
+       "wins": "6",
+       "ties": "3",
+       "losses": "8",
+       "diff": "-15",
+       "points": "21"
+      },
+      {
+       "rank": "13",
+       "team": "Deportivo",
+       "played": "17",
+       "wins": "4",
+       "ties": "7",
+       "losses": "6",
+       "diff": "-7",
+       "points": "19"
+      },
+      {
+       "rank": "14",
+       "team": "Osasuna",
+       "played": "17",
+       "wins": "5",
+       "ties": "4",
+       "losses": "8",
+       "diff": "-15",
+       "points": "19"
+      },
+      {
+       "rank": "15",
+       "team": "Valencia",
+       "played": "17",
+       "wins": "4",
+       "ties": "5",
+       "losses": "8",
+       "diff": "-10",
+       "points": "17"
+      },
+      {
+       "rank": "16",
+       "team": "Getafe",
+       "played": "17",
+       "wins": "4",
+       "ties": "4",
+       "losses": "9",
+       "diff": "-17",
+       "points": "16"
+      },
+      {
+       "rank": "17",
+       "team": "Celta Vigo",
+       "played": "17",
+       "wins": "2",
+       "ties": "8",
+       "losses": "7",
+       "diff": "-7",
+       "points": "14"
+      },
+      {
+       "rank": "18",
+       "team": "Levante",
+       "played": "17",
+       "wins": "2",
+       "ties": "7",
+       "losses": "8",
+       "diff": "-9",
+       "points": "13"
+      },
+      {
+       "rank": "19",
+       "team": "Elche",
+       "played": "17",
+       "wins": "2",
+       "ties": "6",
+       "losses": "9",
+       "diff": "-11",
+       "points": "12"
+      },
+      {
+       "rank": "20",
+       "team": "Málaga",
+       "played": "17",
+       "wins": "0",
+       "ties": "5",
+       "losses": "12",
+       "diff": "-28",
+       "points": "5"
+      }
+     ]
+    }
+   ]
+  },
+  "ger.1": {
+   "file": "bundesliga.html",
+   "name": "ブンデスリーガ",
+   "country": "ドイツ",
+   "groups": [
+    {
+     "name": "2026-27 German Bundesliga",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "Bayer Leverkusen",
+       "played": "14",
+       "wins": "10",
+       "ties": "1",
+       "losses": "3",
+       "diff": "+16",
+       "points": "31"
+      },
+      {
+       "rank": "2",
+       "team": "SC Freiburg",
+       "played": "14",
+       "wins": "9",
+       "ties": "3",
+       "losses": "2",
+       "diff": "+15",
+       "points": "30"
+      },
+      {
+       "rank": "3",
+       "team": "ボルシア・ドルトムント（Borussia Dortmund）",
+       "played": "14",
+       "wins": "9",
+       "ties": "3",
+       "losses": "2",
+       "diff": "+10",
+       "points": "30"
+      },
+      {
+       "rank": "4",
+       "team": "バイエルン・ミュンヘン（Bayern Munich）",
+       "played": "14",
+       "wins": "8",
+       "ties": "5",
+       "losses": "1",
+       "diff": "+21",
+       "points": "29"
+      },
+      {
+       "rank": "5",
+       "team": "RB Leipzig",
+       "played": "14",
+       "wins": "8",
+       "ties": "1",
+       "losses": "5",
+       "diff": "+15",
+       "points": "25"
+      },
+      {
+       "rank": "6",
+       "team": "FC Augsburg",
+       "played": "14",
+       "wins": "6",
+       "ties": "3",
+       "losses": "5",
+       "diff": "+7",
+       "points": "21"
+      },
+      {
+       "rank": "7",
+       "team": "SV Elversberg",
+       "played": "14",
+       "wins": "6",
+       "ties": "2",
+       "losses": "6",
+       "diff": "-1",
+       "points": "20"
+      },
+      {
+       "rank": "8",
+       "team": "Eintracht Frankfurt",
+       "played": "14",
+       "wins": "5",
+       "ties": "5",
+       "losses": "4",
+       "diff": "-6",
+       "points": "20"
+      },
+      {
+       "rank": "9",
+       "team": "TSG Hoffenheim",
+       "played": "14",
+       "wins": "6",
+       "ties": "1",
+       "losses": "7",
+       "diff": "0",
+       "points": "19"
+      },
+      {
+       "rank": "10",
+       "team": "Werder Bremen",
+       "played": "14",
+       "wins": "5",
+       "ties": "4",
+       "losses": "5",
+       "diff": "0",
+       "points": "19"
+      },
+      {
+       "rank": "11",
+       "team": "FC Cologne",
+       "played": "14",
+       "wins": "4",
+       "ties": "5",
+       "losses": "5",
+       "diff": "+2",
+       "points": "17"
+      },
+      {
+       "rank": "12",
+       "team": "Mainz",
+       "played": "14",
+       "wins": "5",
+       "ties": "2",
+       "losses": "7",
+       "diff": "-3",
+       "points": "17"
+      },
+      {
+       "rank": "13",
+       "team": "VfB Stuttgart",
+       "played": "14",
+       "wins": "5",
+       "ties": "2",
+       "losses": "7",
+       "diff": "-3",
+       "points": "17"
+      },
+      {
+       "rank": "14",
+       "team": "Hamburg SV",
+       "played": "14",
+       "wins": "5",
+       "ties": "2",
+       "losses": "7",
+       "diff": "-15",
+       "points": "17"
+      },
+      {
+       "rank": "15",
+       "team": "SC Paderborn 07",
+       "played": "14",
+       "wins": "3",
+       "ties": "4",
+       "losses": "7",
+       "diff": "-5",
+       "points": "13"
+      },
+      {
+       "rank": "16",
+       "team": "Schalke 04",
+       "played": "14",
+       "wins": "3",
+       "ties": "4",
+       "losses": "7",
+       "diff": "-11",
+       "points": "13"
+      },
+      {
+       "rank": "17",
+       "team": "1. FC Union Berlin",
+       "played": "14",
+       "wins": "1",
+       "ties": "4",
+       "losses": "9",
+       "diff": "-25",
+       "points": "7"
+      },
+      {
+       "rank": "18",
+       "team": "Borussia Mönchengladbach",
+       "played": "14",
+       "wins": "1",
+       "ties": "3",
+       "losses": "10",
+       "diff": "-17",
+       "points": "6"
+      }
+     ]
+    }
+   ]
+  },
+  "ita.1": {
+   "file": "seriea.html",
+   "name": "セリエA",
+   "country": "イタリア",
+   "groups": [
+    {
+     "name": "2026-2027 Italian Serie A",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "Lazio",
+       "played": "16",
+       "wins": "13",
+       "ties": "3",
+       "losses": "0",
+       "diff": "+25",
+       "points": "42"
+      },
+      {
+       "rank": "2",
+       "team": "Internazionale",
+       "played": "16",
+       "wins": "11",
+       "ties": "4",
+       "losses": "1",
+       "diff": "+23",
+       "points": "37"
+      },
+      {
+       "rank": "3",
+       "team": "ミラン（AC Milan）",
+       "played": "16",
+       "wins": "10",
+       "ties": "5",
+       "losses": "1",
+       "diff": "+16",
+       "points": "35"
+      },
+      {
+       "rank": "4",
+       "team": "AS Roma",
+       "played": "16",
+       "wins": "10",
+       "ties": "3",
+       "losses": "3",
+       "diff": "+24",
+       "points": "33"
+      },
+      {
+       "rank": "5",
+       "team": "Como",
+       "played": "16",
+       "wins": "10",
+       "ties": "3",
+       "losses": "3",
+       "diff": "+12",
+       "points": "33"
+      },
+      {
+       "rank": "6",
+       "team": "ユヴェントス（Juventus）",
+       "played": "16",
+       "wins": "8",
+       "ties": "3",
+       "losses": "5",
+       "diff": "+10",
+       "points": "27"
+      },
+      {
+       "rank": "7",
+       "team": "Frosinone",
+       "played": "16",
+       "wins": "8",
+       "ties": "3",
+       "losses": "5",
+       "diff": "+5",
+       "points": "27"
+      },
+      {
+       "rank": "8",
+       "team": "Bologna",
+       "played": "16",
+       "wins": "7",
+       "ties": "4",
+       "losses": "5",
+       "diff": "+4",
+       "points": "25"
+      },
+      {
+       "rank": "9",
+       "team": "Atalanta",
+       "played": "16",
+       "wins": "6",
+       "ties": "5",
+       "losses": "5",
+       "diff": "+1",
+       "points": "23"
+      },
+      {
+       "rank": "10",
+       "team": "ナポリ（Napoli）",
+       "played": "16",
+       "wins": "5",
+       "ties": "6",
+       "losses": "5",
+       "diff": "+4",
+       "points": "21"
+      },
+      {
+       "rank": "11",
+       "team": "Torino",
+       "played": "16",
+       "wins": "5",
+       "ties": "4",
+       "losses": "7",
+       "diff": "-3",
+       "points": "19"
+      },
+      {
+       "rank": "12",
+       "team": "Monza",
+       "played": "16",
+       "wins": "6",
+       "ties": "1",
+       "losses": "9",
+       "diff": "-5",
+       "points": "19"
+      },
+      {
+       "rank": "13",
+       "team": "Cagliari",
+       "played": "16",
+       "wins": "5",
+       "ties": "2",
+       "losses": "9",
+       "diff": "-11",
+       "points": "17"
+      },
+      {
+       "rank": "14",
+       "team": "Genoa",
+       "played": "16",
+       "wins": "5",
+       "ties": "2",
+       "losses": "9",
+       "diff": "-12",
+       "points": "17"
+      },
+      {
+       "rank": "15",
+       "team": "Sassuolo",
+       "played": "16",
+       "wins": "4",
+       "ties": "3",
+       "losses": "9",
+       "diff": "-12",
+       "points": "15"
+      },
+      {
+       "rank": "16",
+       "team": "Lecce",
+       "played": "16",
+       "wins": "4",
+       "ties": "1",
+       "losses": "11",
+       "diff": "-18",
+       "points": "13"
+      },
+      {
+       "rank": "17",
+       "team": "Fiorentina",
+       "played": "16",
+       "wins": "3",
+       "ties": "3",
+       "losses": "10",
+       "diff": "-13",
+       "points": "12"
+      },
+      {
+       "rank": "18",
+       "team": "Udinese",
+       "played": "16",
+       "wins": "3",
+       "ties": "3",
+       "losses": "10",
+       "diff": "-15",
+       "points": "12"
+      },
+      {
+       "rank": "19",
+       "team": "Venezia",
+       "played": "16",
+       "wins": "3",
+       "ties": "2",
+       "losses": "11",
+       "diff": "-17",
+       "points": "11"
+      },
+      {
+       "rank": "20",
+       "team": "Parma",
+       "played": "16",
+       "wins": "3",
+       "ties": "2",
+       "losses": "11",
+       "diff": "-18",
+       "points": "11"
+      }
+     ]
+    }
+   ]
+  },
+  "fra.1": {
+   "file": "ligue1.html",
+   "name": "リーグ・アン",
+   "country": "フランス",
+   "groups": [
+    {
+     "name": "French Ligue 1 2026-27",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "パリ・サンジェルマン（Paris Saint-Germain）",
+       "played": "14",
+       "wins": "11",
+       "ties": "2",
+       "losses": "1",
+       "diff": "+19",
+       "points": "35"
+      },
+      {
+       "rank": "2",
+       "team": "マルセイユ（Marseille）",
+       "played": "14",
+       "wins": "9",
+       "ties": "0",
+       "losses": "5",
+       "diff": "+11",
+       "points": "27"
+      },
+      {
+       "rank": "3",
+       "team": "Paris FC",
+       "played": "14",
+       "wins": "7",
+       "ties": "3",
+       "losses": "4",
+       "diff": "+8",
+       "points": "24"
+      },
+      {
+       "rank": "4",
+       "team": "Lyon",
+       "played": "14",
+       "wins": "7",
+       "ties": "2",
+       "losses": "5",
+       "diff": "+5",
+       "points": "23"
+      },
+      {
+       "rank": "5",
+       "team": "AS Monaco",
+       "played": "14",
+       "wins": "6",
+       "ties": "5",
+       "losses": "3",
+       "diff": "+3",
+       "points": "23"
+      },
+      {
+       "rank": "6",
+       "team": "Stade Rennais",
+       "played": "14",
+       "wins": "7",
+       "ties": "2",
+       "losses": "5",
+       "diff": "+2",
+       "points": "23"
+      },
+      {
+       "rank": "7",
+       "team": "Lille",
+       "played": "14",
+       "wins": "6",
+       "ties": "4",
+       "losses": "4",
+       "diff": "+3",
+       "points": "22"
+      },
+      {
+       "rank": "8",
+       "team": "Lorient",
+       "played": "14",
+       "wins": "6",
+       "ties": "4",
+       "losses": "4",
+       "diff": "+3",
+       "points": "22"
+      },
+      {
+       "rank": "9",
+       "team": "Brest",
+       "played": "14",
+       "wins": "6",
+       "ties": "3",
+       "losses": "5",
+       "diff": "+6",
+       "points": "21"
+      },
+      {
+       "rank": "10",
+       "team": "Lens",
+       "played": "14",
+       "wins": "6",
+       "ties": "2",
+       "losses": "6",
+       "diff": "+5",
+       "points": "20"
+      },
+      {
+       "rank": "11",
+       "team": "Nice",
+       "played": "14",
+       "wins": "6",
+       "ties": "2",
+       "losses": "6",
+       "diff": "+3",
+       "points": "20"
+      },
+      {
+       "rank": "12",
+       "team": "Toulouse",
+       "played": "14",
+       "wins": "4",
+       "ties": "6",
+       "losses": "4",
+       "diff": "0",
+       "points": "18"
+      },
+      {
+       "rank": "13",
+       "team": "Le Mans",
+       "played": "14",
+       "wins": "3",
+       "ties": "6",
+       "losses": "5",
+       "diff": "-7",
+       "points": "15"
+      },
+      {
+       "rank": "14",
+       "team": "Troyes",
+       "played": "14",
+       "wins": "4",
+       "ties": "2",
+       "losses": "8",
+       "diff": "-11",
+       "points": "14"
+      },
+      {
+       "rank": "15",
+       "team": "Strasbourg",
+       "played": "14",
+       "wins": "4",
+       "ties": "1",
+       "losses": "9",
+       "diff": "-6",
+       "points": "13"
+      },
+      {
+       "rank": "16",
+       "team": "AJ Auxerre",
+       "played": "14",
+       "wins": "3",
+       "ties": "4",
+       "losses": "7",
+       "diff": "-13",
+       "points": "13"
+      },
+      {
+       "rank": "17",
+       "team": "Angers",
+       "played": "14",
+       "wins": "3",
+       "ties": "2",
+       "losses": "9",
+       "diff": "-17",
+       "points": "11"
+      },
+      {
+       "rank": "18",
+       "team": "Le Havre AC",
+       "played": "14",
+       "wins": "2",
+       "ties": "2",
+       "losses": "10",
+       "diff": "-14",
+       "points": "8"
+      }
+     ]
+    }
+   ]
+  },
+  "por.1": {
+   "file": "primeira.html",
+   "name": "プリメイラ・リーガ",
+   "country": "ポルトガル",
+   "groups": [
+    {
+     "name": "2026-2027 Portuguese Liga",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "FC Porto",
+       "played": "15",
+       "wins": "14",
+       "ties": "1",
+       "losses": "0",
+       "diff": "+26",
+       "points": "43"
+      },
+      {
+       "rank": "2",
+       "team": "ベンフィカ（Benfica）",
+       "played": "15",
+       "wins": "13",
+       "ties": "1",
+       "losses": "1",
+       "diff": "+32",
+       "points": "40"
+      },
+      {
+       "rank": "3",
+       "team": "スポルティングCP（Sporting CP）",
+       "played": "15",
+       "wins": "10",
+       "ties": "3",
+       "losses": "2",
+       "diff": "+18",
+       "points": "33"
+      },
+      {
+       "rank": "4",
+       "team": "Santa Clara",
+       "played": "15",
+       "wins": "7",
+       "ties": "5",
+       "losses": "3",
+       "diff": "+8",
+       "points": "26"
+      },
+      {
+       "rank": "5",
+       "team": "Gil Vicente",
+       "played": "15",
+       "wins": "7",
+       "ties": "3",
+       "losses": "5",
+       "diff": "+1",
+       "points": "24"
+      },
+      {
+       "rank": "6",
+       "team": "Braga",
+       "played": "15",
+       "wins": "7",
+       "ties": "3",
+       "losses": "5",
+       "diff": "+3",
+       "points": "24"
+      },
+      {
+       "rank": "7",
+       "team": "Arouca",
+       "played": "15",
+       "wins": "6",
+       "ties": "5",
+       "losses": "4",
+       "diff": "+4",
+       "points": "23"
+      },
+      {
+       "rank": "8",
+       "team": "Académico de Viseu",
+       "played": "15",
+       "wins": "6",
+       "ties": "3",
+       "losses": "6",
+       "diff": "-2",
+       "points": "21"
+      },
+      {
+       "rank": "9",
+       "team": "Alverca",
+       "played": "15",
+       "wins": "5",
+       "ties": "3",
+       "losses": "7",
+       "diff": "0",
+       "points": "18"
+      },
+      {
+       "rank": "10",
+       "team": "FC Famalicao",
+       "played": "15",
+       "wins": "4",
+       "ties": "5",
+       "losses": "6",
+       "diff": "-2",
+       "points": "17"
+      },
+      {
+       "rank": "11",
+       "team": "C.D. Nacional",
+       "played": "15",
+       "wins": "5",
+       "ties": "2",
+       "losses": "8",
+       "diff": "-10",
+       "points": "17"
+      },
+      {
+       "rank": "12",
+       "team": "Moreirense",
+       "played": "15",
+       "wins": "4",
+       "ties": "4",
+       "losses": "7",
+       "diff": "-9",
+       "points": "16"
+      },
+      {
+       "rank": "13",
+       "team": "Vitória de Guimaraes",
+       "played": "15",
+       "wins": "3",
+       "ties": "6",
+       "losses": "6",
+       "diff": "0",
+       "points": "15"
+      },
+      {
+       "rank": "14",
+       "team": "Estrela",
+       "played": "15",
+       "wins": "3",
+       "ties": "6",
+       "losses": "6",
+       "diff": "-5",
+       "points": "15"
+      },
+      {
+       "rank": "15",
+       "team": "Rio Ave",
+       "played": "15",
+       "wins": "3",
+       "ties": "3",
+       "losses": "9",
+       "diff": "-17",
+       "points": "12"
+      },
+      {
+       "rank": "16",
+       "team": "Casa Pia",
+       "played": "15",
+       "wins": "2",
+       "ties": "5",
+       "losses": "8",
+       "diff": "-15",
+       "points": "11"
+      },
+      {
+       "rank": "17",
+       "team": "Maritimo",
+       "played": "14",
+       "wins": "2",
+       "ties": "3",
+       "losses": "9",
+       "diff": "-15",
+       "points": "9"
+      },
+      {
+       "rank": "18",
+       "team": "Estoril",
+       "played": "14",
+       "wins": "1",
+       "ties": "3",
+       "losses": "10",
+       "diff": "-17",
+       "points": "6"
+      }
+     ]
+    }
+   ]
+  },
+  "ned.1": {
+   "file": "eredivisie.html",
+   "name": "エールディヴィジ",
+   "country": "オランダ",
+   "groups": [
+    {
+     "name": "2026-2027 Dutch Eredivisie",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "PSVアイントホーフェン（PSV Eindhoven）",
+       "played": "17",
+       "wins": "13",
+       "ties": "2",
+       "losses": "2",
+       "diff": "+37",
+       "points": "41"
+      },
+      {
+       "rank": "2",
+       "team": "Ajax Amsterdam",
+       "played": "17",
+       "wins": "10",
+       "ties": "6",
+       "losses": "1",
+       "diff": "+25",
+       "points": "36"
+      },
+      {
+       "rank": "3",
+       "team": "Heerenveen",
+       "played": "17",
+       "wins": "10",
+       "ties": "4",
+       "losses": "3",
+       "diff": "+15",
+       "points": "34"
+      },
+      {
+       "rank": "4",
+       "team": "FC Twente",
+       "played": "16",
+       "wins": "10",
+       "ties": "3",
+       "losses": "3",
+       "diff": "+22",
+       "points": "33"
+      },
+      {
+       "rank": "5",
+       "team": "AZ Alkmaar",
+       "played": "17",
+       "wins": "9",
+       "ties": "3",
+       "losses": "5",
+       "diff": "+12",
+       "points": "30"
+      },
+      {
+       "rank": "6",
+       "team": "Feyenoord Rotterdam",
+       "played": "17",
+       "wins": "7",
+       "ties": "5",
+       "losses": "5",
+       "diff": "+13",
+       "points": "26"
+      },
+      {
+       "rank": "7",
+       "team": "Fortuna Sittard",
+       "played": "17",
+       "wins": "6",
+       "ties": "6",
+       "losses": "5",
+       "diff": "-2",
+       "points": "24"
+      },
+      {
+       "rank": "8",
+       "team": "NEC Nijmegen",
+       "played": "17",
+       "wins": "6",
+       "ties": "5",
+       "losses": "6",
+       "diff": "+2",
+       "points": "23"
+      },
+      {
+       "rank": "9",
+       "team": "FC Groningen",
+       "played": "17",
+       "wins": "6",
+       "ties": "5",
+       "losses": "6",
+       "diff": "+1",
+       "points": "23"
+      },
+      {
+       "rank": "10",
+       "team": "Go Ahead Eagles",
+       "played": "17",
+       "wins": "5",
+       "ties": "6",
+       "losses": "6",
+       "diff": "-10",
+       "points": "21"
+      },
+      {
+       "rank": "11",
+       "team": "Excelsior",
+       "played": "16",
+       "wins": "6",
+       "ties": "2",
+       "losses": "8",
+       "diff": "-11",
+       "points": "20"
+      },
+      {
+       "rank": "12",
+       "team": "SC Cambuur",
+       "played": "17",
+       "wins": "5",
+       "ties": "4",
+       "losses": "8",
+       "diff": "-4",
+       "points": "19"
+      },
+      {
+       "rank": "13",
+       "team": "FC Utrecht",
+       "played": "17",
+       "wins": "5",
+       "ties": "4",
+       "losses": "8",
+       "diff": "-16",
+       "points": "19"
+      },
+      {
+       "rank": "14",
+       "team": "PEC Zwolle",
+       "played": "17",
+       "wins": "4",
+       "ties": "5",
+       "losses": "8",
+       "diff": "-12",
+       "points": "17"
+      },
+      {
+       "rank": "15",
+       "team": "Sparta Rotterdam",
+       "played": "16",
+       "wins": "4",
+       "ties": "4",
+       "losses": "8",
+       "diff": "-14",
+       "points": "16"
+      },
+      {
+       "rank": "16",
+       "team": "Telstar",
+       "played": "17",
+       "wins": "3",
+       "ties": "5",
+       "losses": "9",
+       "diff": "-11",
+       "points": "14"
+      },
+      {
+       "rank": "17",
+       "team": "ADO Den Haag",
+       "played": "16",
+       "wins": "2",
+       "ties": "4",
+       "losses": "10",
+       "diff": "-16",
+       "points": "10"
+      },
+      {
+       "rank": "18",
+       "team": "Willem II",
+       "played": "17",
+       "wins": "1",
+       "ties": "5",
+       "losses": "11",
+       "diff": "-31",
+       "points": "8"
+      }
+     ]
+    }
+   ]
+  },
+  "bra.1": {
+   "file": "brasileirao.html",
+   "name": "カンピオナート・ブラジレイロ・セリエA",
+   "country": "ブラジル",
+   "groups": [
+    {
+     "name": "2026",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "Flamengo",
+       "played": "38",
+       "wins": "24",
+       "ties": "10",
+       "losses": "4",
+       "diff": "+43",
+       "points": "82"
+      },
+      {
+       "rank": "2",
+       "team": "Palmeiras",
+       "played": "38",
+       "wins": "21",
+       "ties": "12",
+       "losses": "5",
+       "diff": "+35",
+       "points": "75"
+      },
+      {
+       "rank": "3",
+       "team": "Cruzeiro",
+       "played": "38",
+       "wins": "22",
+       "ties": "6",
+       "losses": "10",
+       "diff": "+11",
+       "points": "72"
+      },
+      {
+       "rank": "4",
+       "team": "Fluminense",
+       "played": "38",
+       "wins": "18",
+       "ties": "9",
+       "losses": "11",
+       "diff": "+13",
+       "points": "63"
+      },
+      {
+       "rank": "5",
+       "team": "Bahia",
+       "played": "38",
+       "wins": "16",
+       "ties": "12",
+       "losses": "10",
+       "diff": "+6",
+       "points": "60"
+      },
+      {
+       "rank": "6",
+       "team": "Athletico Paranaense",
+       "played": "38",
+       "wins": "16",
+       "ties": "10",
+       "losses": "12",
+       "diff": "+6",
+       "points": "58"
+      },
+      {
+       "rank": "7",
+       "team": "Santos",
+       "played": "38",
+       "wins": "15",
+       "ties": "11",
+       "losses": "12",
+       "diff": "+5",
+       "points": "56"
+      },
+      {
+       "rank": "8",
+       "team": "Red Bull Bragantino",
+       "played": "38",
+       "wins": "15",
+       "ties": "8",
+       "losses": "15",
+       "diff": "+5",
+       "points": "53"
+      },
+      {
+       "rank": "9",
+       "team": "Vasco da Gama",
+       "played": "38",
+       "wins": "15",
+       "ties": "8",
+       "losses": "15",
+       "diff": "0",
+       "points": "53"
+      },
+      {
+       "rank": "10",
+       "team": "Atlético-MG",
+       "played": "38",
+       "wins": "14",
+       "ties": "10",
+       "losses": "14",
+       "diff": "+1",
+       "points": "52"
+      },
+      {
+       "rank": "11",
+       "team": "São Paulo",
+       "played": "38",
+       "wins": "13",
+       "ties": "10",
+       "losses": "15",
+       "diff": "+1",
+       "points": "49"
+      },
+      {
+       "rank": "12",
+       "team": "Corinthians",
+       "played": "38",
+       "wins": "12",
+       "ties": "11",
+       "losses": "15",
+       "diff": "+3",
+       "points": "47"
+      },
+      {
+       "rank": "13",
+       "team": "Coritiba",
+       "played": "38",
+       "wins": "12",
+       "ties": "11",
+       "losses": "15",
+       "diff": "-11",
+       "points": "47"
+      },
+      {
+       "rank": "14",
+       "team": "Vitória",
+       "played": "38",
+       "wins": "12",
+       "ties": "8",
+       "losses": "18",
+       "diff": "-16",
+       "points": "44"
+      },
+      {
+       "rank": "15",
+       "team": "Mirassol",
+       "played": "38",
+       "wins": "11",
+       "ties": "11",
+       "losses": "16",
+       "diff": "-8",
+       "points": "44"
+      },
+      {
+       "rank": "16",
+       "team": "Grêmio",
+       "played": "38",
+       "wins": "11",
+       "ties": "11",
+       "losses": "16",
+       "diff": "-8",
+       "points": "44"
+      },
+      {
+       "rank": "17",
+       "team": "Botafogo",
+       "played": "38",
+       "wins": "11",
+       "ties": "10",
+       "losses": "17",
+       "diff": "-16",
+       "points": "43"
+      },
+      {
+       "rank": "18",
+       "team": "Internacional",
+       "played": "38",
+       "wins": "10",
+       "ties": "11",
+       "losses": "17",
+       "diff": "-8",
+       "points": "41"
+      },
+      {
+       "rank": "19",
+       "team": "Remo",
+       "played": "38",
+       "wins": "7",
+       "ties": "11",
+       "losses": "20",
+       "diff": "-25",
+       "points": "32"
+      },
+      {
+       "rank": "20",
+       "team": "Chapecoense",
+       "played": "38",
+       "wins": "5",
+       "ties": "10",
+       "losses": "23",
+       "diff": "-37",
+       "points": "25"
+      }
+     ]
+    }
+   ]
+  },
+  "arg.1": {
+   "file": "argentina.html",
+   "name": "リーガ・プロフェシオナル・デ・フットボル",
+   "country": "アルゼンチン",
+   "groups": [
+    {
+     "name": "Group A",
+     "rows": [
+      {
+       "rank": "2",
+       "team": "Boca Juniors",
+       "played": "16",
+       "wins": "9",
+       "ties": "6",
+       "losses": "1",
+       "diff": "+10",
+       "points": "33"
+      },
+      {
+       "rank": "12",
+       "team": "Estudiantes de La Plata",
+       "played": "16",
+       "wins": "4",
+       "ties": "4",
+       "losses": "8",
+       "diff": "-1",
+       "points": "16"
+      },
+      {
+       "rank": "7",
+       "team": "Independiente",
+       "played": "16",
+       "wins": "6",
+       "ties": "5",
+       "losses": "5",
+       "diff": "-1",
+       "points": "23"
+      },
+      {
+       "rank": "5",
+       "team": "Lanús",
+       "played": "16",
+       "wins": "7",
+       "ties": "5",
+       "losses": "4",
+       "diff": "+7",
+       "points": "26"
+      },
+      {
+       "rank": "6",
+       "team": "Newell's Old Boys",
+       "played": "16",
+       "wins": "5",
+       "ties": "8",
+       "losses": "3",
+       "diff": "+3",
+       "points": "23"
+      },
+      {
+       "rank": "11",
+       "team": "San Lorenzo",
+       "played": "16",
+       "wins": "5",
+       "ties": "4",
+       "losses": "7",
+       "diff": "-7",
+       "points": "19"
+      },
+      {
+       "rank": "13",
+       "team": "Talleres (Córdoba)",
+       "played": "16",
+       "wins": "3",
+       "ties": "4",
+       "losses": "9",
+       "diff": "-6",
+       "points": "13"
+      },
+      {
+       "rank": "9",
+       "team": "Unión (Santa Fe)",
+       "played": "16",
+       "wins": "6",
+       "ties": "3",
+       "losses": "7",
+       "diff": "0",
+       "points": "21"
+      },
+      {
+       "rank": "3",
+       "team": "Vélez Sarsfield",
+       "played": "16",
+       "wins": "7",
+       "ties": "7",
+       "losses": "2",
+       "diff": "+8",
+       "points": "28"
+      },
+      {
+       "rank": "1",
+       "team": "Instituto (Córdoba)",
+       "played": "16",
+       "wins": "10",
+       "ties": "4",
+       "losses": "2",
+       "diff": "+11",
+       "points": "34"
+      },
+      {
+       "rank": "10",
+       "team": "Platense",
+       "played": "16",
+       "wins": "5",
+       "ties": "5",
+       "losses": "6",
+       "diff": "-2",
+       "points": "20"
+      },
+      {
+       "rank": "4",
+       "team": "Defensa y Justicia",
+       "played": "16",
+       "wins": "8",
+       "ties": "4",
+       "losses": "4",
+       "diff": "+6",
+       "points": "28"
+      },
+      {
+       "rank": "8",
+       "team": "Gimnasia (Mendoza)",
+       "played": "16",
+       "wins": "6",
+       "ties": "4",
+       "losses": "6",
+       "diff": "+1",
+       "points": "22"
+      },
+      {
+       "rank": "15",
+       "team": "Central Córdoba (Santiago del Estero)",
+       "played": "16",
+       "wins": "2",
+       "ties": "5",
+       "losses": "9",
+       "diff": "-14",
+       "points": "11"
+      },
+      {
+       "rank": "14",
+       "team": "Deportivo Riestra",
+       "played": "16",
+       "wins": "2",
+       "ties": "6",
+       "losses": "8",
+       "diff": "-8",
+       "points": "12"
+      }
+     ]
+    },
+    {
+     "name": "Group B",
+     "rows": [
+      {
+       "rank": "2",
+       "team": "Argentinos Juniors",
+       "played": "16",
+       "wins": "9",
+       "ties": "4",
+       "losses": "3",
+       "diff": "+6",
+       "points": "31"
+      },
+      {
+       "rank": "6",
+       "team": "Belgrano (Córdoba)",
+       "played": "16",
+       "wins": "6",
+       "ties": "5",
+       "losses": "5",
+       "diff": "+2",
+       "points": "23"
+      },
+      {
+       "rank": "3",
+       "team": "Gimnasia La Plata",
+       "played": "16",
+       "wins": "9",
+       "ties": "4",
+       "losses": "3",
+       "diff": "+5",
+       "points": "31"
+      },
+      {
+       "rank": "8",
+       "team": "Huracán",
+       "played": "16",
+       "wins": "6",
+       "ties": "4",
+       "losses": "6",
+       "diff": "-2",
+       "points": "22"
+      },
+      {
+       "rank": "13",
+       "team": "Racing Club",
+       "played": "16",
+       "wins": "4",
+       "ties": "3",
+       "losses": "9",
+       "diff": "-8",
+       "points": "15"
+      },
+      {
+       "rank": "4",
+       "team": "River Plate",
+       "played": "16",
+       "wins": "8",
+       "ties": "2",
+       "losses": "6",
+       "diff": "+7",
+       "points": "26"
+      },
+      {
+       "rank": "1",
+       "team": "Rosario Central",
+       "played": "16",
+       "wins": "10",
+       "ties": "4",
+       "losses": "2",
+       "diff": "+14",
+       "points": "34"
+      },
+      {
+       "rank": "12",
+       "team": "Banfield",
+       "played": "16",
+       "wins": "3",
+       "ties": "6",
+       "losses": "7",
+       "diff": "-7",
+       "points": "15"
+      },
+      {
+       "rank": "10",
+       "team": "Tigre",
+       "played": "16",
+       "wins": "5",
+       "ties": "4",
+       "losses": "7",
+       "diff": "0",
+       "points": "19"
+      },
+      {
+       "rank": "14",
+       "team": "Aldosivi",
+       "played": "16",
+       "wins": "3",
+       "ties": "2",
+       "losses": "11",
+       "diff": "-10",
+       "points": "11"
+      },
+      {
+       "rank": "7",
+       "team": "Independiente Rivadavia",
+       "played": "16",
+       "wins": "6",
+       "ties": "5",
+       "losses": "5",
+       "diff": "-3",
+       "points": "23"
+      },
+      {
+       "rank": "11",
+       "team": "Atlético Tucumán",
+       "played": "16",
+       "wins": "4",
+       "ties": "6",
+       "losses": "6",
+       "diff": "-1",
+       "points": "18"
+      },
+      {
+       "rank": "5",
+       "team": "Barracas Central",
+       "played": "16",
+       "wins": "7",
+       "ties": "5",
+       "losses": "4",
+       "diff": "+4",
+       "points": "26"
+      },
+      {
+       "rank": "9",
+       "team": "Sarmiento (Junín)",
+       "played": "16",
+       "wins": "6",
+       "ties": "3",
+       "losses": "7",
+       "diff": "-1",
+       "points": "21"
+      },
+      {
+       "rank": "15",
+       "team": "Estudiantes de Río Cuarto",
+       "played": "16",
+       "wins": "2",
+       "ties": "3",
+       "losses": "11",
+       "diff": "-13",
+       "points": "9"
+      }
+     ]
+    }
+   ]
+  },
+  "uefa.champions": {
+   "file": "ucl.html",
+   "name": "UEFAチャンピオンズリーグ",
+   "country": "欧州",
+   "groups": [
+    {
+     "name": "League Phase",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "レアル・マドリード（Real Madrid）",
+       "played": "6",
+       "wins": "6",
+       "ties": "0",
+       "losses": "0",
+       "diff": "+12",
+       "points": "18"
+      },
+      {
+       "rank": "2",
+       "team": "バルセロナ（Barcelona）",
+       "played": "6",
+       "wins": "5",
+       "ties": "0",
+       "losses": "1",
+       "diff": "+12",
+       "points": "15"
+      },
+      {
+       "rank": "3",
+       "team": "パリ・サンジェルマン（Paris Saint-Germain）",
+       "played": "6",
+       "wins": "4",
+       "ties": "2",
+       "losses": "0",
+       "diff": "+15",
+       "points": "14"
+      },
+      {
+       "rank": "4",
+       "team": "Como",
+       "played": "6",
+       "wins": "4",
+       "ties": "1",
+       "losses": "1",
+       "diff": "+14",
+       "points": "13"
+      },
+      {
+       "rank": "5",
+       "team": "Real Betis",
+       "played": "6",
+       "wins": "4",
+       "ties": "1",
+       "losses": "1",
+       "diff": "+4",
+       "points": "13"
+      },
+      {
+       "rank": "6",
+       "team": "ボルシア・ドルトムント（Borussia Dortmund）",
+       "played": "6",
+       "wins": "4",
+       "ties": "1",
+       "losses": "1",
+       "diff": "+3",
+       "points": "13"
+      },
+      {
+       "rank": "7",
+       "team": "リヴァプール（Liverpool）",
+       "played": "6",
+       "wins": "4",
+       "ties": "0",
+       "losses": "2",
+       "diff": "+6",
+       "points": "12"
+      },
+      {
+       "rank": "8",
+       "team": "スポルティングCP（Sporting CP）",
+       "played": "6",
+       "wins": "3",
+       "ties": "2",
+       "losses": "1",
+       "diff": "+4",
+       "points": "11"
+      },
+      {
+       "rank": "9",
+       "team": "アーセナル（Arsenal）",
+       "played": "6",
+       "wins": "3",
+       "ties": "2",
+       "losses": "1",
+       "diff": "+3",
+       "points": "11"
+      },
+      {
+       "rank": "10",
+       "team": "アストン・ヴィラ（Aston Villa）",
+       "played": "6",
+       "wins": "3",
+       "ties": "1",
+       "losses": "2",
+       "diff": "+5",
+       "points": "10"
+      },
+      {
+       "rank": "11",
+       "team": "マンチェスター・シティ（Manchester City）",
+       "played": "6",
+       "wins": "3",
+       "ties": "1",
+       "losses": "2",
+       "diff": "+4",
+       "points": "10"
+      },
+      {
+       "rank": "12",
+       "team": "Galatasaray",
+       "played": "6",
+       "wins": "3",
+       "ties": "1",
+       "losses": "2",
+       "diff": "0",
+       "points": "10"
+      },
+      {
+       "rank": "13",
+       "team": "Internazionale",
+       "played": "6",
+       "wins": "3",
+       "ties": "0",
+       "losses": "3",
+       "diff": "+3",
+       "points": "9"
+      },
+      {
+       "rank": "14",
+       "team": "FC Porto",
+       "played": "6",
+       "wins": "3",
+       "ties": "0",
+       "losses": "3",
+       "diff": "+1",
+       "points": "9"
+      },
+      {
+       "rank": "15",
+       "team": "Club Brugge",
+       "played": "6",
+       "wins": "3",
+       "ties": "0",
+       "losses": "3",
+       "diff": "0",
+       "points": "9"
+      },
+      {
+       "rank": "16",
+       "team": "Villarreal",
+       "played": "6",
+       "wins": "3",
+       "ties": "0",
+       "losses": "3",
+       "diff": "-3",
+       "points": "9"
+      },
+      {
+       "rank": "17",
+       "team": "Fenerbahce",
+       "played": "6",
+       "wins": "2",
+       "ties": "3",
+       "losses": "1",
+       "diff": "-4",
+       "points": "9"
+      },
+      {
+       "rank": "18",
+       "team": "バイエルン・ミュンヘン（Bayern Munich）",
+       "played": "6",
+       "wins": "2",
+       "ties": "2",
+       "losses": "2",
+       "diff": "+4",
+       "points": "8"
+      },
+      {
+       "rank": "19",
+       "team": "アトレティコ・マドリード（Atlético Madrid）",
+       "played": "6",
+       "wins": "2",
+       "ties": "2",
+       "losses": "2",
+       "diff": "+1",
+       "points": "8"
+      },
+      {
+       "rank": "20",
+       "team": "マンチェスター・ユナイテッド（Manchester United）",
+       "played": "6",
+       "wins": "2",
+       "ties": "2",
+       "losses": "2",
+       "diff": "0",
+       "points": "8"
+      },
+      {
+       "rank": "21",
+       "team": "Shakhtar Donetsk",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "+2",
+       "points": "7"
+      },
+      {
+       "rank": "22",
+       "team": "LASK Linz",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "0",
+       "points": "7"
+      },
+      {
+       "rank": "23",
+       "team": "VfB Stuttgart",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "0",
+       "points": "7"
+      },
+      {
+       "rank": "24",
+       "team": "Viking FK",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "-2",
+       "points": "7"
+      },
+      {
+       "rank": "25",
+       "team": "ナポリ（Napoli）",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "-4",
+       "points": "7"
+      },
+      {
+       "rank": "26",
+       "team": "RB Leipzig",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "-4",
+       "points": "7"
+      },
+      {
+       "rank": "27",
+       "team": "Lille",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "-4",
+       "points": "7"
+      },
+      {
+       "rank": "28",
+       "team": "Bodo/Glimt",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "-8",
+       "points": "7"
+      },
+      {
+       "rank": "29",
+       "team": "AS Roma",
+       "played": "6",
+       "wins": "1",
+       "ties": "3",
+       "losses": "2",
+       "diff": "+2",
+       "points": "6"
+      },
+      {
+       "rank": "30",
+       "team": "Lens",
+       "played": "6",
+       "wins": "2",
+       "ties": "0",
+       "losses": "4",
+       "diff": "-10",
+       "points": "6"
+      },
+      {
+       "rank": "31",
+       "team": "PSVアイントホーフェン（PSV Eindhoven）",
+       "played": "6",
+       "wins": "1",
+       "ties": "2",
+       "losses": "3",
+       "diff": "-5",
+       "points": "5"
+      },
+      {
+       "rank": "32",
+       "team": "Slavia Prague",
+       "played": "6",
+       "wins": "1",
+       "ties": "1",
+       "losses": "4",
+       "diff": "-3",
+       "points": "4"
+      },
+      {
+       "rank": "33",
+       "team": "AEK Athens",
+       "played": "6",
+       "wins": "1",
+       "ties": "1",
+       "losses": "4",
+       "diff": "-7",
+       "points": "4"
+      },
+      {
+       "rank": "34",
+       "team": "Feyenoord Rotterdam",
+       "played": "6",
+       "wins": "1",
+       "ties": "0",
+       "losses": "5",
+       "diff": "-9",
+       "points": "3"
+      },
+      {
+       "rank": "35",
+       "team": "Sabah FK",
+       "played": "6",
+       "wins": "1",
+       "ties": "0",
+       "losses": "5",
+       "diff": "-11",
+       "points": "3"
+      },
+      {
+       "rank": "36",
+       "team": "Slovan Bratislava",
+       "played": "6",
+       "wins": "0",
+       "ties": "0",
+       "losses": "6",
+       "diff": "-21",
+       "points": "0"
+      }
+     ]
+    }
+   ]
+  },
+  "uefa.europa": {
+   "file": "uel.html",
+   "name": "UEFAヨーロッパリーグ",
+   "country": "欧州",
+   "groups": [
+    {
+     "name": "League Phase",
+     "rows": [
+      {
+       "rank": "1",
+       "team": "ユヴェントス（Juventus）",
+       "played": "6",
+       "wins": "5",
+       "ties": "1",
+       "losses": "0",
+       "diff": "+14",
+       "points": "16"
+      },
+      {
+       "rank": "2",
+       "team": "Bayer Leverkusen",
+       "played": "6",
+       "wins": "5",
+       "ties": "0",
+       "losses": "1",
+       "diff": "+13",
+       "points": "15"
+      },
+      {
+       "rank": "3",
+       "team": "ベンフィカ（Benfica）",
+       "played": "6",
+       "wins": "5",
+       "ties": "0",
+       "losses": "1",
+       "diff": "+11",
+       "points": "15"
+      },
+      {
+       "rank": "4",
+       "team": "AFC Bournemouth",
+       "played": "6",
+       "wins": "5",
+       "ties": "0",
+       "losses": "1",
+       "diff": "+9",
+       "points": "15"
+      },
+      {
+       "rank": "5",
+       "team": "Ferencvaros",
+       "played": "6",
+       "wins": "4",
+       "ties": "1",
+       "losses": "1",
+       "diff": "+7",
+       "points": "13"
+      },
+      {
+       "rank": "6",
+       "team": "NEC Nijmegen",
+       "played": "6",
+       "wins": "4",
+       "ties": "1",
+       "losses": "1",
+       "diff": "+2",
+       "points": "13"
+      },
+      {
+       "rank": "7",
+       "team": "Union St.-Gilloise",
+       "played": "6",
+       "wins": "3",
+       "ties": "3",
+       "losses": "0",
+       "diff": "+8",
+       "points": "12"
+      },
+      {
+       "rank": "8",
+       "team": "AZ Alkmaar",
+       "played": "6",
+       "wins": "4",
+       "ties": "0",
+       "losses": "2",
+       "diff": "+6",
+       "points": "12"
+      },
+      {
+       "rank": "9",
+       "team": "Olympiacos",
+       "played": "6",
+       "wins": "3",
+       "ties": "2",
+       "losses": "1",
+       "diff": "+1",
+       "points": "11"
+      },
+      {
+       "rank": "10",
+       "team": "TSG Hoffenheim",
+       "played": "6",
+       "wins": "3",
+       "ties": "1",
+       "losses": "2",
+       "diff": "+5",
+       "points": "10"
+      },
+      {
+       "rank": "11",
+       "team": "Besiktas",
+       "played": "6",
+       "wins": "3",
+       "ties": "1",
+       "losses": "2",
+       "diff": "0",
+       "points": "10"
+      },
+      {
+       "rank": "12",
+       "team": "RB Salzburg",
+       "played": "6",
+       "wins": "3",
+       "ties": "1",
+       "losses": "2",
+       "diff": "-2",
+       "points": "10"
+      },
+      {
+       "rank": "13",
+       "team": "Crystal Palace",
+       "played": "6",
+       "wins": "2",
+       "ties": "3",
+       "losses": "1",
+       "diff": "+4",
+       "points": "9"
+      },
+      {
+       "rank": "14",
+       "team": "ミラン（AC Milan）",
+       "played": "6",
+       "wins": "3",
+       "ties": "0",
+       "losses": "3",
+       "diff": "+2",
+       "points": "9"
+      },
+      {
+       "rank": "15",
+       "team": "Anderlecht",
+       "played": "6",
+       "wins": "3",
+       "ties": "0",
+       "losses": "3",
+       "diff": "+2",
+       "points": "9"
+      },
+      {
+       "rank": "16",
+       "team": "Viktoria Plzen",
+       "played": "6",
+       "wins": "3",
+       "ties": "0",
+       "losses": "3",
+       "diff": "+1",
+       "points": "9"
+      },
+      {
+       "rank": "17",
+       "team": "Stade Rennais",
+       "played": "6",
+       "wins": "2",
+       "ties": "3",
+       "losses": "1",
+       "diff": "0",
+       "points": "9"
+      },
+      {
+       "rank": "18",
+       "team": "Lyon",
+       "played": "6",
+       "wins": "2",
+       "ties": "3",
+       "losses": "1",
+       "diff": "-1",
+       "points": "9"
+      },
+      {
+       "rank": "19",
+       "team": "Celtic",
+       "played": "6",
+       "wins": "3",
+       "ties": "0",
+       "losses": "3",
+       "diff": "-3",
+       "points": "9"
+      },
+      {
+       "rank": "20",
+       "team": "Real Sociedad",
+       "played": "6",
+       "wins": "2",
+       "ties": "2",
+       "losses": "2",
+       "diff": "+5",
+       "points": "8"
+      },
+      {
+       "rank": "21",
+       "team": "Levski Sofia",
+       "played": "6",
+       "wins": "2",
+       "ties": "2",
+       "losses": "2",
+       "diff": "0",
+       "points": "8"
+      },
+      {
+       "rank": "22",
+       "team": "Sunderland",
+       "played": "6",
+       "wins": "2",
+       "ties": "2",
+       "losses": "2",
+       "diff": "-3",
+       "points": "8"
+      },
+      {
+       "rank": "23",
+       "team": "Dinamo Zagreb",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "-2",
+       "points": "7"
+      },
+      {
+       "rank": "24",
+       "team": "マルセイユ（Marseille）",
+       "played": "6",
+       "wins": "2",
+       "ties": "1",
+       "losses": "3",
+       "diff": "-3",
+       "points": "7"
+      },
+      {
+       "rank": "25",
+       "team": "Torreense",
+       "played": "6",
+       "wins": "2",
+       "ties": "0",
+       "losses": "4",
+       "diff": "-4",
+       "points": "6"
+      },
+      {
+       "rank": "26",
+       "team": "NK Celje",
+       "played": "6",
+       "wins": "1",
+       "ties": "3",
+       "losses": "2",
+       "diff": "-4",
+       "points": "6"
+      },
+      {
+       "rank": "27",
+       "team": "Omonia Nicosia",
+       "played": "6",
+       "wins": "2",
+       "ties": "0",
+       "losses": "4",
+       "diff": "-5",
+       "points": "6"
+      },
+      {
+       "rank": "28",
+       "team": "OFI Crete",
+       "played": "6",
+       "wins": "2",
+       "ties": "0",
+       "losses": "4",
+       "diff": "-6",
+       "points": "6"
+      },
+      {
+       "rank": "29",
+       "team": "Jagiellonia Bialystok",
+       "played": "6",
+       "wins": "1",
+       "ties": "2",
+       "losses": "3",
+       "diff": "-3",
+       "points": "5"
+      },
+      {
+       "rank": "30",
+       "team": "Lech Poznan",
+       "played": "6",
+       "wins": "1",
+       "ties": "2",
+       "losses": "3",
+       "diff": "-9",
+       "points": "5"
+      },
+      {
+       "rank": "31",
+       "team": "Sparta Prague",
+       "played": "6",
+       "wins": "1",
+       "ties": "1",
+       "losses": "4",
+       "diff": "-3",
+       "points": "4"
+      },
+      {
+       "rank": "32",
+       "team": "Celta Vigo",
+       "played": "6",
+       "wins": "1",
+       "ties": "1",
+       "losses": "4",
+       "diff": "-3",
+       "points": "4"
+      },
+      {
+       "rank": "33",
+       "team": "SK Sturm Graz",
+       "played": "6",
+       "wins": "1",
+       "ties": "1",
+       "losses": "4",
+       "diff": "-6",
+       "points": "4"
+      },
+      {
+       "rank": "34",
+       "team": "Lillestrom",
+       "played": "6",
+       "wins": "0",
+       "ties": "3",
+       "losses": "3",
+       "diff": "-8",
+       "points": "3"
+      },
+      {
+       "rank": "35",
+       "team": "Hapoel Be'er",
+       "played": "6",
+       "wins": "0",
+       "ties": "1",
+       "losses": "5",
+       "diff": "-12",
+       "points": "1"
+      },
+      {
+       "rank": "36",
+       "team": "Ararat-Armenia",
+       "played": "6",
+       "wins": "0",
+       "ties": "0",
+       "losses": "6",
+       "diff": "-13",
+       "points": "0"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
