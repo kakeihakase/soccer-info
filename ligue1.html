@@ -260,7 +260,7 @@ async function showLeague(league){
       const st=(ev.status&&ev.status.type&&(ev.status.type.shortDetail||ev.status.type.description))||"";
       const done=ev.status&&ev.status.type&&ev.status.type.completed;
       const date=new Date(ev.date);
-      html+="<div class='match'><div>"+esc(teamLabel(league.code,(home.team||{}).displayName||""))+"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}))+" ・ "+esc(statusLabel(league.code,st))+"</div></div><div class='score'>"+(done||home.score!==undefined?esc(home.score??"-")+" - "+esc(away.score??"-"):"vs")+"</div><div style='text-align:right'>"+esc(teamLabel(league.code,(away.team||{}).displayName||""))+"</div></div>";}}
+      html+="<div class='match'><div>"+esc(teamLabel(league.code,(home.team||{}).displayName||""))+"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}))+" ・ "+esc(statusLabel(league.code,st))+"</div></div><div class='score'>"+(done||home.score!==undefined?esc(home.score??"-")+" - "+esc(away.score??"-"):"vs")+"</div><div style='text-align:right'>"+esc(teamLabel(league.code,(away.team||{}).displayName||""))+"</div></div>";}}
   /* 得点・アシストランキング */
   const cats=(d.leaders&&d.leaders.stats)||[];
   for(const cat of cats.slice(0,2)){
@@ -354,8 +354,8 @@ async function showFeatured(){
   const app=document.getElementById("app");
   app.innerHTML="<h2>今週の注目試合</h2><p class='muted'>今後7日間の試合予定を集めています…</p>";
   const now=Date.now(), week=now+7*24*60*60*1000;
-  const fmtDate=d=>d.toLocaleString("ja-JP",{month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"});
-  const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+  const fmtDate=d=>d.toLocaleString("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"});
+  const ymd=d=>{const p={};for(const x of new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(d))p[x.type]=x.value;return p.year+p.month+p.day;};
   const range=ymd(new Date(now))+"-"+ymd(new Date(week));
   const all=[];
   await Promise.all(LEAGUES.map(async l=>{
@@ -462,7 +462,7 @@ function natMatchHtml(item){
   const sc=c=>{const v=c.score;if(v===undefined||v===null)return "-";return (typeof v==="object")?(v.displayValue??v.value??"-"):v;};
   const score=done?esc(sc(home))+" - "+esc(sc(away)):"vs";
   return "<div class='match'><div>"+esc(natCountry((home.team||{}).displayName||""))
-    +"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{year:"numeric",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}))
+    +"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{timeZone:"Asia/Tokyo",year:"numeric",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}))
     +" ・ "+esc(item.comp)+" ・ "+esc(st)+"</div></div>"
     +"<div class='score'>"+score+"</div>"
     +"<div style='text-align:right'>"+esc(natCountry((away.team||{}).displayName||""))+"</div></div>";
@@ -545,7 +545,7 @@ function wcMatchHtml(ev){
   return "<div class='match'"+(japan?" style='border:2px solid #22c55e'":"")+"><div>"
     +esc(natCountry((home.team||{}).displayName||""))
     +(japan?"<span class='badge japan'>日本代表</span>":"")
-    +"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{year:"numeric",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"}))
+    +"<div class='meta'>"+esc(date.toLocaleString("ja-JP",{timeZone:"Asia/Tokyo",year:"numeric",month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"}))
     +(stage?" ・ "+esc(stage):"")+" ・ "+esc(st)+"</div></div>"
     +"<div class='score'>"+score+"</div>"
     +"<div style='text-align:right'>"+esc(natCountry((away.team||{}).displayName||""))+"</div></div>";
