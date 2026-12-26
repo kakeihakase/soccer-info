@@ -21,8 +21,8 @@ header{padding:28px 20px 16px;max-width:1080px;margin:16px auto;border-radius:20
 h1{font-size:32px;margin:0 0 4px}
 .sub{color:var(--muted);font-size:13px}
 main{max-width:1080px;margin:auto;padding:8px 16px 32px}
-.ad{border:1px dashed var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--muted);font-size:13px;margin:14px 0;background:var(--card2)}
-.ad a{color:var(--accent);font-weight:700}
+.next-guide{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;font-size:15px;margin:14px 0;background:var(--card2)}
+.next-guide a{color:var(--accent);font-weight:700}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 nav button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:12px 18px;font-size:16px;cursor:pointer}
 nav button.active{background:linear-gradient(135deg,#16a34a,#f59e0b);color:#ffffff;border-color:var(--accent);font-weight:700}
@@ -66,7 +66,6 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 <header>
 <h1>⚽ みんなのサッカー情報</h1>
 <div class="sub">UEFAチャンピオンズリーグ（欧州）の順位表、試合結果・日程、得点ランキング、所属選手を無料で。データは公開APIから自動取得します。</div>
-<div id="ad-top" class="ad"></div>
 <p><a href="index.html">クラブチーム</a> ｜ <a href="national.html">代表チーム</a> ｜ <a href="news.html">ニュース</a> ｜ <a href="column.html">コラム</a> ｜ <a href="stars.html">スター候補生</a></p>
 <nav aria-label="リーグ一覧" style="font-size:13px;line-height:2"><a href="./">トップ</a> ｜ <a href="j1.html">明治安田J1リーグ</a> ｜ <a href="premier.html">プレミアリーグ</a> ｜ <a href="laliga.html">ラ・リーガ</a> ｜ <a href="bundesliga.html">ブンデスリーガ</a> ｜ <a href="seriea.html">セリエA</a> ｜ <a href="ligue1.html">リーグ・アン</a> ｜ <a href="primeira.html">プリメイラ・リーガ</a> ｜ <a href="eredivisie.html">エールディヴィジ</a> ｜ <a href="brasileirao.html">カンピオナート・ブラジレイロ・セリエA</a> ｜ <a href="argentina.html">リーガ・プロフェシオナル・デ・フットボル</a> ｜ <strong>UEFAチャンピオンズリーグ</strong> ｜ <a href="uel.html">UEFAヨーロッパリーグ</a> ｜ <a href="national.html">代表チーム</a> ｜ <a href="https://kakeihakase.github.io/links.html">家計博士 リンク集</a></nav>
 <nav id="nav"></nav>
@@ -124,11 +123,10 @@ footer{max-width:1080px;margin:auto;padding:0 16px 40px;color:var(--muted);font-
 <!--static-standings:end-->
 </main>
 <footer>
-<div id="ad-bottom" class="ad"></div>
+<nav class="next-guide" aria-label="次に見る"><a href="column.html" onclick="if(window.gtag)gtag('event','select_content',{content_type:'next_guide',item_id:'column_from_ucl'})">順位の裏側を読むコラムで、数字の背景を確かめる</a></nav>
 <p>データ出典：ESPN公開API（順位・結果・選手）。表示は取得時点のもので、公式記録と異なる場合があります。走行距離・最高速度など、全リーグ共通で取得できる公開データがない項目は掲載していません。移籍情報は公開APIがないため自動取得ではなく、出典付きの手動更新ファイル（transfers.json）で掲載しています。「移籍の噂」は報道段階の情報で、確定情報ではありません。</p>
 <section class="kuma-guide kuma-next" aria-label="次の一手"><h2>次の一手</h2><p>気になるリーグの順位を見たら、ニュースとスター候補生も続けてどうぞ。</p><div class="kuma-steps"><a href="news.html">ニュース</a><a href="stars.html">スター候補生</a><a href="national.html">代表チーム</a></div></section><!--/kuma-popular-v1-->
 </footer>
-<script src="ads.js"></script>
 <script>
 "use strict";
 const LEAGUES=[
@@ -208,15 +206,6 @@ async function cached(key,url){if(!cache[key])cache[key]=await getJSON(url);retu
 function textColor(hex){if(!hex)return"#fff";const h=hex.replace("#","");if(h.length<6)return"#fff";const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (0.299*r+0.587*g+0.114*b)>150?"#111":"#fff";}
 
 function posLabel(code,pos){const ab=(pos||{}).abbreviation||"";const nm=(pos||{}).name||"";if(code!=="jpn.1")return ab||nm||"-";const m={G:"GK",GK:"GK",D:"DF",DF:"DF",M:"MF",MF:"MF",F:"FW",FW:"FW",Goalkeeper:"GK",Defender:"DF",Midfielder:"MF",Forward:"FW"};return m[ab]||m[nm]||ab||nm||"-";}
-function renderAds(){
-  const ads=(window.SITE_ADS||[]);
-  [["ad-top","上部"],["ad-bottom","下部"]].forEach(([id,label])=>{
-    const el=document.getElementById(id);
-    const a=ads.find(x=>x.position===label&&x.url);
-    el.innerHTML=a?('<a href="'+esc(a.url)+'" target="_blank" rel="noopener sponsored">'+esc(a.text||"おすすめはこちら")+"</a>")
-                  :("広告枠（"+label+"）— アフィリエイトリンク登録式。ads.js にリンクを設定すると表示されます");
-  });
-}
 function renderNav(active){
   const nav=document.getElementById("nav");let html="",lastGroup="";
   for(const l of LEAGUES){if(l.group!==lastGroup){html+='<div class="group">'+esc(l.group)+"</div>";lastGroup=l.group;}
@@ -647,7 +636,7 @@ async function loadTransferBanner(){
   }catch(e){/* バナーは補助表示のため、取得失敗時は非表示のまま */}
 }
 window.addEventListener("hashchange",route);
-renderAds();loadTransferBanner();route();
+loadTransferBanner();route();
 </script>
 </body>
 </html>
