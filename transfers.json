@@ -2,6 +2,16 @@
   "confirmed": [
     {
       "date": "2026-12-30",
+      "from": "ナポリ",
+      "player": "ロレンツォ・ルッカ（Lorenzo Lucca）",
+      "position": "FW",
+      "source": "ジェノア公式発表／ナポリ公式発表（2026年12月30日） https://genoacfc.it/2026/12/30/ufficiale-larrivo-di-lorenzo-lucca-al-genoa/ ／ https://sscnapoli.it/news/lorenzo-lucca-al-genoa",
+      "stage": "official",
+      "terms": "期限付き移籍。買い取りオプションと買い戻しオプション付き。背番号23。イタリア代表5試合出場で、ナポリではスーペルコッパ・イタリアーナ優勝を経験した",
+      "to": "ジェノア"
+    },
+    {
+      "date": "2026-12-30",
       "from": "ヴァスコ・ダ・ガマ",
       "player": "ジャイール（Jair）",
       "position": "MF",
