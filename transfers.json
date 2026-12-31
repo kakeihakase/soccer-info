@@ -2,6 +2,26 @@
   "confirmed": [
     {
       "date": "2026-12-30",
+      "from": "AIK",
+      "player": "アブディハキム・アリ（Abdihakim Ali）",
+      "position": "MF",
+      "source": "スパルタ・ロッテルダム公式発表（2026年12月30日）／Voetbal International",
+      "stage": "official",
+      "terms": "フリー移籍。2030年夏までの契約。24歳のスウェーデン人MFで、今季スウェーデン1部24試合1ゴール3アシスト。オランダの移籍市場開始（2027年1月4日）前の最初の補強となった",
+      "to": "スパルタ・ロッテルダム"
+    },
+    {
+      "date": "2026-12-30",
+      "from": "セアラー",
+      "player": "メルク（Melk）",
+      "position": "MF",
+      "source": "グレミオ公式発表（2026年12月30日） https://portal.gremio.net/noticias/melk-20-anos-e-novo-reforco-do-tricolor-30-12-2026 ／Flashscore",
+      "stage": "official",
+      "terms": "完全移籍。4シーズン契約で2030年末まで。20歳で、2026年はセアラーで48試合9ゴール10アシスト。セアラーとの契約解除を経て加入した",
+      "to": "グレミオ"
+    },
+    {
+      "date": "2026-12-30",
       "from": "シャペコエンセ",
       "player": "トゥーリオ・エドゥアルド（Túlio Eduardo）",
       "position": "FW",
