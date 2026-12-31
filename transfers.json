@@ -1,6 +1,26 @@
 {
   "confirmed": [
     {
+      "date": "2026-12-31",
+      "from": "コリンチャンス",
+      "player": "アンドレ・ルイス（André Luiz Santos Dias）",
+      "position": "MF",
+      "source": "ナポリ／コリンチャンス公式発表（2026年12月31日）／UOL・ジャンルカ・ディ・マルツィオ",
+      "stage": "official",
+      "terms": "完全移籍。移籍金は1,100万ユーロ＋出来高200万ユーロと報道され、契約は2032年6月30日までと報道。20歳のブラジル代表MFで、コリンチャンスでは公式戦56試合8ゴール。2026年11月に日本戦でブラジル代表デビューした",
+      "to": "ナポリ"
+    },
+    {
+      "date": "2026-12-31",
+      "from": "アーセナル",
+      "player": "マックス・ダウマン（Max Dowman）",
+      "position": "MF",
+      "source": "アーセナル公式発表（2026年12月31日） https://www.arsenal.com/news/max-dowman-signs-long-term-professional-contract-aL1Nb9Z1SiD3 ／Reuters・Sky Sports",
+      "stage": "official",
+      "terms": "初のプロ契約を締結し残留。17歳の誕生日に署名し、契約は2029年6月までで2年の延長オプション付きと報道。公式戦24試合に出場し、プレミアリーグ最年少先発・得点・優勝記録を持つ",
+      "to": "アーセナル（残留）"
+    },
+    {
       "date": "2026-12-30",
       "from": "AIK",
       "player": "アブディハキム・アリ（Abdihakim Ali）",
