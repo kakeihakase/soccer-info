@@ -2,6 +2,26 @@
   "confirmed": [
     {
       "date": "2026-12-30",
+      "from": "シャペコエンセ",
+      "player": "トゥーリオ・エドゥアルド（Túlio Eduardo）",
+      "position": "FW",
+      "source": "シャペコエンセ公式発表（2026年12月30日） https://chapecoense.com/2026/12/30/comunicado-oficial-30-de-dezembro-de-2026/?sp_year=2027&sp_month=1 ／ボタフォゴ公式発表",
+      "stage": "official",
+      "terms": "完全移籍。4シーズン契約で2030年末まで。シャペコエンセは経済的権利の20％を保持する。22歳で、2026年はシャペコエンセで19試合3ゴール",
+      "to": "ボタフォゴ"
+    },
+    {
+      "date": "2026-12-30",
+      "from": "ダヌービオ",
+      "player": "マテオ・ペラルタ（Mateo Peralta）",
+      "position": "MF",
+      "source": "ボタフォゴ公式発表（2026年12月30日）／UOL・FogãoNET",
+      "stage": "official",
+      "terms": "完全移籍。4シーズン契約で2030年12月まで。20歳のウルグアイ人MFで、ダヌービオでは通算100試合に出場し、2026年は39試合8ゴール",
+      "to": "ボタフォゴ"
+    },
+    {
+      "date": "2026-12-30",
       "from": "ナポリ",
       "player": "ロレンツォ・ルッカ（Lorenzo Lucca）",
       "position": "FW",
