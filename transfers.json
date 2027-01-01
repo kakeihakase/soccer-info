@@ -41,6 +41,76 @@
       "to": "横浜F・マリノス"
     },
     {
+      "date": "2027-01-01",
+      "from": "サンテティエンヌ",
+      "player": "ジリアン・ンゲサン（Djylian N'Guessan）",
+      "position": "FW",
+      "source": "リバプール公式発表（2026年9月4日、2027年1月に完全移籍加入） https://www.liverpoolfc.com/news/liverpool-agree-deal-sign-djylian-nguessan",
+      "stage": "official",
+      "terms": "完全移籍で2027年1月に加入し、2026-27シーズン終了までスタッド・ブレストへ期限付き移籍する。18歳のフランス人FWで、サンテティエンヌのトップチームで13試合1得点。移籍金は約500万ユーロと報道",
+      "to": "リバプール"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "シャムロック・ローヴァーズ",
+      "player": "マイケル・ヌーナン（Michael Noonan）",
+      "position": "FW",
+      "source": "ノッティンガム・フォレスト公式発表（2026年9月30日、2027年1月1日加入） https://www.nottinghamforest.co.uk/news/2026/september/30/noonan-to-join-forest-in-january/",
+      "stage": "official",
+      "terms": "事前合意に基づき2027年1月1日に加入。18歳のアイルランド人FWで、まずはアカデミーに加わる。契約満了に伴う移籍で、育成補償金が発生すると報道。契約年数は公表されていない",
+      "to": "ノッティンガム・フォレスト"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "NKクロアチア・ズミヤヴツィ",
+      "player": "マリオ・マトコヴィッチ（Mario Matković、登録名マトコ）",
+      "position": "DF",
+      "source": "江原FC公式発表（2027年1月1日）／CHOSUNBIZ https://biz.chosun.com/en/en-sports/2027/01/01/B3Q564RWLREGNGNWQPGB7DF4MQ/",
+      "stage": "official",
+      "terms": "加入。2003年生まれ、身長195cmのクロアチア人センターバックで、登録名はマトコ。今季はクロアチア2部のNKクロアチア・ズミヤヴツィでリーグ戦11試合にフル出場。契約年数・移籍金は公表されていない",
+      "to": "江原FC"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "FCソウル",
+      "player": "パク・ジャンハンギョル（Park Jang-han-gyeol）",
+      "position": "MF",
+      "source": "江原FC公式発表（2027年1月1日）／CHOSUNBIZ https://biz.chosun.com/en/en-sports/2027/01/01/B3Q564RWLREGNGNWQPGB7DF4MQ/",
+      "stage": "official",
+      "terms": "加入。2004年生まれのMFで、2022年にFCソウルでプロ入りした。両足でのボール保持とパス、ミドルシュートが特長とクラブは紹介。契約年数・移籍金は公表されていない",
+      "to": "江原FC"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "江原FC",
+      "player": "パク・ホヨン（Park Ho-young）",
+      "position": "DF",
+      "source": "FCソウル公式発表（2027年1月1日）／CHOSUNBIZ https://biz.chosun.com/en/en-sports/2027/01/01/BEM3PUSYJNG5DAYDFHVYLB6YYQ/",
+      "stage": "official",
+      "terms": "加入。身長198cmのセンターバックで、2025年から江原FCに所属し2025-26シーズンはKリーグ1で37試合2アシスト。契約年数・移籍金は公表されていない",
+      "to": "FCソウル"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "ラウドゥン・ユナイテッド",
+      "player": "パシフィーク・ニヨンガビレ（Pacifique Niyongabire）",
+      "position": "MF",
+      "source": "メルボルン・ヴィクトリー公式発表（2027年1月1日） https://melbournevictory.com.au/news/niyongabire-signs-for-victory/",
+      "stage": "official",
+      "terms": "加入。26歳のブルンジ代表で、2027-28シーズン終了までの契約。Aリーグの登録期間が開く2027年1月12日以降に出場可能。移籍金は公表されていない",
+      "to": "メルボルン・ヴィクトリー"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "メルボルン・ヴィクトリー",
+      "player": "ハリー・ソーヤー（Harry Sawyer）",
+      "position": "FW",
+      "source": "メルボルン・ヴィクトリー公式発表（2027年1月1日） https://melbournevictory.com.au/news/sawyer-seals-south-korea-switch/",
+      "stage": "official",
+      "terms": "完全移籍。29歳のFWで、2026年7月に加入して公式戦11試合に出場した。移籍金・契約年数は公表されていない",
+      "to": "天安シティFC"
+    },
+    {
       "date": "2026-12-31",
       "from": "コヴェントリー・シティ",
       "player": "坂元達裕",
@@ -641,6 +711,16 @@
       "to": "ヴァンフォーレ甲府"
     },
     {
+      "date": "2026-12-24",
+      "from": "横浜F・マリノスユース",
+      "player": "藤井翔大",
+      "position": "DF",
+      "source": "横浜F・マリノス公式発表（2026年12月24日） https://www.f-marinos.com/news/team/11033 ／Jリーグ公式",
+      "stage": "official",
+      "terms": "2027年1月1日よりプロ契約を締結。18歳で背番号54、発表時点でJ1リーグ戦6試合・カップ戦3試合・天皇杯2試合に出場。契約年数は公表されていない",
+      "to": "横浜F・マリノス"
+    },
+    {
       "date": "2026-12-23",
       "from": "サントス",
       "player": "アーサー・メロ",
@@ -709,6 +789,26 @@
       "stage": "official",
       "terms": "完全移籍。背番号52。契約年数・移籍金は公表されていない。今季J1リーグ戦17試合1得点",
       "to": "京都サンガF.C."
+    },
+    {
+      "date": "2026-12-22",
+      "from": "バイエル・レバークーゼン",
+      "player": "ティム・エールマン（Tim Oermann）",
+      "position": "DF",
+      "source": "バイエル・レバークーゼン公式発表（2026年12月22日） https://www.bayer04.de/en-us/news/bayer04/oermann-joins-vfl-wolfsburg-on-loan",
+      "stage": "official",
+      "terms": "期限付き移籍。2026-27シーズン終了までで、買取オプション付き。23歳のセンターバックで、レバークーゼンとの契約は2029年6月30日まで",
+      "to": "VfLヴォルフスブルク"
+    },
+    {
+      "date": "2026-12-22",
+      "from": "SKブラン",
+      "player": "ローレン・デイヴィッドソン（Lauren Davidson）",
+      "position": "FW",
+      "source": "トッテナム・ホットスパー公式発表（2026年12月22日） https://www.tottenhamhotspur.com/news/1272018",
+      "stage": "official",
+      "terms": "加入。25歳のスコットランド代表ウインガーで、2027年1月にトッテナム・ホットスパー・ウィメンへ加わる。契約年数・移籍金は公表されていない",
+      "to": "トッテナム・ホットスパー・ウィメン"
     },
     {
       "date": "2026-12-21",
