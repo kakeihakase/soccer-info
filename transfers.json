@@ -2,6 +2,26 @@
   "confirmed": [
     {
       "date": "2027-01-01",
+      "from": "アトレチコ・ミネイロ（ボタフォゴへ期限付き移籍中）",
+      "player": "ジュニオール・サントス（Júnior Santos）",
+      "position": "FW",
+      "source": "ジュベントゥージ公式発表（2027年1月1日）／FogãoNET https://www.fogaonet.com/noticias-do-botafogo/ex-botafogo-junior-santos-anunciado-reforco-juventude/",
+      "stage": "official",
+      "terms": "期限付き移籍。2027年末までの期間で、ブラジル1部に復帰するジュベントゥージへ加入する。32歳で、2024年のコパ・リベルタドーレスでは10ゴールで得点王となりボタフォゴ優勝に貢献した。アトレチコ・ミネイロが給与の60％を負担すると報道",
+      "to": "ジュベントゥージ"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "トゥールーズ",
+      "player": "マーク・マッケンジー（Mark McKenzie）",
+      "position": "DF",
+      "source": "The Guardian 移籍ウィンドウ確定リスト（2027年1月1日）",
+      "stage": "official",
+      "terms": "完全移籍。移籍金は190万ポンドとされ、古巣フィラデルフィア・ユニオンへ復帰する。アメリカ代表CBで、ワールドカップで1試合に出場した。契約年数は公表されていない",
+      "to": "フィラデルフィア・ユニオン"
+    },
+    {
+      "date": "2027-01-01",
       "from": "東洋大学",
       "player": "髙橋輝",
       "position": "FW",
