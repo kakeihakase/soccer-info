@@ -2,6 +2,16 @@
   "confirmed": [
     {
       "date": "2027-01-01",
+      "from": "イスタンブール・バシャクシェヒル",
+      "player": "ダヴィー・ゼルケ（Davie Selke）",
+      "position": "FW",
+      "source": "ウニオン・ベルリン公式発表（2027年1月1日）／Get German Football News・Bulinews https://www.getfootballnewsgermany.com/2027/davie-selke-union-berlin-official/",
+      "stage": "official",
+      "terms": "完全移籍。2028年までの契約で、さらに1年の延長オプション付きと報道。移籍金は約100万ユーロと報道され、背番号10。31歳のドイツ人FWで、ドイツ国内6クラブ目となる",
+      "to": "ウニオン・ベルリン"
+    },
+    {
+      "date": "2027-01-01",
       "from": "オーランド・シティ",
       "player": "アドリアン・マリン（Adrián Marín）",
       "position": "DF",
@@ -933,5 +943,5 @@
   ],
   "note": "このサイトの移籍情報は、クラブ公式発表で確認できたものだけを掲載しています。合意・交渉・関心などの報道段階の情報は掲載しません。",
   "rumors": [],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
