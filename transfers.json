@@ -2,6 +2,46 @@
   "confirmed": [
     {
       "date": "2027-01-01",
+      "from": "オーランド・シティ",
+      "player": "アドリアン・マリン（Adrián Marín）",
+      "position": "DF",
+      "source": "ジローナ公式発表（2027年1月1日）／AS・EFE https://as.com/futbol/segunda/oficial-adrian-marin-ficha-por-el-girona-f202701-n/",
+      "stage": "official",
+      "terms": "フリー移籍。今季終了までの契約で、目標達成により延長可能。29歳の左サイドバックで、オーランド・シティとの契約満了後に加入。ジローナの今冬最初の補強",
+      "to": "ジローナ"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "FCフローニンゲン",
+      "player": "マルコ・レンテ（Marco Rente）",
+      "position": "DF",
+      "source": "FCフローニンゲン公式発表（2027年1月1日） https://www.fcgroningen.nl/nieuws/fc-groningen-transfereert-marco-rente-naar-china/",
+      "stage": "official",
+      "terms": "完全移籍。複数年契約で即時加入し、フローニンゲンは移籍金を受け取る。29歳のドイツ人DFで、フローニンゲンとの契約は2027年夏までだった。移籍金は40万ユーロと報道",
+      "to": "上海申花"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "RCランス（ベンフィカから期限付き移籍中）",
+      "player": "フラニョ・イヴァノヴィッチ（Franjo Ivanović）",
+      "position": "FW",
+      "source": "ベンフィカ／RCランス公式発表（2027年1月1日）／Flashscore・Record",
+      "stage": "official",
+      "terms": "期限付き移籍を半年前倒しで終了しベンフィカへ復帰。23歳のクロアチア代表FWで、2026年8月に買取オプションなしでランスへ期限付き移籍していた。ベンフィカとの契約は2030年6月30日まで",
+      "to": "ベンフィカ"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "ブライトン（2026年夏に退団）",
+      "player": "ソリー・マーチ（Solly March）",
+      "position": "FW",
+      "source": "チャールトン・アスレティック公式発表（2027年1月1日）／BBC Sport・Sky Sports",
+      "stage": "official",
+      "terms": "フリー移籍。短期契約で加入。32歳のウインガーで、2013年から2026年までブライトンで公式戦300試合に出場した。契約期間は公表されていない",
+      "to": "チャールトン・アスレティック"
+    },
+    {
+      "date": "2027-01-01",
       "from": "アトレチコ・ミネイロ（ボタフォゴへ期限付き移籍中）",
       "player": "ジュニオール・サントス（Júnior Santos）",
       "position": "FW",
