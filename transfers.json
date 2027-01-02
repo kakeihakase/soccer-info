@@ -2,6 +2,26 @@
   "confirmed": [
     {
       "date": "2027-01-01",
+      "from": "ジュベントゥージ",
+      "player": "マンダカ（Mandaca）",
+      "position": "MF",
+      "source": "グレミオ公式発表（2027年1月1日） https://portal.gremio.net/noticias/gremio-oficializa-contratacao-de-mandaca-01-01-2027 ／ge",
+      "stage": "official",
+      "terms": "フリー移籍。2030年末までの契約。25歳の守備的MFで、ジュベントゥージでは4シーズンで156試合17ゴール14アシスト。2026年7月に事前契約を結び、契約満了後に加入した",
+      "to": "グレミオ"
+    },
+    {
+      "date": "2026-12-21",
+      "from": "スタッド・ランス",
+      "player": "セルヒオ・アキエメ（Sergio Akieme）",
+      "position": "DF",
+      "source": "マラガCF公式発表（2026年12月21日）／Marca・EFE・AS",
+      "stage": "official",
+      "terms": "期限付き移籍。今季終了（2027年6月）までの期間で、買い取りオプション付きと報道。29歳の左サイドバックで、ラ・リーガのマラガの今冬最初の補強となった",
+      "to": "マラガCF"
+    },
+    {
+      "date": "2027-01-01",
       "from": "イスタンブール・バシャクシェヒル",
       "player": "ダヴィー・ゼルケ（Davie Selke）",
       "position": "FW",
