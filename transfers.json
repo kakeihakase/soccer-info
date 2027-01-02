@@ -1,6 +1,56 @@
 {
   "confirmed": [
     {
+      "date": "2027-01-02",
+      "from": "ボタフォゴ",
+      "player": "ヴィチーニョ（Vitinho）",
+      "position": "DF",
+      "source": "クルゼイロ／ボタフォゴ公式発表（2027年1月2日）／FogãoNET・Diário Celeste https://www.fogaonet.com/noticias-do-botafogo/botafogo-oficializa-venda-de-vitinho-ao-cruzeiro/",
+      "stage": "official",
+      "terms": "完全移籍。2030年6月末までの契約で、ボタフォゴは経済的権利の20％を保持する。移籍金は経済的権利80％に対して270万ユーロで、右サイドバックのカウア・モラエスが反対方向へ完全移籍すると報道。27歳の右サイドバックで、クルゼイロ下部組織出身、2027シーズン最初の補強発表となった",
+      "to": "クルゼイロ"
+    },
+    {
+      "date": "2027-01-02",
+      "from": "ノヴォリゾンチーノ",
+      "player": "パトリック（Patrick）",
+      "position": "DF",
+      "source": "サンパウロ公式発表（2027年1月2日）／UOL・Flashscore https://www.uol.com.br/esporte/futebol/ultimas-noticias/2027/01/02/sao-paulo-contrata-zagueiro-campeao-da-serie-b-pelo-novorizontino.ghtm",
+      "stage": "official",
+      "terms": "完全移籍。2029年12月31日までの契約で、移籍金は約100万〜120万ユーロと報道され、3月と6月の2回払いとされる。27歳のセンターバックで、メディカルチェックを終えて2027シーズン最初の補強として加入した",
+      "to": "サンパウロ"
+    },
+    {
+      "date": "2027-01-02",
+      "from": "1.FCハイデンハイム",
+      "player": "ルーカ・ケルバー（Luca Kerber）",
+      "position": "MF",
+      "source": "ホルシュタイン・キール／1.FCハイデンハイム公式発表（2027年1月2日）／n-tv Sport",
+      "stage": "official",
+      "terms": "完全移籍。2031年6月30日までの契約で、移籍金は公表されていない。2027年夏に予定していた加入を半年前倒しした。24歳で、ハイデンハイムでは公式戦59試合に出場し、うちブンデスリーガで41試合に出場した",
+      "to": "ホルシュタイン・キール"
+    },
+    {
+      "date": "2027-01-02",
+      "from": "TSGホッフェンハイム",
+      "player": "マックス・モーアシュテット（Max Moerstedt）",
+      "position": "FW",
+      "source": "ヘルタBSC／TSGホッフェンハイム公式発表（2027年1月2日） https://www.tsg-hoffenheim.de/aktuelles/news/2027/01/max-moerstedt-wechselt-per-leihe-zu-hertha-bsc ／ブンデスリーガ公式",
+      "stage": "official",
+      "terms": "期限付き移籍。今季終了までの期間で、買い取りオプションは付いていない。背番号11。20歳のドイツU-21代表FWで、ドイツ2部首位のヘルタBSCへ加入する",
+      "to": "ヘルタBSC"
+    },
+    {
+      "date": "2027-01-01",
+      "from": "ASナンシー（2026年夏に退団）",
+      "player": "ファイトゥ・モアサ（Faitout Maouassa）",
+      "position": "DF",
+      "source": "アンジェSCO公式発表（2027年1月1日）／Ouest-France・Maxifoot",
+      "stage": "official",
+      "terms": "フリー移籍。2028年6月30日までの1年半契約。28歳の左サイドバックで、ASナンシー退団後は無所属だったが、アンジェSCOでの入団テストを経て加入した。リーグ・アン通算140試合以上の出場経験がある",
+      "to": "アンジェSCO"
+    },
+    {
       "date": "2027-01-01",
       "from": "ジュベントゥージ",
       "player": "マンダカ（Mandaca）",
